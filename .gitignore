@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+
+# Videos and large data (keep VODs out of git)
+data/
+*.mp4
+*.mkv
+*.mov
+*.rofl
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Notebook checkpoints
+.ipynb_checkpoints/
