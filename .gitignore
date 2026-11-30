@@ -23,3 +23,8 @@ Thumbs.db
 
 # Test file
 test.py
+
+# Packaging build output
+*.egg-info/
+build/
+dist/

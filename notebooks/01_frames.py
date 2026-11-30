@@ -6,45 +6,12 @@ from pathlib import Path
 import cv2
 import matplotlib.pyplot as plt
 
+from vodreview.vod import VideoInfo
+from vodreview.hud import REGIONS, crop
+
 PROJECT_ROOT = Path("C:/Code/leagueVodReview")
 FRAMES_DIR = PROJECT_ROOT / "data" / "frames"
 VOD_PATH = Path("C:/leagueVods/test_vod_zed_mid.mp4")
-
-
-@dataclass(frozen=True)
-class VideoInfo:
-    fps: float
-    frame_count: int
-    width: int
-    height: int
-
-    @property
-    def duration_s(self) -> float:
-        return self.frame_count / self.fps
-
-    @classmethod
-    def from_capture(cls, cap) -> "VideoInfo":
-        fps = cap.get(cv2.CAP_PROP_FPS)
-        frame_count = int(cap.get(cv2.CAP_PROP_FRAME_COUNT))
-        width = int(cap.get(cv2.CAP_PROP_FRAME_WIDTH))
-        height = int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT))
-        return cls(fps=fps, frame_count=frame_count, width=width, height=height)
-
-
-# (x1, y1, x2, y2) in pixels, for 1920x1080 recordings
-REGIONS = {
-    "minimap": (1590, 750, 1900, 1060),
-    "hp_bar": (740, 1040, 1070, 1055),
-    "timer": (1860, 0, 1900, 25),
-}
-
-
-def crop(frame, region):
-    x1, y1, x2, y2 = REGIONS[region]
-    if x2 <= x1 or y2 <= y1:
-        raise ValueError(f"Bad region {region}: {REGIONS[region]}")
-    return frame[y1:y2, x1:x2]
-
 
 cap = cv2.VideoCapture(str(VOD_PATH))
 if not cap.isOpened():
