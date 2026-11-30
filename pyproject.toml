@@ -9,6 +9,7 @@ requires-python = ">=3.12"
 dependencies = [
     "opencv-python",
     "numpy",
+    "matplotlib"
 ]
 
 [tool.setuptools.packages.find]

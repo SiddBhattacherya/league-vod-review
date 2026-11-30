@@ -1,11 +1,8 @@
 # %% Setup: imports, paths, VideoInfo, HUD regions, open the video
 import shutil
-from dataclasses import dataclass
 from pathlib import Path
-
 import cv2
 import matplotlib.pyplot as plt
-
 from vodreview.vod import VideoInfo
 from vodreview.hud import REGIONS, crop
 
