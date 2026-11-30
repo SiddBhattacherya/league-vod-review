@@ -68,7 +68,7 @@ for t in range(0, int(info.duration_s), 10):
 print(f"Saved {len(list(FRAMES_DIR.glob('*.png')))} frames")
 
 # %% Test the HUD crops on a saved frame
-frame = cv2.imread(str(FRAMES_DIR / "frame_0500.png"))
+frame = cv2.imread(str(FRAMES_DIR / "frame_1700.png"))
 if frame is None:
     raise FileNotFoundError("Could not load frame")
 
