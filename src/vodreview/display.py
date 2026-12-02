@@ -18,6 +18,8 @@ def show(img, title=None):
     
 def show_row(images, titles=None):
     """Display several images side by side."""
+    if not images:
+        raise ValueError("[show_row]: images list is empty")
     titles = titles or [None] * len(images)
     fig, axes = plt.subplots(1, len(images), figsize=(4 * len(images), 3), squeeze=False)
     for ax, img, title in zip(axes[0], images, titles):
