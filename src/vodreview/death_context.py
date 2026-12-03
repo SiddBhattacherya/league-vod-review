@@ -2,11 +2,12 @@
 your HP from the HUD, and the shared situation (situation.py)."""
 import cv2
 
-from vodreview.hud import read_hp
+from vodreview.hud import read_cooldowns, read_hp
 from vodreview.situation import mmss, situation, snapshot
 from vodreview.timeline import Event
 
 HP_WINDOW_S, HP_STEP_S = 20, 2
+COOLDOWN_SAMPLES_S = (5, 1)  # read your abilities this many seconds before a death
 
 
 def death_context(match, timeline, events, me, death: Event):
@@ -33,5 +34,20 @@ def hp_before(video_path, sync, game_s):
         ok, frame = cap.read()
         hp = read_hp(frame) if ok else None
         out.append(f"-{back}s: {hp[0]}/{hp[1]}" if hp else f"-{back}s: unreadable")
+    cap.release()
+    return out
+
+
+def cooldowns_before(video_path, sync, game_s, summoners):
+    """Your abilities and summoners shortly before game_s, read from the HUD:
+    {'-5s': {'Q': 3.0, 'W': 'ready', ..., 'Flash': 'ready'}, '-1s': {...}}. `summoners` = {'D': 'Ignite', 'F': 'Flash'}."""
+    cap = cv2.VideoCapture(str(video_path))
+    fps = cap.get(cv2.CAP_PROP_FPS)
+    out = {}
+    for back in COOLDOWN_SAMPLES_S:
+        cap.set(cv2.CAP_PROP_POS_FRAMES, round(sync.to_video(game_s - back) * fps))
+        ok, frame = cap.read()
+        slots = read_cooldowns(frame) if ok else {}
+        out[f"-{back}s"] = {summoners.get(slot, slot): value for slot, value in slots.items()}
     cap.release()
     return out

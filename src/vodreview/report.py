@@ -1,7 +1,7 @@
 """Your deaths in a recording, each with its context and video time: built by `analyze`, read by the UI."""
 from pathlib import Path
 
-from vodreview.death_context import death_context, hp_before
+from vodreview.death_context import cooldowns_before, death_context, hp_before
 from vodreview.economy import gold_spikes
 from vodreview.objective_context import objective_context
 from vodreview.riot import get_match, get_timeline
@@ -11,6 +11,9 @@ from vodreview.timeline import deaths, events, find_player
 from vodreview.tower_context import tower_context
 
 REPORT_DIR = Path(__file__).resolve().parents[2] / "data" / "reports"
+# Riot's summoner spell ids (match participants' summoner1Id = the D key, summoner2Id = F)
+SUMMONER_SPELLS = {1: "Cleanse", 3: "Exhaust", 4: "Flash", 6: "Ghost", 7: "Heal", 11: "Smite",
+                   12: "Teleport", 14: "Ignite", 21: "Barrier", 32: "Mark"}
 
 
 def analyze(video, match_id, riot_id):
@@ -19,17 +22,20 @@ def analyze(video, match_id, riot_id):
     me = find_player(match, riot_id)
     sync = measure(video)
     ev = events(match, timeline)
+    summoners = {"D": SUMMONER_SPELLS.get(me["summoner1Id"], "D"), "F": SUMMONER_SPELLS.get(me["summoner2Id"], "F")}
     report = {
         "match_id": match_id,
         "video": str(video),
         "player": {"champion": me["championName"], "role": me["teamPosition"],
-                   "side": "blue" if me["teamId"] == 100 else "red", "result": "win" if me["win"] else "loss"},
+                   "side": "blue" if me["teamId"] == 100 else "red", "result": "win" if me["win"] else "loss",
+                   "summoners": summoners},
         "deaths": [],
     }
     for d in deaths(ev, me["championName"]):
         context = death_context(match, timeline, ev, me, d)
         context["video_s"] = round(sync.to_video(d.time_s), 1)
         context["your_hp_before"] = hp_before(video, sync, d.time_s)
+        context["cooldowns_before"] = cooldowns_before(video, sync, d.time_s, summoners)
         report["deaths"].append(context)
     report["objectives"] = [
         {"game_time": mmss(e.time_s), "video_s": round(sync.to_video(e.time_s), 1),

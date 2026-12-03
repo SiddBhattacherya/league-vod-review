@@ -12,7 +12,7 @@ import cv2
 import numpy as np
 
 TEMPLATE_DIR = Path(__file__).parent / "templates"
-FILE_NAMES = {":": "colon", "/": "slash"}  # characters that can't be used in file names
+FILE_NAMES = {":": "colon", "/": "slash", ".": "dot"}  # characters that can't (or shouldn't) be file names
 MIN_SCORE = 0.7  # how well a template must match (1.0 = perfect)
 MIN_BRIGHTNESS = 150  # HUD text is near-white; fainter shapes are never text
 MAX_OVERLAP = 2  # px two neighbouring characters may overlap (the templates have 1 px padding)
