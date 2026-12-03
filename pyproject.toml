@@ -12,6 +12,8 @@ dependencies = [
     "matplotlib",
     "requests",
     "python-dotenv",
+    "anthropic",
+    "openai",
 ]
 
 [project.optional-dependencies]
