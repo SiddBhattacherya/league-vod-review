@@ -35,3 +35,9 @@ def test_objectives(game2):
     assert barons == [(1815, 200), (2263, 200), (2648, 100)]
     first_dragon = next(e for e in ev if e.kind == "dragon")
     assert (first_dragon.victim, first_dragon.team) == ("HEXTECH_DRAGON", 200)
+
+
+def test_building_names(game2):
+    b = [(int(e.time_s), e.team, e.victim) for e in events(*game2) if e.kind in ("tower", "inhibitor")]
+    assert b[:2] == [(853, 200, "top outer tower"), (860, 100, "bot outer tower")]
+    assert (1977, 200, "mid inhibitor") in b

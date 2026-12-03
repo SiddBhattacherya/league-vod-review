@@ -8,7 +8,7 @@ MATCH_ID = "NA1_5690104142"
 ME = "Garen"
 KEEP_EVENTS = {"CHAMPION_KILL", "ELITE_MONSTER_KILL", "BUILDING_KILL"}
 EVENT_FIELDS = {"type", "timestamp", "killerId", "victimId", "assistingParticipantIds", "position",
-                "killerTeamId", "monsterType", "monsterSubType", "teamId", "buildingType", "towerType"}
+                "killerTeamId", "monsterType", "monsterSubType", "teamId", "buildingType", "towerType", "laneType"}
 OUT = Path(__file__).resolve().parents[1] / "tests" / "fixtures" / "riot"
 
 match, timeline = get_match(MATCH_ID), get_timeline(MATCH_ID)

@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Riot art, downloaded by scripts/download_icons.py
+public/icons/

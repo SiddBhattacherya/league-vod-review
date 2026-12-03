@@ -1,10 +1,14 @@
 """Local web server for the review UI: the reports from `analyze`, and the videos they point to."""
 import json
+from pathlib import Path
 
 from fastapi import FastAPI, HTTPException
 from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 
 from vodreview.report import REPORT_DIR
+
+FRONTEND_DIST = Path(__file__).resolve().parents[2] / "frontend" / "dist"  # made by `npm run build`
 
 app = FastAPI()
 
@@ -29,3 +33,8 @@ def get_report(match_id: str):
 @app.get("/api/reports/{match_id}/video")
 def get_video(match_id: str):
     return FileResponse(load_report(match_id)["video"], media_type="video/mp4")
+
+
+# the built review page, at /. Mounted last, so the /api routes above are matched first.
+if FRONTEND_DIST.exists():
+    app.mount("/", StaticFiles(directory=FRONTEND_DIST, html=True), name="frontend")

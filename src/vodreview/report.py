@@ -1,7 +1,7 @@
 """Your deaths in a recording, each with its context and video time: built by `analyze`, read by the UI."""
 from pathlib import Path
 
-from vodreview.death_context import death_context, hp_before, mmss
+from vodreview.death_context import death_context, hp_before, mmss, team_gold
 from vodreview.riot import get_match, get_timeline
 from vodreview.sync import measure
 from vodreview.timeline import deaths, events, find_player
@@ -27,6 +27,24 @@ def analyze(video, match_id, riot_id):
         context["video_s"] = round(sync.to_video(d.time_s), 1)
         context["your_hp_before"] = hp_before(video, sync, d.time_s)
         report["deaths"].append(context)
+    report["objectives"] = [
+        {"game_time": mmss(e.time_s), "video_s": round(sync.to_video(e.time_s), 1),
+         "kind": e.kind, "what": e.victim, "ours": e.team == me["teamId"]}
+        for e in ev if e.kind != "kill"
+    ]
+    report["kills"] = [
+        {"game_time": mmss(e.time_s), "video_s": round(sync.to_video(e.time_s), 1),
+         "victim": e.victim, "assists": list(e.assists)}
+        for e in ev if e.kind == "kill" and e.killer == me["championName"]
+    ]
+    minutes = [f["timestamp"] / 1000 for f in timeline["info"]["frames"]]
+    report["gold_lead"] = []
+    for t in minutes:
+        if sync.to_video(t) < 0:  # minute 0 can fall before the recording starts
+            continue
+        ours, theirs = team_gold(match, timeline, me, t)
+        report["gold_lead"].append({"game_s": t, "video_s": round(sync.to_video(t), 1),
+                                    "ours": ours, "theirs": theirs, "lead": ours - theirs})
     return report
 
 

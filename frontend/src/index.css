@@ -1,6 +1,40 @@
-body {
-  margin: 0;
-  font-family: system-ui, sans-serif;
-  background: #111;
-  color: #eee;
+/* colours, fonts and panels come from Mantine's dark theme (main.jsx); this file is layout + the timeline */
+
+/* page layout: three columns, empty | video (up to 1400px) | death panel, so the video sits in the middle */
+main { padding: 16px; }
+.review { display: grid; grid-template-columns: minmax(260px, 1fr) minmax(0, 1400px) minmax(260px, 1fr); gap: 16px; align-items: start; }
+.review > .center { grid-column: 2; }
+/* smaller screens: no empty left column, the video takes the space instead */
+@media (max-width: 1500px) {
+  .review { grid-template-columns: minmax(0, 1fr) 300px; }
+  .review > .center { grid-column: 1; }
 }
+video { width: 100%; background: #000; }
+
+/* fullscreen: the video fills the screen except a strip at the bottom for the timeline */
+.player:fullscreen { display: flex; flex-direction: column; justify-content: center; padding: 0 16px 16px; background: #000; }
+.player:fullscreen video { flex: 1; min-height: 0; }
+
+/* timeline: skulls on the top row, objectives below, a thin line through the bar at each marker */
+.timeline { position: relative; height: 56px; margin-top: 8px; background: var(--mantine-color-dark-8); border: 1px solid var(--mantine-color-dark-4); border-radius: 4px; cursor: pointer; }
+.playhead { position: absolute; top: 0; bottom: 0; width: 2px; background: #fff; }
+.tick { position: absolute; top: 0; bottom: 0; width: 1px; pointer-events: none; }
+.tick.death { background: #e04848; opacity: 0.8; }
+.tick.kill { background: #4a90e2; opacity: 0.8; }
+.tick.ours { background: #4a90e2; opacity: 0.35; }
+.tick.theirs { background: #e04848; opacity: 0.35; }
+
+.marker { position: absolute; padding: 0; border: none; background: none; cursor: pointer; }
+.marker.active { z-index: 1; } /* a grown marker draws over its neighbours */
+.marker.death, .marker.kill { top: 2px; width: 24px; height: 24px; margin-left: -12px; font-size: 18px; line-height: 24px; }
+.marker.death.active { transform: scale(1.4); }
+.marker.objective { top: 30px; width: 20px; height: 22px; margin-left: -10px; border-bottom: 2px solid; }
+.marker.objective.active { transform: scale(1.5); }
+.marker.objective img, .tinted { display: block; width: 18px; height: 18px; margin: 0 auto; }
+.tinted { background-color: currentColor; mask-size: contain; } /* tower/inhibitor shape in the team colour */
+.tinted.inhibitor { mask-mode: luminance; } /* colour the light ring + diamond, leave the dark gap see-through */
+.marker.ours { color: #4a90e2; border-color: #4a90e2; }
+.marker.theirs { color: #e04848; border-color: #e04848; }
+.popup { position: absolute; bottom: calc(100% + 8px); transform: translateX(-50%); z-index: 2;
+         padding: 6px 10px; background: #000; border: 1px solid #444; border-radius: 4px;
+         font-size: 13px; white-space: pre; pointer-events: none; }

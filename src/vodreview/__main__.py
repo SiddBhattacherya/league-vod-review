@@ -20,6 +20,10 @@ def main():
 
     if args.command == "serve":
         import uvicorn
+        from vodreview.server import FRONTEND_DIST
+        if not FRONTEND_DIST.exists():
+            print("frontend not built yet: run `npm run build` in frontend/ (API only for now)")
+        print("review UI: http://localhost:8000")
         uvicorn.run("vodreview.server:app", host="127.0.0.1", port=8000)
         return
 

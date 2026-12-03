@@ -1229,6 +1229,7 @@
      {
       "buildingType": "TOWER_BUILDING",
       "killerId": 6,
+      "laneType": "TOP_LANE",
       "position": {
        "x": 981,
        "y": 10441
@@ -1244,6 +1245,7 @@
       ],
       "buildingType": "TOWER_BUILDING",
       "killerId": 5,
+      "laneType": "BOT_LANE",
       "position": {
        "x": 13861,
        "y": 4516
@@ -1505,6 +1507,7 @@
       ],
       "buildingType": "TOWER_BUILDING",
       "killerId": 3,
+      "laneType": "MID_LANE",
       "position": {
        "x": 8955,
        "y": 8510
@@ -1706,6 +1709,7 @@
      {
       "buildingType": "TOWER_BUILDING",
       "killerId": 6,
+      "laneType": "BOT_LANE",
       "position": {
        "x": 10504,
        "y": 1029
@@ -1868,6 +1872,7 @@
       ],
       "buildingType": "TOWER_BUILDING",
       "killerId": 2,
+      "laneType": "TOP_LANE",
       "position": {
        "x": 4318,
        "y": 13875
@@ -2182,6 +2187,7 @@
      {
       "buildingType": "TOWER_BUILDING",
       "killerId": 6,
+      "laneType": "TOP_LANE",
       "position": {
        "x": 1512,
        "y": 6699
@@ -2251,6 +2257,7 @@
      {
       "buildingType": "TOWER_BUILDING",
       "killerId": 4,
+      "laneType": "MID_LANE",
       "position": {
        "x": 9767,
        "y": 10113
@@ -2367,6 +2374,7 @@
       ],
       "buildingType": "TOWER_BUILDING",
       "killerId": 6,
+      "laneType": "MID_LANE",
       "position": {
        "x": 5846,
        "y": 6396
@@ -2379,6 +2387,7 @@
      {
       "buildingType": "TOWER_BUILDING",
       "killerId": 2,
+      "laneType": "BOT_LANE",
       "position": {
        "x": 13327,
        "y": 8226
@@ -3061,6 +3070,7 @@
       ],
       "buildingType": "TOWER_BUILDING",
       "killerId": 7,
+      "laneType": "MID_LANE",
       "position": {
        "x": 5048,
        "y": 4812
@@ -3077,6 +3087,7 @@
       ],
       "buildingType": "TOWER_BUILDING",
       "killerId": 6,
+      "laneType": "MID_LANE",
       "position": {
        "x": 3651,
        "y": 3696
@@ -3093,6 +3104,7 @@
       ],
       "buildingType": "INHIBITOR_BUILDING",
       "killerId": 7,
+      "laneType": "MID_LANE",
       "position": {
        "x": 3191,
        "y": 3233
@@ -3436,6 +3448,7 @@
       ],
       "buildingType": "TOWER_BUILDING",
       "killerId": 5,
+      "laneType": "MID_LANE",
       "position": {
        "x": 11134,
        "y": 11207
@@ -3452,6 +3465,7 @@
       ],
       "buildingType": "INHIBITOR_BUILDING",
       "killerId": 5,
+      "laneType": "MID_LANE",
       "position": {
        "x": 11593,
        "y": 11669
@@ -3675,6 +3689,7 @@
       ],
       "buildingType": "INHIBITOR_BUILDING",
       "killerId": 6,
+      "laneType": "MID_LANE",
       "position": {
        "x": 3191,
        "y": 3233
@@ -3841,6 +3856,7 @@
      {
       "buildingType": "TOWER_BUILDING",
       "killerId": 2,
+      "laneType": "TOP_LANE",
       "position": {
        "x": 7943,
        "y": 13411
@@ -3970,6 +3986,7 @@
      {
       "buildingType": "TOWER_BUILDING",
       "killerId": 7,
+      "laneType": "BOT_LANE",
       "position": {
        "x": 6919,
        "y": 1483
@@ -4224,6 +4241,7 @@
      {
       "buildingType": "INHIBITOR_BUILDING",
       "killerId": 6,
+      "laneType": "MID_LANE",
       "position": {
        "x": 3191,
        "y": 3233
@@ -4315,6 +4333,7 @@
      {
       "buildingType": "INHIBITOR_BUILDING",
       "killerId": 4,
+      "laneType": "MID_LANE",
       "position": {
        "x": 11593,
        "y": 11669
@@ -4355,6 +4374,7 @@
       ],
       "buildingType": "TOWER_BUILDING",
       "killerId": 4,
+      "laneType": "MID_LANE",
       "position": {
        "x": 13052,
        "y": 12612
@@ -4371,6 +4391,7 @@
       ],
       "buildingType": "TOWER_BUILDING",
       "killerId": 3,
+      "laneType": "MID_LANE",
       "position": {
        "x": 12611,
        "y": 13084
