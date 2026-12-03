@@ -12,5 +12,14 @@ dependencies = [
     "matplotlib"
 ]
 
+[project.optional-dependencies]
+dev = ["pytest"]
+
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.package-data]
+vodreview = ["templates/*/*.png"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
