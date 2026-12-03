@@ -1,5 +1,7 @@
 import { Button, Group, Paper, Select, Text } from '@mantine/core'
 import { useEffect, useRef, useState } from 'react'
+import { coachingFor } from './coachLookup.js'
+import { PatternsCard } from './Coaching.jsx'
 import DeathPanel from './DeathPanel.jsx'
 import GoldChart from './GoldChart.jsx'
 import ObjectivePanel from './ObjectivePanel.jsx'
@@ -64,6 +66,7 @@ function App() {
   const activeMonster = report && activeMarker(report.objective_moments ?? [], time)
   // one situation block for the most specific active moment: a death, a tower, an objective, else a spike
   const moment = active ?? activeTower ?? activeMonster ?? activeSpike
+  const coaching = report?.coaching // from `python -m vodreview coach`, if it's been run
 
   if (matchIds === null) return null
   if (!matchId) return <p>No reports yet: run <code>python -m vodreview analyze</code> first.</p>
@@ -121,13 +124,15 @@ function App() {
           )}
         </div>
         <div className="side">
-          <DeathPanel death={active} />
-          <TowerPanel tower={activeTower} />
-          <ObjectivePanel objective={activeMonster} />
-          <SpikePanel spike={activeSpike} />
-          {moment
-            ? <Situation situation={moment.situation} me={report?.player.champion} />
-            : <Paper p="md" c="dimmed">Click a 💀 or a tower on the timeline, or a red band on the gold chart.</Paper>}
+          <DeathPanel death={active} coach={coachingFor(coaching, 'death', active?.game_time)} />
+          <TowerPanel tower={activeTower} coach={coachingFor(coaching, 'tower', activeTower?.game_time)} />
+          <ObjectivePanel objective={activeMonster} coach={coachingFor(coaching, 'objective', activeMonster?.game_time)} />
+          <SpikePanel spike={activeSpike} coach={coachingFor(coaching, 'spike', activeSpike?.from)} />
+          {moment && <Situation situation={moment.situation} me={report?.player.champion} />}
+          {!moment && coaching && <PatternsCard coaching={coaching} />}
+          {!moment && !coaching && (
+            <Paper p="md" c="dimmed">Click a 💀 or a tower on the timeline, or a red band on the gold chart.</Paper>
+          )}
         </div>
       </div>
     </main>

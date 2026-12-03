@@ -1,7 +1,8 @@
 import { Badge, Group, Paper, Text, Title } from '@mantine/core'
+import { CoachNote } from './Coaching.jsx'
 
 // One of your towers or inhibitors going down: who took it, and whether an enemy was spiking. The rest is in <Situation>.
-function TowerPanel({ tower: t }) {
+function TowerPanel({ tower: t, coach }) {
   if (!t) return null
   const spike = t.enemy_gold_spike
   return (
@@ -12,6 +13,7 @@ function TowerPanel({ tower: t }) {
         {t.helpers.map((h) => <Badge key={h} color="red" variant="outline">{h}</Badge>)}
       </Group>
       {spike && <Text size="sm" mt="xs">During {spike.champion}'s gold spike ({spike.from}–{spike.to})</Text>}
+      <CoachNote text={coach} />
     </Paper>
   )
 }

@@ -3,7 +3,7 @@ from vodreview.situation import mmss, situation
 from vodreview.timeline import Event
 
 
-def tower_context(match, timeline, events, me, lost: Event, spikes):
+def tower_context(match, timeline, events, me, lost: Event, spikes, seen=None):
     """Facts around one of your structures going down; `spikes` = the enemy's gold spikes (economy.gold_spikes)."""
     return {
         "game_time": mmss(lost.time_s),
@@ -11,5 +11,5 @@ def tower_context(match, timeline, events, me, lost: Event, spikes):
         "taken_by": lost.killer or "minions",
         "helpers": list(lost.assists),
         "enemy_gold_spike": next((s for s in spikes if s["start_s"] < lost.time_s <= s["end_s"]), None),
-        "situation": situation(match, timeline, events, me, lost.time_s, skip=lost),
+        "situation": situation(match, timeline, events, me, lost.time_s, skip=lost, seen=seen),
     }

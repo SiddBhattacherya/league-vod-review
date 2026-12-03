@@ -3,6 +3,7 @@ from pathlib import Path
 
 from vodreview.death_context import cooldowns_before, death_context, hp_before
 from vodreview.economy import gold_spikes
+from vodreview.minimap import track
 from vodreview.objective_context import objective_context
 from vodreview.riot import get_match, get_timeline
 from vodreview.situation import mmss, situation, team_gold
@@ -22,6 +23,7 @@ def analyze(video, match_id, riot_id):
     me = find_player(match, riot_id)
     sync = measure(video)
     ev = events(match, timeline)
+    seen = track(video, sync, match, timeline, me)  # minimap positions every second (~3 min for a 45 min game)
     summoners = {"D": SUMMONER_SPELLS.get(me["summoner1Id"], "D"), "F": SUMMONER_SPELLS.get(me["summoner2Id"], "F")}
     report = {
         "match_id": match_id,
@@ -32,7 +34,7 @@ def analyze(video, match_id, riot_id):
         "deaths": [],
     }
     for d in deaths(ev, me["championName"]):
-        context = death_context(match, timeline, ev, me, d)
+        context = death_context(match, timeline, ev, me, d, seen)
         context["video_s"] = round(sync.to_video(d.time_s), 1)
         context["your_hp_before"] = hp_before(video, sync, d.time_s)
         context["cooldowns_before"] = cooldowns_before(video, sync, d.time_s, summoners)
@@ -50,21 +52,22 @@ def analyze(video, match_id, riot_id):
     spikes = gold_spikes(match, timeline, 300 - me["teamId"])
     report["enemy_gold_spikes"] = [
         {**s, "video_s": round(sync.to_video(s["start_s"]), 1), "video_end_s": round(sync.to_video(s["end_s"]), 1),
-         "situation": situation(match, timeline, ev, me, (s["start_s"] + s["end_s"]) / 2)}  # middle of the spike
+         "situation": situation(match, timeline, ev, me, (s["start_s"] + s["end_s"]) / 2, seen=seen)}  # middle of the spike
         for s in spikes
     ]
     report["towers_lost"] = []
     for e in ev:
         if e.kind in ("tower", "inhibitor") and e.team != me["teamId"]:  # credited to the enemy = one of yours fell
-            context = tower_context(match, timeline, ev, me, e, spikes)
+            context = tower_context(match, timeline, ev, me, e, spikes, seen)
             context["video_s"] = round(sync.to_video(e.time_s), 1)
             report["towers_lost"].append(context)
     report["objective_moments"] = []
     for e in ev:
         if e.kind not in ("kill", "tower", "inhibitor"):  # dragon, baron, herald, grubs (and any new monster)
-            context = objective_context(match, timeline, ev, me, e)
+            context = objective_context(match, timeline, ev, me, e, seen)
             context["video_s"] = round(sync.to_video(e.time_s), 1)
             report["objective_moments"].append(context)
+    report["minimap"] = seen  # {champion: [[game_s, x, y], ...]} where each was seen on the minimap
     minutes = [f["timestamp"] / 1000 for f in timeline["info"]["frames"]]
     report["gold_lead"] = []
     for t in minutes:

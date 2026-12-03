@@ -16,3 +16,10 @@ def test_pause_shifts_offset():
 def test_misread_is_dropped():
     sync = Sync.from_readings([(0, 12), (30, 402), (60, 72)])  # 00:42 misread as 06:42
     assert len(sync.samples) == 2
+
+
+def test_to_game_reverses_to_video():
+    sync = Sync.from_readings([(0, 12), (30, 42), (60, 52), (90, 82)])  # the same 20 s pause
+    assert sync.to_game(30) == 42.5
+    assert sync.to_game(90) == 82.5
+    assert sync.to_game(sync.to_video(700)) == 700

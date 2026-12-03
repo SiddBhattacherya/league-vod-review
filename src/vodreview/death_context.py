@@ -10,7 +10,7 @@ HP_WINDOW_S, HP_STEP_S = 20, 2
 COOLDOWN_SAMPLES_S = (5, 1)  # read your abilities this many seconds before a death
 
 
-def death_context(match, timeline, events, me, death: Event):
+def death_context(match, timeline, events, me, death: Event, seen=None):
     players = match["info"]["participants"]
     opponent = next(p for p in players if p["teamId"] != me["teamId"] and p["teamPosition"] == me["teamPosition"])
     opp = snapshot(timeline, opponent["participantId"], death.time_s)
@@ -20,7 +20,7 @@ def death_context(match, timeline, events, me, death: Event):
         "assists": list(death.assists),
         "map_position": death.position,
         "lane_opponent": {"champion": opponent["championName"], "level": opp["level"], "total_gold": opp["totalGold"]},
-        "situation": situation(match, timeline, events, me, death.time_s, skip=death),
+        "situation": situation(match, timeline, events, me, death.time_s, skip=death, seen=seen),
     }
 
 
