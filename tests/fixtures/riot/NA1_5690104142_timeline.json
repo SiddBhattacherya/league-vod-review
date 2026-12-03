@@ -2,12 +2,171 @@
  "info": {
   "frames": [
    {
+    "timestamp": 0,
+    "participantFrames": {
+     "1": {
+      "currentGold": 500,
+      "totalGold": 500,
+      "level": 1
+     },
+     "2": {
+      "currentGold": 500,
+      "totalGold": 500,
+      "level": 1
+     },
+     "3": {
+      "currentGold": 500,
+      "totalGold": 500,
+      "level": 1
+     },
+     "4": {
+      "currentGold": 500,
+      "totalGold": 500,
+      "level": 1
+     },
+     "5": {
+      "currentGold": 100,
+      "totalGold": 500,
+      "level": 1
+     },
+     "6": {
+      "currentGold": 500,
+      "totalGold": 500,
+      "level": 1
+     },
+     "7": {
+      "currentGold": 500,
+      "totalGold": 500,
+      "level": 1
+     },
+     "8": {
+      "currentGold": 500,
+      "totalGold": 500,
+      "level": 1
+     },
+     "9": {
+      "currentGold": 500,
+      "totalGold": 500,
+      "level": 1
+     },
+     "10": {
+      "currentGold": 100,
+      "totalGold": 500,
+      "level": 1
+     }
+    },
     "events": []
    },
    {
+    "timestamp": 60009,
+    "participantFrames": {
+     "1": {
+      "currentGold": 0,
+      "totalGold": 500,
+      "level": 1
+     },
+     "2": {
+      "currentGold": 0,
+      "totalGold": 500,
+      "level": 1
+     },
+     "3": {
+      "currentGold": 20,
+      "totalGold": 520,
+      "level": 1
+     },
+     "4": {
+      "currentGold": 0,
+      "totalGold": 500,
+      "level": 1
+     },
+     "5": {
+      "currentGold": 10,
+      "totalGold": 510,
+      "level": 1
+     },
+     "6": {
+      "currentGold": 0,
+      "totalGold": 500,
+      "level": 1
+     },
+     "7": {
+      "currentGold": 50,
+      "totalGold": 500,
+      "level": 1
+     },
+     "8": {
+      "currentGold": 0,
+      "totalGold": 500,
+      "level": 1
+     },
+     "9": {
+      "currentGold": 0,
+      "totalGold": 500,
+      "level": 1
+     },
+     "10": {
+      "currentGold": 0,
+      "totalGold": 500,
+      "level": 1
+     }
+    },
     "events": []
    },
    {
+    "timestamp": 120028,
+    "participantFrames": {
+     "1": {
+      "currentGold": 201,
+      "totalGold": 701,
+      "level": 2
+     },
+     "2": {
+      "currentGold": 368,
+      "totalGold": 868,
+      "level": 3
+     },
+     "3": {
+      "currentGold": 323,
+      "totalGold": 823,
+      "level": 3
+     },
+     "4": {
+      "currentGold": 235,
+      "totalGold": 735,
+      "level": 2
+     },
+     "5": {
+      "currentGold": 175,
+      "totalGold": 675,
+      "level": 1
+     },
+     "6": {
+      "currentGold": 603,
+      "totalGold": 1103,
+      "level": 3
+     },
+     "7": {
+      "currentGold": 437,
+      "totalGold": 887,
+      "level": 3
+     },
+     "8": {
+      "currentGold": 215,
+      "totalGold": 715,
+      "level": 2
+     },
+     "9": {
+      "currentGold": 445,
+      "totalGold": 945,
+      "level": 2
+     },
+     "10": {
+      "currentGold": 570,
+      "totalGold": 1070,
+      "level": 2
+     }
+    },
     "events": [
      {
       "assistingParticipantIds": [
@@ -35,6 +194,59 @@
     ]
    },
    {
+    "timestamp": 180041,
+    "participantFrames": {
+     "1": {
+      "currentGold": 283,
+      "totalGold": 933,
+      "level": 3
+     },
+     "2": {
+      "currentGold": 784,
+      "totalGold": 1284,
+      "level": 4
+     },
+     "3": {
+      "currentGold": 597,
+      "totalGold": 1097,
+      "level": 4
+     },
+     "4": {
+      "currentGold": 563,
+      "totalGold": 1063,
+      "level": 3
+     },
+     "5": {
+      "currentGold": 388,
+      "totalGold": 888,
+      "level": 2
+     },
+     "6": {
+      "currentGold": 127,
+      "totalGold": 1377,
+      "level": 4
+     },
+     "7": {
+      "currentGold": 923,
+      "totalGold": 1373,
+      "level": 3
+     },
+     "8": {
+      "currentGold": 771,
+      "totalGold": 1271,
+      "level": 4
+     },
+     "9": {
+      "currentGold": 747,
+      "totalGold": 1247,
+      "level": 3
+     },
+     "10": {
+      "currentGold": 783,
+      "totalGold": 1283,
+      "level": 3
+     }
+    },
     "events": [
      {
       "assistingParticipantIds": [
@@ -52,6 +264,59 @@
     ]
    },
    {
+    "timestamp": 240053,
+    "participantFrames": {
+     "1": {
+      "currentGold": 190,
+      "totalGold": 1090,
+      "level": 3
+     },
+     "2": {
+      "currentGold": 926,
+      "totalGold": 1426,
+      "level": 4
+     },
+     "3": {
+      "currentGold": 239,
+      "totalGold": 1339,
+      "level": 4
+     },
+     "4": {
+      "currentGold": 873,
+      "totalGold": 1373,
+      "level": 4
+     },
+     "5": {
+      "currentGold": 582,
+      "totalGold": 1082,
+      "level": 3
+     },
+     "6": {
+      "currentGold": 374,
+      "totalGold": 1974,
+      "level": 5
+     },
+     "7": {
+      "currentGold": 1214,
+      "totalGold": 1664,
+      "level": 4
+     },
+     "8": {
+      "currentGold": 177,
+      "totalGold": 1527,
+      "level": 5
+     },
+     "9": {
+      "currentGold": 911,
+      "totalGold": 1411,
+      "level": 4
+     },
+     "10": {
+      "currentGold": 59,
+      "totalGold": 1459,
+      "level": 3
+     }
+    },
     "events": [
      {
       "killerId": 6,
@@ -66,6 +331,59 @@
     ]
    },
    {
+    "timestamp": 300069,
+    "participantFrames": {
+     "1": {
+      "currentGold": 428,
+      "totalGold": 1328,
+      "level": 4
+     },
+     "2": {
+      "currentGold": 373,
+      "totalGold": 1648,
+      "level": 4
+     },
+     "3": {
+      "currentGold": 571,
+      "totalGold": 1671,
+      "level": 5
+     },
+     "4": {
+      "currentGold": 1225,
+      "totalGold": 1725,
+      "level": 4
+     },
+     "5": {
+      "currentGold": 819,
+      "totalGold": 1319,
+      "level": 4
+     },
+     "6": {
+      "currentGold": 263,
+      "totalGold": 2213,
+      "level": 6
+     },
+     "7": {
+      "currentGold": 6,
+      "totalGold": 2106,
+      "level": 4
+     },
+     "8": {
+      "currentGold": 347,
+      "totalGold": 1697,
+      "level": 5
+     },
+     "9": {
+      "currentGold": 310,
+      "totalGold": 1685,
+      "level": 4
+     },
+     "10": {
+      "currentGold": 349,
+      "totalGold": 1749,
+      "level": 4
+     }
+    },
     "events": [
      {
       "assistingParticipantIds": [
@@ -84,6 +402,59 @@
     ]
    },
    {
+    "timestamp": 360089,
+    "participantFrames": {
+     "1": {
+      "currentGold": 644,
+      "totalGold": 1544,
+      "level": 5
+     },
+     "2": {
+      "currentGold": 695,
+      "totalGold": 1970,
+      "level": 5
+     },
+     "3": {
+      "currentGold": 1259,
+      "totalGold": 2359,
+      "level": 6
+     },
+     "4": {
+      "currentGold": 365,
+      "totalGold": 2015,
+      "level": 5
+     },
+     "5": {
+      "currentGold": 213,
+      "totalGold": 1513,
+      "level": 4
+     },
+     "6": {
+      "currentGold": 587,
+      "totalGold": 2537,
+      "level": 6
+     },
+     "7": {
+      "currentGold": 352,
+      "totalGold": 2452,
+      "level": 5
+     },
+     "8": {
+      "currentGold": 251,
+      "totalGold": 1901,
+      "level": 6
+     },
+     "9": {
+      "currentGold": 648,
+      "totalGold": 2023,
+      "level": 5
+     },
+     "10": {
+      "currentGold": 543,
+      "totalGold": 1943,
+      "level": 4
+     }
+    },
     "events": [
      {
       "killerId": 3,
@@ -98,6 +469,59 @@
     ]
    },
    {
+    "timestamp": 420108,
+    "participantFrames": {
+     "1": {
+      "currentGold": 767,
+      "totalGold": 1667,
+      "level": 6
+     },
+     "2": {
+      "currentGold": 1466,
+      "totalGold": 2741,
+      "level": 6
+     },
+     "3": {
+      "currentGold": 91,
+      "totalGold": 2516,
+      "level": 7
+     },
+     "4": {
+      "currentGold": 901,
+      "totalGold": 2551,
+      "level": 6
+     },
+     "5": {
+      "currentGold": 790,
+      "totalGold": 2090,
+      "level": 5
+     },
+     "6": {
+      "currentGold": 1235,
+      "totalGold": 3185,
+      "level": 8
+     },
+     "7": {
+      "currentGold": 158,
+      "totalGold": 2958,
+      "level": 5
+     },
+     "8": {
+      "currentGold": 529,
+      "totalGold": 2179,
+      "level": 7
+     },
+     "9": {
+      "currentGold": 113,
+      "totalGold": 2188,
+      "level": 5
+     },
+     "10": {
+      "currentGold": 69,
+      "totalGold": 2119,
+      "level": 5
+     }
+    },
     "events": [
      {
       "killerId": 7,
@@ -145,6 +569,59 @@
     ]
    },
    {
+    "timestamp": 480123,
+    "participantFrames": {
+     "1": {
+      "currentGold": 327,
+      "totalGold": 1877,
+      "level": 6
+     },
+     "2": {
+      "currentGold": 238,
+      "totalGold": 2963,
+      "level": 6
+     },
+     "3": {
+      "currentGold": 497,
+      "totalGold": 2922,
+      "level": 7
+     },
+     "4": {
+      "currentGold": 1179,
+      "totalGold": 2829,
+      "level": 6
+     },
+     "5": {
+      "currentGold": 1004,
+      "totalGold": 2304,
+      "level": 5
+     },
+     "6": {
+      "currentGold": 152,
+      "totalGold": 3502,
+      "level": 8
+     },
+     "7": {
+      "currentGold": 480,
+      "totalGold": 3280,
+      "level": 6
+     },
+     "8": {
+      "currentGold": 1101,
+      "totalGold": 2751,
+      "level": 7
+     },
+     "9": {
+      "currentGold": 460,
+      "totalGold": 2535,
+      "level": 5
+     },
+     "10": {
+      "currentGold": 315,
+      "totalGold": 2365,
+      "level": 5
+     }
+    },
     "events": [
      {
       "assistingParticipantIds": [
@@ -163,6 +640,59 @@
     ]
    },
    {
+    "timestamp": 540156,
+    "participantFrames": {
+     "1": {
+      "currentGold": 626,
+      "totalGold": 2176,
+      "level": 7
+     },
+     "2": {
+      "currentGold": 720,
+      "totalGold": 3445,
+      "level": 7
+     },
+     "3": {
+      "currentGold": 877,
+      "totalGold": 3302,
+      "level": 8
+     },
+     "4": {
+      "currentGold": 245,
+      "totalGold": 3020,
+      "level": 6
+     },
+     "5": {
+      "currentGold": 1294,
+      "totalGold": 2594,
+      "level": 6
+     },
+     "6": {
+      "currentGold": 460,
+      "totalGold": 3810,
+      "level": 9
+     },
+     "7": {
+      "currentGold": 1106,
+      "totalGold": 3906,
+      "level": 6
+     },
+     "8": {
+      "currentGold": 252,
+      "totalGold": 3102,
+      "level": 8
+     },
+     "9": {
+      "currentGold": 806,
+      "totalGold": 3281,
+      "level": 6
+     },
+     "10": {
+      "currentGold": 473,
+      "totalGold": 2673,
+      "level": 5
+     }
+    },
     "events": [
      {
       "assistingParticipantIds": [
@@ -194,6 +724,59 @@
     ]
    },
    {
+    "timestamp": 600184,
+    "participantFrames": {
+     "1": {
+      "currentGold": 202,
+      "totalGold": 2352,
+      "level": 7
+     },
+     "2": {
+      "currentGold": 1043,
+      "totalGold": 3768,
+      "level": 8
+     },
+     "3": {
+      "currentGold": 335,
+      "totalGold": 3610,
+      "level": 8
+     },
+     "4": {
+      "currentGold": 606,
+      "totalGold": 3381,
+      "level": 7
+     },
+     "5": {
+      "currentGold": 179,
+      "totalGold": 2829,
+      "level": 6
+     },
+     "6": {
+      "currentGold": 176,
+      "totalGold": 4526,
+      "level": 9
+     },
+     "7": {
+      "currentGold": 118,
+      "totalGold": 4173,
+      "level": 7
+     },
+     "8": {
+      "currentGold": 444,
+      "totalGold": 3294,
+      "level": 9
+     },
+     "9": {
+      "currentGold": 1086,
+      "totalGold": 3561,
+      "level": 7
+     },
+     "10": {
+      "currentGold": 168,
+      "totalGold": 2868,
+      "level": 5
+     }
+    },
     "events": [
      {
       "killerId": 6,
@@ -208,6 +791,59 @@
     ]
    },
    {
+    "timestamp": 660214,
+    "participantFrames": {
+     "1": {
+      "currentGold": 90,
+      "totalGold": 2590,
+      "level": 8
+     },
+     "2": {
+      "currentGold": 91,
+      "totalGold": 3891,
+      "level": 8
+     },
+     "3": {
+      "currentGold": 221,
+      "totalGold": 3746,
+      "level": 9
+     },
+     "4": {
+      "currentGold": 856,
+      "totalGold": 3631,
+      "level": 7
+     },
+     "5": {
+      "currentGold": 407,
+      "totalGold": 3057,
+      "level": 7
+     },
+     "6": {
+      "currentGold": 434,
+      "totalGold": 4784,
+      "level": 10
+     },
+     "7": {
+      "currentGold": 696,
+      "totalGold": 4751,
+      "level": 7
+     },
+     "8": {
+      "currentGold": 314,
+      "totalGold": 3764,
+      "level": 9
+     },
+     "9": {
+      "currentGold": 1358,
+      "totalGold": 3833,
+      "level": 7
+     },
+     "10": {
+      "currentGold": 564,
+      "totalGold": 3264,
+      "level": 6
+     }
+    },
     "events": [
      {
       "killerId": 8,
@@ -252,6 +888,59 @@
     ]
    },
    {
+    "timestamp": 720221,
+    "participantFrames": {
+     "1": {
+      "currentGold": 952,
+      "totalGold": 3452,
+      "level": 9
+     },
+     "2": {
+      "currentGold": 501,
+      "totalGold": 4301,
+      "level": 8
+     },
+     "3": {
+      "currentGold": 510,
+      "totalGold": 4035,
+      "level": 9
+     },
+     "4": {
+      "currentGold": 1560,
+      "totalGold": 4335,
+      "level": 8
+     },
+     "5": {
+      "currentGold": 977,
+      "totalGold": 3627,
+      "level": 7
+     },
+     "6": {
+      "currentGold": 797,
+      "totalGold": 5147,
+      "level": 11
+     },
+     "7": {
+      "currentGold": 1138,
+      "totalGold": 5193,
+      "level": 8
+     },
+     "8": {
+      "currentGold": 866,
+      "totalGold": 4316,
+      "level": 10
+     },
+     "9": {
+      "currentGold": 280,
+      "totalGold": 4080,
+      "level": 7
+     },
+     "10": {
+      "currentGold": 430,
+      "totalGold": 3430,
+      "level": 6
+     }
+    },
     "events": [
      {
       "killerId": 5,
@@ -322,6 +1011,59 @@
     ]
    },
    {
+    "timestamp": 780242,
+    "participantFrames": {
+     "1": {
+      "currentGold": 620,
+      "totalGold": 3720,
+      "level": 9
+     },
+     "2": {
+      "currentGold": 1526,
+      "totalGold": 5326,
+      "level": 10
+     },
+     "3": {
+      "currentGold": 375,
+      "totalGold": 4450,
+      "level": 10
+     },
+     "4": {
+      "currentGold": 146,
+      "totalGold": 4596,
+      "level": 8
+     },
+     "5": {
+      "currentGold": 227,
+      "totalGold": 3827,
+      "level": 8
+     },
+     "6": {
+      "currentGold": 432,
+      "totalGold": 5382,
+      "level": 11
+     },
+     "7": {
+      "currentGold": 254,
+      "totalGold": 5609,
+      "level": 9
+     },
+     "8": {
+      "currentGold": 202,
+      "totalGold": 4552,
+      "level": 10
+     },
+     "9": {
+      "currentGold": 911,
+      "totalGold": 4711,
+      "level": 8
+     },
+     "10": {
+      "currentGold": 518,
+      "totalGold": 3598,
+      "level": 6
+     }
+    },
     "events": [
      {
       "killerId": 2,
@@ -336,6 +1078,59 @@
     ]
    },
    {
+    "timestamp": 840270,
+    "participantFrames": {
+     "1": {
+      "currentGold": 878,
+      "totalGold": 3978,
+      "level": 10
+     },
+     "2": {
+      "currentGold": 148,
+      "totalGold": 5448,
+      "level": 10
+     },
+     "3": {
+      "currentGold": 147,
+      "totalGold": 4573,
+      "level": 10
+     },
+     "4": {
+      "currentGold": 504,
+      "totalGold": 4954,
+      "level": 9
+     },
+     "5": {
+      "currentGold": 448,
+      "totalGold": 4048,
+      "level": 8
+     },
+     "6": {
+      "currentGold": 798,
+      "totalGold": 5748,
+      "level": 12
+     },
+     "7": {
+      "currentGold": 320,
+      "totalGold": 6075,
+      "level": 9
+     },
+     "8": {
+      "currentGold": 219,
+      "totalGold": 5219,
+      "level": 11
+     },
+     "9": {
+      "currentGold": 80,
+      "totalGold": 4930,
+      "level": 9
+     },
+     "10": {
+      "currentGold": 886,
+      "totalGold": 3966,
+      "level": 7
+     }
+    },
     "events": [
      {
       "assistingParticipantIds": [
@@ -367,6 +1162,59 @@
     ]
    },
    {
+    "timestamp": 900295,
+    "participantFrames": {
+     "1": {
+      "currentGold": 52,
+      "totalGold": 4335,
+      "level": 11
+     },
+     "2": {
+      "currentGold": 1246,
+      "totalGold": 6546,
+      "level": 11
+     },
+     "3": {
+      "currentGold": 450,
+      "totalGold": 4875,
+      "level": 10
+     },
+     "4": {
+      "currentGold": 910,
+      "totalGold": 5360,
+      "level": 9
+     },
+     "5": {
+      "currentGold": 1055,
+      "totalGold": 4660,
+      "level": 9
+     },
+     "6": {
+      "currentGold": 113,
+      "totalGold": 6863,
+      "level": 13
+     },
+     "7": {
+      "currentGold": 797,
+      "totalGold": 6557,
+      "level": 10
+     },
+     "8": {
+      "currentGold": 668,
+      "totalGold": 5668,
+      "level": 12
+     },
+     "9": {
+      "currentGold": 253,
+      "totalGold": 5103,
+      "level": 9
+     },
+     "10": {
+      "currentGold": 112,
+      "totalGold": 4192,
+      "level": 7
+     }
+    },
     "events": [
      {
       "killerId": 5,
@@ -441,6 +1289,59 @@
     ]
    },
    {
+    "timestamp": 960306,
+    "participantFrames": {
+     "1": {
+      "currentGold": 257,
+      "totalGold": 4540,
+      "level": 11
+     },
+     "2": {
+      "currentGold": 328,
+      "totalGold": 6878,
+      "level": 11
+     },
+     "3": {
+      "currentGold": 261,
+      "totalGold": 5106,
+      "level": 10
+     },
+     "4": {
+      "currentGold": 1237,
+      "totalGold": 5687,
+      "level": 9
+     },
+     "5": {
+      "currentGold": 1236,
+      "totalGold": 4841,
+      "level": 9
+     },
+     "6": {
+      "currentGold": 317,
+      "totalGold": 7067,
+      "level": 13
+     },
+     "7": {
+      "currentGold": 318,
+      "totalGold": 6833,
+      "level": 10
+     },
+     "8": {
+      "currentGold": 1102,
+      "totalGold": 6107,
+      "level": 12
+     },
+     "9": {
+      "currentGold": 375,
+      "totalGold": 5225,
+      "level": 9
+     },
+     "10": {
+      "currentGold": 299,
+      "totalGold": 4379,
+      "level": 8
+     }
+    },
     "events": [
      {
       "killerId": 2,
@@ -456,6 +1357,59 @@
     ]
    },
    {
+    "timestamp": 1020335,
+    "participantFrames": {
+     "1": {
+      "currentGold": 187,
+      "totalGold": 4770,
+      "level": 11
+     },
+     "2": {
+      "currentGold": 556,
+      "totalGold": 7106,
+      "level": 12
+     },
+     "3": {
+      "currentGold": 748,
+      "totalGold": 5593,
+      "level": 11
+     },
+     "4": {
+      "currentGold": 283,
+      "totalGold": 6033,
+      "level": 10
+     },
+     "5": {
+      "currentGold": 1872,
+      "totalGold": 5477,
+      "level": 9
+     },
+     "6": {
+      "currentGold": 1187,
+      "totalGold": 7937,
+      "level": 14
+     },
+     "7": {
+      "currentGold": 565,
+      "totalGold": 7085,
+      "level": 10
+     },
+     "8": {
+      "currentGold": 202,
+      "totalGold": 6407,
+      "level": 12
+     },
+     "9": {
+      "currentGold": 498,
+      "totalGold": 5348,
+      "level": 9
+     },
+     "10": {
+      "currentGold": 119,
+      "totalGold": 4604,
+      "level": 8
+     }
+    },
     "events": [
      {
       "assistingParticipantIds": [
@@ -491,6 +1445,59 @@
     ]
    },
    {
+    "timestamp": 1080368,
+    "participantFrames": {
+     "1": {
+      "currentGold": 1253,
+      "totalGold": 5836,
+      "level": 12
+     },
+     "2": {
+      "currentGold": 1081,
+      "totalGold": 7631,
+      "level": 12
+     },
+     "3": {
+      "currentGold": 293,
+      "totalGold": 5863,
+      "level": 11
+     },
+     "4": {
+      "currentGold": 547,
+      "totalGold": 6297,
+      "level": 10
+     },
+     "5": {
+      "currentGold": 246,
+      "totalGold": 5801,
+      "level": 9
+     },
+     "6": {
+      "currentGold": 287,
+      "totalGold": 8187,
+      "level": 14
+     },
+     "7": {
+      "currentGold": 457,
+      "totalGold": 7727,
+      "level": 11
+     },
+     "8": {
+      "currentGold": 412,
+      "totalGold": 6617,
+      "level": 12
+     },
+     "9": {
+      "currentGold": 620,
+      "totalGold": 5470,
+      "level": 9
+     },
+     "10": {
+      "currentGold": 323,
+      "totalGold": 4809,
+      "level": 9
+     }
+    },
     "events": [
      {
       "assistingParticipantIds": [
@@ -535,6 +1542,59 @@
     ]
    },
    {
+    "timestamp": 1140388,
+    "participantFrames": {
+     "1": {
+      "currentGold": 206,
+      "totalGold": 6089,
+      "level": 12
+     },
+     "2": {
+      "currentGold": 155,
+      "totalGold": 7830,
+      "level": 12
+     },
+     "3": {
+      "currentGold": 284,
+      "totalGold": 6204,
+      "level": 11
+     },
+     "4": {
+      "currentGold": 913,
+      "totalGold": 6663,
+      "level": 11
+     },
+     "5": {
+      "currentGold": 665,
+      "totalGold": 6220,
+      "level": 10
+     },
+     "6": {
+      "currentGold": 1303,
+      "totalGold": 9203,
+      "level": 14
+     },
+     "7": {
+      "currentGold": 754,
+      "totalGold": 8024,
+      "level": 11
+     },
+     "8": {
+      "currentGold": 549,
+      "totalGold": 6754,
+      "level": 13
+     },
+     "9": {
+      "currentGold": 742,
+      "totalGold": 5592,
+      "level": 9
+     },
+     "10": {
+      "currentGold": 100,
+      "totalGold": 4985,
+      "level": 9
+     }
+    },
     "events": [
      {
       "killerId": 6,
@@ -562,6 +1622,59 @@
     ]
    },
    {
+    "timestamp": 1200408,
+    "participantFrames": {
+     "1": {
+      "currentGold": 974,
+      "totalGold": 6857,
+      "level": 13
+     },
+     "2": {
+      "currentGold": 277,
+      "totalGold": 7952,
+      "level": 12
+     },
+     "3": {
+      "currentGold": 414,
+      "totalGold": 6334,
+      "level": 11
+     },
+     "4": {
+      "currentGold": 230,
+      "totalGold": 6855,
+      "level": 11
+     },
+     "5": {
+      "currentGold": 523,
+      "totalGold": 6478,
+      "level": 10
+     },
+     "6": {
+      "currentGold": 2170,
+      "totalGold": 10070,
+      "level": 15
+     },
+     "7": {
+      "currentGold": 1397,
+      "totalGold": 8667,
+      "level": 12
+     },
+     "8": {
+      "currentGold": 1590,
+      "totalGold": 7795,
+      "level": 13
+     },
+     "9": {
+      "currentGold": 915,
+      "totalGold": 5765,
+      "level": 9
+     },
+     "10": {
+      "currentGold": 460,
+      "totalGold": 5350,
+      "level": 9
+     }
+    },
     "events": [
      {
       "assistingParticipantIds": [
@@ -615,6 +1728,59 @@
     ]
    },
    {
+    "timestamp": 1260409,
+    "participantFrames": {
+     "1": {
+      "currentGold": 1467,
+      "totalGold": 7355,
+      "level": 13
+     },
+     "2": {
+      "currentGold": 859,
+      "totalGold": 8534,
+      "level": 13
+     },
+     "3": {
+      "currentGold": 571,
+      "totalGold": 6491,
+      "level": 11
+     },
+     "4": {
+      "currentGold": 568,
+      "totalGold": 7193,
+      "level": 11
+     },
+     "5": {
+      "currentGold": 700,
+      "totalGold": 6655,
+      "level": 10
+     },
+     "6": {
+      "currentGold": 657,
+      "totalGold": 10487,
+      "level": 16
+     },
+     "7": {
+      "currentGold": 333,
+      "totalGold": 9003,
+      "level": 13
+     },
+     "8": {
+      "currentGold": 182,
+      "totalGold": 8437,
+      "level": 14
+     },
+     "9": {
+      "currentGold": 1037,
+      "totalGold": 5887,
+      "level": 9
+     },
+     "10": {
+      "currentGold": 657,
+      "totalGold": 5547,
+      "level": 9
+     }
+    },
     "events": [
      {
       "killerId": 8,
@@ -642,6 +1808,59 @@
     ]
    },
    {
+    "timestamp": 1320429,
+    "participantFrames": {
+     "1": {
+      "currentGold": 438,
+      "totalGold": 7726,
+      "level": 14
+     },
+     "2": {
+      "currentGold": 168,
+      "totalGold": 8993,
+      "level": 13
+     },
+     "3": {
+      "currentGold": 826,
+      "totalGold": 6746,
+      "level": 11
+     },
+     "4": {
+      "currentGold": 833,
+      "totalGold": 7458,
+      "level": 11
+     },
+     "5": {
+      "currentGold": 254,
+      "totalGold": 6909,
+      "level": 10
+     },
+     "6": {
+      "currentGold": 1032,
+      "totalGold": 10862,
+      "level": 16
+     },
+     "7": {
+      "currentGold": 570,
+      "totalGold": 9239,
+      "level": 13
+     },
+     "8": {
+      "currentGold": 750,
+      "totalGold": 9005,
+      "level": 14
+     },
+     "9": {
+      "currentGold": 1160,
+      "totalGold": 6010,
+      "level": 9
+     },
+     "10": {
+      "currentGold": 943,
+      "totalGold": 5839,
+      "level": 10
+     }
+    },
     "events": [
      {
       "assistingParticipantIds": [
@@ -675,6 +1894,59 @@
     ]
    },
    {
+    "timestamp": 1380433,
+    "participantFrames": {
+     "1": {
+      "currentGold": 1087,
+      "totalGold": 8375,
+      "level": 14
+     },
+     "2": {
+      "currentGold": 130,
+      "totalGold": 10305,
+      "level": 14
+     },
+     "3": {
+      "currentGold": 1282,
+      "totalGold": 7202,
+      "level": 12
+     },
+     "4": {
+      "currentGold": 955,
+      "totalGold": 7580,
+      "level": 12
+     },
+     "5": {
+      "currentGold": 499,
+      "totalGold": 7154,
+      "level": 11
+     },
+     "6": {
+      "currentGold": 299,
+      "totalGold": 11454,
+      "level": 17
+     },
+     "7": {
+      "currentGold": 842,
+      "totalGold": 9517,
+      "level": 13
+     },
+     "8": {
+      "currentGold": 275,
+      "totalGold": 9229,
+      "level": 14
+     },
+     "9": {
+      "currentGold": 1282,
+      "totalGold": 6132,
+      "level": 9
+     },
+     "10": {
+      "currentGold": 425,
+      "totalGold": 6020,
+      "level": 10
+     }
+    },
     "events": [
      {
       "assistingParticipantIds": [
@@ -744,6 +2016,59 @@
     ]
    },
    {
+    "timestamp": 1440466,
+    "participantFrames": {
+     "1": {
+      "currentGold": 272,
+      "totalGold": 8760,
+      "level": 15
+     },
+     "2": {
+      "currentGold": 620,
+      "totalGold": 10795,
+      "level": 14
+     },
+     "3": {
+      "currentGold": 698,
+      "totalGold": 7494,
+      "level": 12
+     },
+     "4": {
+      "currentGold": 1561,
+      "totalGold": 8186,
+      "level": 12
+     },
+     "5": {
+      "currentGold": 738,
+      "totalGold": 7394,
+      "level": 11
+     },
+     "6": {
+      "currentGold": 212,
+      "totalGold": 11667,
+      "level": 17
+     },
+     "7": {
+      "currentGold": 1240,
+      "totalGold": 9914,
+      "level": 14
+     },
+     "8": {
+      "currentGold": 1069,
+      "totalGold": 9963,
+      "level": 14
+     },
+     "9": {
+      "currentGold": 1404,
+      "totalGold": 6255,
+      "level": 9
+     },
+     "10": {
+      "currentGold": 748,
+      "totalGold": 6344,
+      "level": 10
+     }
+    },
     "events": [
      {
       "killerId": 8,
@@ -787,6 +2112,59 @@
     ]
    },
    {
+    "timestamp": 1500494,
+    "participantFrames": {
+     "1": {
+      "currentGold": 160,
+      "totalGold": 8998,
+      "level": 15
+     },
+     "2": {
+      "currentGold": 324,
+      "totalGold": 10999,
+      "level": 15
+     },
+     "3": {
+      "currentGold": 821,
+      "totalGold": 7616,
+      "level": 12
+     },
+     "4": {
+      "currentGold": 382,
+      "totalGold": 8682,
+      "level": 12
+     },
+     "5": {
+      "currentGold": 943,
+      "totalGold": 7598,
+      "level": 11
+     },
+     "6": {
+      "currentGold": 1259,
+      "totalGold": 12714,
+      "level": 17
+     },
+     "7": {
+      "currentGold": 316,
+      "totalGold": 10621,
+      "level": 15
+     },
+     "8": {
+      "currentGold": 1218,
+      "totalGold": 10173,
+      "level": 14
+     },
+     "9": {
+      "currentGold": 1552,
+      "totalGold": 6402,
+      "level": 9
+     },
+     "10": {
+      "currentGold": 464,
+      "totalGold": 6559,
+      "level": 11
+     }
+    },
     "events": [
      {
       "assistingParticipantIds": [
@@ -816,6 +2194,59 @@
     ]
    },
    {
+    "timestamp": 1560526,
+    "participantFrames": {
+     "1": {
+      "currentGold": 551,
+      "totalGold": 9389,
+      "level": 16
+     },
+     "2": {
+      "currentGold": 881,
+      "totalGold": 11556,
+      "level": 15
+     },
+     "3": {
+      "currentGold": 344,
+      "totalGold": 7964,
+      "level": 13
+     },
+     "4": {
+      "currentGold": 1250,
+      "totalGold": 9550,
+      "level": 12
+     },
+     "5": {
+      "currentGold": 1211,
+      "totalGold": 7866,
+      "level": 12
+     },
+     "6": {
+      "currentGold": 1487,
+      "totalGold": 12941,
+      "level": 18
+     },
+     "7": {
+      "currentGold": 468,
+      "totalGold": 11173,
+      "level": 15
+     },
+     "8": {
+      "currentGold": 1653,
+      "totalGold": 10608,
+      "level": 15
+     },
+     "9": {
+      "currentGold": 1675,
+      "totalGold": 6525,
+      "level": 9
+     },
+     "10": {
+      "currentGold": 283,
+      "totalGold": 6778,
+      "level": 11
+     }
+    },
     "events": [
      {
       "buildingType": "TOWER_BUILDING",
@@ -861,6 +2292,59 @@
     ]
    },
    {
+    "timestamp": 1620552,
+    "participantFrames": {
+     "1": {
+      "currentGold": 1301,
+      "totalGold": 10139,
+      "level": 16
+     },
+     "2": {
+      "currentGold": 264,
+      "totalGold": 12989,
+      "level": 16
+     },
+     "3": {
+      "currentGold": 290,
+      "totalGold": 8260,
+      "level": 13
+     },
+     "4": {
+      "currentGold": 619,
+      "totalGold": 10354,
+      "level": 13
+     },
+     "5": {
+      "currentGold": 1702,
+      "totalGold": 8357,
+      "level": 12
+     },
+     "6": {
+      "currentGold": 2343,
+      "totalGold": 13798,
+      "level": 18
+     },
+     "7": {
+      "currentGold": 640,
+      "totalGold": 11345,
+      "level": 15
+     },
+     "8": {
+      "currentGold": 686,
+      "totalGold": 10780,
+      "level": 15
+     },
+     "9": {
+      "currentGold": 1848,
+      "totalGold": 6698,
+      "level": 9
+     },
+     "10": {
+      "currentGold": 119,
+      "totalGold": 7064,
+      "level": 11
+     }
+    },
     "events": [
      {
       "assistingParticipantIds": [
@@ -930,6 +2414,59 @@
     ]
    },
    {
+    "timestamp": 1680558,
+    "participantFrames": {
+     "1": {
+      "currentGold": 297,
+      "totalGold": 10275,
+      "level": 16
+     },
+     "2": {
+      "currentGold": 387,
+      "totalGold": 13111,
+      "level": 16
+     },
+     "3": {
+      "currentGold": 860,
+      "totalGold": 8830,
+      "level": 14
+     },
+     "4": {
+      "currentGold": 247,
+      "totalGold": 10932,
+      "level": 13
+     },
+     "5": {
+      "currentGold": 46,
+      "totalGold": 8802,
+      "level": 13
+     },
+     "6": {
+      "currentGold": 383,
+      "totalGold": 14438,
+      "level": 19
+     },
+     "7": {
+      "currentGold": 179,
+      "totalGold": 12064,
+      "level": 15
+     },
+     "8": {
+      "currentGold": 81,
+      "totalGold": 11476,
+      "level": 15
+     },
+     "9": {
+      "currentGold": 1970,
+      "totalGold": 6820,
+      "level": 9
+     },
+     "10": {
+      "currentGold": 363,
+      "totalGold": 7308,
+      "level": 12
+     }
+    },
     "events": [
      {
       "assistingParticipantIds": [
@@ -970,6 +2507,59 @@
     ]
    },
    {
+    "timestamp": 1740560,
+    "participantFrames": {
+     "1": {
+      "currentGold": 634,
+      "totalGold": 10611,
+      "level": 17
+     },
+     "2": {
+      "currentGold": 1359,
+      "totalGold": 14084,
+      "level": 16
+     },
+     "3": {
+      "currentGold": 183,
+      "totalGold": 8952,
+      "level": 14
+     },
+     "4": {
+      "currentGold": 455,
+      "totalGold": 11140,
+      "level": 14
+     },
+     "5": {
+      "currentGold": 327,
+      "totalGold": 9082,
+      "level": 13
+     },
+     "6": {
+      "currentGold": 1171,
+      "totalGold": 15226,
+      "level": 19
+     },
+     "7": {
+      "currentGold": 1743,
+      "totalGold": 13632,
+      "level": 16
+     },
+     "8": {
+      "currentGold": 608,
+      "totalGold": 12003,
+      "level": 16
+     },
+     "9": {
+      "currentGold": 2093,
+      "totalGold": 6943,
+      "level": 9
+     },
+     "10": {
+      "currentGold": 324,
+      "totalGold": 7669,
+      "level": 12
+     }
+    },
     "events": [
      {
       "assistingParticipantIds": [
@@ -1049,6 +2639,59 @@
     ]
    },
    {
+    "timestamp": 1800569,
+    "participantFrames": {
+     "1": {
+      "currentGold": 766,
+      "totalGold": 10734,
+      "level": 17
+     },
+     "2": {
+      "currentGold": 231,
+      "totalGold": 14206,
+      "level": 16
+     },
+     "3": {
+      "currentGold": 305,
+      "totalGold": 9075,
+      "level": 14
+     },
+     "4": {
+      "currentGold": 701,
+      "totalGold": 11386,
+      "level": 14
+     },
+     "5": {
+      "currentGold": 640,
+      "totalGold": 9395,
+      "level": 13
+     },
+     "6": {
+      "currentGold": 1746,
+      "totalGold": 15801,
+      "level": 20
+     },
+     "7": {
+      "currentGold": 2227,
+      "totalGold": 14117,
+      "level": 17
+     },
+     "8": {
+      "currentGold": 331,
+      "totalGold": 12125,
+      "level": 16
+     },
+     "9": {
+      "currentGold": 2215,
+      "totalGold": 7065,
+      "level": 9
+     },
+     "10": {
+      "currentGold": 500,
+      "totalGold": 7846,
+      "level": 13
+     }
+    },
     "events": [
      {
       "assistingParticipantIds": [
@@ -1081,6 +2724,59 @@
     ]
    },
    {
+    "timestamp": 1860602,
+    "participantFrames": {
+     "1": {
+      "currentGold": 1274,
+      "totalGold": 11241,
+      "level": 17
+     },
+     "2": {
+      "currentGold": 1518,
+      "totalGold": 15497,
+      "level": 17
+     },
+     "3": {
+      "currentGold": 1116,
+      "totalGold": 9886,
+      "level": 15
+     },
+     "4": {
+      "currentGold": 847,
+      "totalGold": 12082,
+      "level": 14
+     },
+     "5": {
+      "currentGold": 51,
+      "totalGold": 9656,
+      "level": 13
+     },
+     "6": {
+      "currentGold": 1274,
+      "totalGold": 16148,
+      "level": 20
+     },
+     "7": {
+      "currentGold": 1778,
+      "totalGold": 15068,
+      "level": 17
+     },
+     "8": {
+      "currentGold": 1481,
+      "totalGold": 13276,
+      "level": 17
+     },
+     "9": {
+      "currentGold": 2487,
+      "totalGold": 7337,
+      "level": 9
+     },
+     "10": {
+      "currentGold": 912,
+      "totalGold": 8257,
+      "level": 13
+     }
+    },
     "events": [
      {
       "assistingParticipantIds": [
@@ -1152,6 +2848,59 @@
     ]
    },
    {
+    "timestamp": 1920618,
+    "participantFrames": {
+     "1": {
+      "currentGold": 1554,
+      "totalGold": 11521,
+      "level": 18
+     },
+     "2": {
+      "currentGold": 765,
+      "totalGold": 15619,
+      "level": 17
+     },
+     "3": {
+      "currentGold": 139,
+      "totalGold": 10008,
+      "level": 15
+     },
+     "4": {
+      "currentGold": 639,
+      "totalGold": 12474,
+      "level": 15
+     },
+     "5": {
+      "currentGold": 227,
+      "totalGold": 9832,
+      "level": 14
+     },
+     "6": {
+      "currentGold": 1601,
+      "totalGold": 16475,
+      "level": 20
+     },
+     "7": {
+      "currentGold": 573,
+      "totalGold": 15563,
+      "level": 18
+     },
+     "8": {
+      "currentGold": 357,
+      "totalGold": 14202,
+      "level": 17
+     },
+     "9": {
+      "currentGold": 2610,
+      "totalGold": 7460,
+      "level": 9
+     },
+     "10": {
+      "currentGold": 244,
+      "totalGold": 8490,
+      "level": 13
+     }
+    },
     "events": [
      {
       "assistingParticipantIds": [
@@ -1182,6 +2931,59 @@
     ]
    },
    {
+    "timestamp": 1980645,
+    "participantFrames": {
+     "1": {
+      "currentGold": 201,
+      "totalGold": 11819,
+      "level": 18
+     },
+     "2": {
+      "currentGold": 1151,
+      "totalGold": 16006,
+      "level": 17
+     },
+     "3": {
+      "currentGold": 295,
+      "totalGold": 10915,
+      "level": 15
+     },
+     "4": {
+      "currentGold": 162,
+      "totalGold": 12596,
+      "level": 15
+     },
+     "5": {
+      "currentGold": 404,
+      "totalGold": 10009,
+      "level": 14
+     },
+     "6": {
+      "currentGold": 2749,
+      "totalGold": 17624,
+      "level": 20
+     },
+     "7": {
+      "currentGold": 2242,
+      "totalGold": 17231,
+      "level": 18
+     },
+     "8": {
+      "currentGold": 221,
+      "totalGold": 15216,
+      "level": 18
+     },
+     "9": {
+      "currentGold": 2782,
+      "totalGold": 7632,
+      "level": 9
+     },
+     "10": {
+      "currentGold": 1221,
+      "totalGold": 9466,
+      "level": 14
+     }
+    },
     "events": [
      {
       "assistingParticipantIds": [
@@ -1302,6 +3104,59 @@
     ]
    },
    {
+    "timestamp": 2040661,
+    "participantFrames": {
+     "1": {
+      "currentGold": 174,
+      "totalGold": 13097,
+      "level": 19
+     },
+     "2": {
+      "currentGold": 1488,
+      "totalGold": 16342,
+      "level": 18
+     },
+     "3": {
+      "currentGold": 466,
+      "totalGold": 11385,
+      "level": 16
+     },
+     "4": {
+      "currentGold": 759,
+      "totalGold": 13194,
+      "level": 15
+     },
+     "5": {
+      "currentGold": 769,
+      "totalGold": 10374,
+      "level": 14
+     },
+     "6": {
+      "currentGold": 1214,
+      "totalGold": 17788,
+      "level": 20
+     },
+     "7": {
+      "currentGold": 2646,
+      "totalGold": 17635,
+      "level": 18
+     },
+     "8": {
+      "currentGold": 344,
+      "totalGold": 15338,
+      "level": 18
+     },
+     "9": {
+      "currentGold": 2905,
+      "totalGold": 7755,
+      "level": 9
+     },
+     "10": {
+      "currentGold": 247,
+      "totalGold": 9642,
+      "level": 14
+     }
+    },
     "events": [
      {
       "assistingParticipantIds": [
@@ -1320,6 +3175,59 @@
     ]
    },
    {
+    "timestamp": 2100677,
+    "participantFrames": {
+     "1": {
+      "currentGold": 349,
+      "totalGold": 13271,
+      "level": 19
+     },
+     "2": {
+      "currentGold": 2187,
+      "totalGold": 17047,
+      "level": 18
+     },
+     "3": {
+      "currentGold": 809,
+      "totalGold": 11728,
+      "level": 16
+     },
+     "4": {
+      "currentGold": 1750,
+      "totalGold": 14184,
+      "level": 16
+     },
+     "5": {
+      "currentGold": 1003,
+      "totalGold": 10608,
+      "level": 15
+     },
+     "6": {
+      "currentGold": 1070,
+      "totalGold": 18144,
+      "level": 20
+     },
+     "7": {
+      "currentGold": 468,
+      "totalGold": 18157,
+      "level": 18
+     },
+     "8": {
+      "currentGold": 1516,
+      "totalGold": 15460,
+      "level": 18
+     },
+     "9": {
+      "currentGold": 3027,
+      "totalGold": 7877,
+      "level": 9
+     },
+     "10": {
+      "currentGold": 627,
+      "totalGold": 10022,
+      "level": 15
+     }
+    },
     "events": [
      {
       "killerId": 2,
@@ -1363,6 +3271,59 @@
     ]
    },
    {
+    "timestamp": 2160687,
+    "participantFrames": {
+     "1": {
+      "currentGold": 653,
+      "totalGold": 13576,
+      "level": 19
+     },
+     "2": {
+      "currentGold": 2995,
+      "totalGold": 17854,
+      "level": 18
+     },
+     "3": {
+      "currentGold": 1373,
+      "totalGold": 12292,
+      "level": 16
+     },
+     "4": {
+      "currentGold": 608,
+      "totalGold": 14492,
+      "level": 16
+     },
+     "5": {
+      "currentGold": 1264,
+      "totalGold": 10869,
+      "level": 15
+     },
+     "6": {
+      "currentGold": 1333,
+      "totalGold": 18407,
+      "level": 20
+     },
+     "7": {
+      "currentGold": 90,
+      "totalGold": 18279,
+      "level": 18
+     },
+     "8": {
+      "currentGold": 660,
+      "totalGold": 15704,
+      "level": 18
+     },
+     "9": {
+      "currentGold": 3149,
+      "totalGold": 7999,
+      "level": 9
+     },
+     "10": {
+      "currentGold": 823,
+      "totalGold": 10219,
+      "level": 15
+     }
+    },
     "events": [
      {
       "assistingParticipantIds": [
@@ -1415,6 +3376,59 @@
     ]
    },
    {
+    "timestamp": 2220702,
+    "participantFrames": {
+     "1": {
+      "currentGold": 880,
+      "totalGold": 13802,
+      "level": 19
+     },
+     "2": {
+      "currentGold": 1000,
+      "totalGold": 18189,
+      "level": 18
+     },
+     "3": {
+      "currentGold": 1598,
+      "totalGold": 12518,
+      "level": 17
+     },
+     "4": {
+      "currentGold": 87,
+      "totalGold": 14692,
+      "level": 16
+     },
+     "5": {
+      "currentGold": 1546,
+      "totalGold": 11151,
+      "level": 15
+     },
+     "6": {
+      "currentGold": 2270,
+      "totalGold": 19344,
+      "level": 20
+     },
+     "7": {
+      "currentGold": 997,
+      "totalGold": 19186,
+      "level": 18
+     },
+     "8": {
+      "currentGold": 782,
+      "totalGold": 15826,
+      "level": 18
+     },
+     "9": {
+      "currentGold": 3272,
+      "totalGold": 8122,
+      "level": 9
+     },
+     "10": {
+      "currentGold": 1000,
+      "totalGold": 10395,
+      "level": 15
+     }
+    },
     "events": [
      {
       "assistingParticipantIds": [
@@ -1475,6 +3489,59 @@
     ]
    },
    {
+    "timestamp": 2280717,
+    "participantFrames": {
+     "1": {
+      "currentGold": 1002,
+      "totalGold": 13924,
+      "level": 19
+     },
+     "2": {
+      "currentGold": 436,
+      "totalGold": 18625,
+      "level": 18
+     },
+     "3": {
+      "currentGold": 421,
+      "totalGold": 12640,
+      "level": 17
+     },
+     "4": {
+      "currentGold": 397,
+      "totalGold": 15001,
+      "level": 16
+     },
+     "5": {
+      "currentGold": 1727,
+      "totalGold": 11332,
+      "level": 15
+     },
+     "6": {
+      "currentGold": 4945,
+      "totalGold": 20164,
+      "level": 20
+     },
+     "7": {
+      "currentGold": 1496,
+      "totalGold": 20190,
+      "level": 18
+     },
+     "8": {
+      "currentGold": 1367,
+      "totalGold": 16411,
+      "level": 18
+     },
+     "9": {
+      "currentGold": 3544,
+      "totalGold": 8394,
+      "level": 10
+     },
+     "10": {
+      "currentGold": 1340,
+      "totalGold": 10735,
+      "level": 16
+     }
+    },
     "events": [
      {
       "killerId": 6,
@@ -1528,6 +3595,59 @@
     ]
    },
    {
+    "timestamp": 2340749,
+    "participantFrames": {
+     "1": {
+      "currentGold": 503,
+      "totalGold": 14495,
+      "level": 20
+     },
+     "2": {
+      "currentGold": 559,
+      "totalGold": 18748,
+      "level": 18
+     },
+     "3": {
+      "currentGold": 672,
+      "totalGold": 12891,
+      "level": 17
+     },
+     "4": {
+      "currentGold": 519,
+      "totalGold": 15123,
+      "level": 16
+     },
+     "5": {
+      "currentGold": 1971,
+      "totalGold": 11576,
+      "level": 15
+     },
+     "6": {
+      "currentGold": 1350,
+      "totalGold": 20368,
+      "level": 20
+     },
+     "7": {
+      "currentGold": 2266,
+      "totalGold": 20960,
+      "level": 18
+     },
+     "8": {
+      "currentGold": 1938,
+      "totalGold": 16982,
+      "level": 18
+     },
+     "9": {
+      "currentGold": 3667,
+      "totalGold": 8516,
+      "level": 10
+     },
+     "10": {
+      "currentGold": 1517,
+      "totalGold": 10912,
+      "level": 16
+     }
+    },
     "events": [
      {
       "killerId": 7,
@@ -1566,9 +3686,115 @@
     ]
    },
    {
+    "timestamp": 2400781,
+    "participantFrames": {
+     "1": {
+      "currentGold": 715,
+      "totalGold": 14707,
+      "level": 20
+     },
+     "2": {
+      "currentGold": 1240,
+      "totalGold": 19429,
+      "level": 18
+     },
+     "3": {
+      "currentGold": 992,
+      "totalGold": 13211,
+      "level": 17
+     },
+     "4": {
+      "currentGold": 728,
+      "totalGold": 15333,
+      "level": 16
+     },
+     "5": {
+      "currentGold": 2148,
+      "totalGold": 11753,
+      "level": 15
+     },
+     "6": {
+      "currentGold": 2092,
+      "totalGold": 21111,
+      "level": 20
+     },
+     "7": {
+      "currentGold": 2559,
+      "totalGold": 21253,
+      "level": 18
+     },
+     "8": {
+      "currentGold": 365,
+      "totalGold": 17309,
+      "level": 18
+     },
+     "9": {
+      "currentGold": 3789,
+      "totalGold": 8639,
+      "level": 10
+     },
+     "10": {
+      "currentGold": 1698,
+      "totalGold": 11093,
+      "level": 16
+     }
+    },
     "events": []
    },
    {
+    "timestamp": 2460794,
+    "participantFrames": {
+     "1": {
+      "currentGold": 62,
+      "totalGold": 14854,
+      "level": 20
+     },
+     "2": {
+      "currentGold": 2233,
+      "totalGold": 20922,
+      "level": 18
+     },
+     "3": {
+      "currentGold": 388,
+      "totalGold": 13407,
+      "level": 17
+     },
+     "4": {
+      "currentGold": 61,
+      "totalGold": 15480,
+      "level": 16
+     },
+     "5": {
+      "currentGold": 2349,
+      "totalGold": 11954,
+      "level": 15
+     },
+     "6": {
+      "currentGold": 3690,
+      "totalGold": 22708,
+      "level": 20
+     },
+     "7": {
+      "currentGold": 3473,
+      "totalGold": 22167,
+      "level": 18
+     },
+     "8": {
+      "currentGold": 829,
+      "totalGold": 18273,
+      "level": 18
+     },
+     "9": {
+      "currentGold": 3911,
+      "totalGold": 8761,
+      "level": 10
+     },
+     "10": {
+      "currentGold": 1877,
+      "totalGold": 11673,
+      "level": 17
+     }
+    },
     "events": [
      {
       "assistingParticipantIds": [
@@ -1687,6 +3913,59 @@
     ]
    },
    {
+    "timestamp": 2520824,
+    "participantFrames": {
+     "1": {
+      "currentGold": 868,
+      "totalGold": 15660,
+      "level": 20
+     },
+     "2": {
+      "currentGold": 1856,
+      "totalGold": 21044,
+      "level": 18
+     },
+     "3": {
+      "currentGold": 674,
+      "totalGold": 13694,
+      "level": 18
+     },
+     "4": {
+      "currentGold": 665,
+      "totalGold": 16084,
+      "level": 17
+     },
+     "5": {
+      "currentGold": 553,
+      "totalGold": 12457,
+      "level": 16
+     },
+     "6": {
+      "currentGold": 3565,
+      "totalGold": 23084,
+      "level": 20
+     },
+     "7": {
+      "currentGold": 4557,
+      "totalGold": 23251,
+      "level": 18
+     },
+     "8": {
+      "currentGold": 981,
+      "totalGold": 18425,
+      "level": 18
+     },
+     "9": {
+      "currentGold": 4059,
+      "totalGold": 8909,
+      "level": 10
+     },
+     "10": {
+      "currentGold": 204,
+      "totalGold": 11904,
+      "level": 17
+     }
+    },
     "events": [
      {
       "buildingType": "TOWER_BUILDING",
@@ -1726,6 +4005,59 @@
     ]
    },
    {
+    "timestamp": 2580840,
+    "participantFrames": {
+     "1": {
+      "currentGold": 386,
+      "totalGold": 16053,
+      "level": 20
+     },
+     "2": {
+      "currentGold": 1978,
+      "totalGold": 21167,
+      "level": 18
+     },
+     "3": {
+      "currentGold": 1151,
+      "totalGold": 14170,
+      "level": 18
+     },
+     "4": {
+      "currentGold": 998,
+      "totalGold": 16417,
+      "level": 17
+     },
+     "5": {
+      "currentGold": 923,
+      "totalGold": 12828,
+      "level": 16
+     },
+     "6": {
+      "currentGold": 3688,
+      "totalGold": 23206,
+      "level": 20
+     },
+     "7": {
+      "currentGold": 4615,
+      "totalGold": 23814,
+      "level": 18
+     },
+     "8": {
+      "currentGold": 1794,
+      "totalGold": 19243,
+      "level": 18
+     },
+     "9": {
+      "currentGold": 4181,
+      "totalGold": 9031,
+      "level": 10
+     },
+     "10": {
+      "currentGold": 505,
+      "totalGold": 12205,
+      "level": 17
+     }
+    },
     "events": [
      {
       "killerId": 8,
@@ -1753,6 +4085,59 @@
     ]
    },
    {
+    "timestamp": 2640859,
+    "participantFrames": {
+     "1": {
+      "currentGold": 703,
+      "totalGold": 16370,
+      "level": 20
+     },
+     "2": {
+      "currentGold": 2344,
+      "totalGold": 21538,
+      "level": 18
+     },
+     "3": {
+      "currentGold": 123,
+      "totalGold": 14292,
+      "level": 18
+     },
+     "4": {
+      "currentGold": 1120,
+      "totalGold": 16539,
+      "level": 17
+     },
+     "5": {
+      "currentGold": 1099,
+      "totalGold": 13004,
+      "level": 16
+     },
+     "6": {
+      "currentGold": 4224,
+      "totalGold": 23742,
+      "level": 20
+     },
+     "7": {
+      "currentGold": 5181,
+      "totalGold": 24380,
+      "level": 18
+     },
+     "8": {
+      "currentGold": 2288,
+      "totalGold": 19742,
+      "level": 18
+     },
+     "9": {
+      "currentGold": 4304,
+      "totalGold": 9153,
+      "level": 10
+     },
+     "10": {
+      "currentGold": 765,
+      "totalGold": 12470,
+      "level": 18
+     }
+    },
     "events": [
      {
       "assistingParticipantIds": [
@@ -1771,6 +4156,59 @@
     ]
    },
    {
+    "timestamp": 2700883,
+    "participantFrames": {
+     "1": {
+      "currentGold": 1348,
+      "totalGold": 17015,
+      "level": 20
+     },
+     "2": {
+      "currentGold": 2820,
+      "totalGold": 22513,
+      "level": 18
+     },
+     "3": {
+      "currentGold": 662,
+      "totalGold": 14831,
+      "level": 18
+     },
+     "4": {
+      "currentGold": 1839,
+      "totalGold": 17263,
+      "level": 18
+     },
+     "5": {
+      "currentGold": 1426,
+      "totalGold": 13331,
+      "level": 16
+     },
+     "6": {
+      "currentGold": 4522,
+      "totalGold": 24041,
+      "level": 20
+     },
+     "7": {
+      "currentGold": 5423,
+      "totalGold": 24621,
+      "level": 18
+     },
+     "8": {
+      "currentGold": 2543,
+      "totalGold": 19997,
+      "level": 18
+     },
+     "9": {
+      "currentGold": 4426,
+      "totalGold": 9276,
+      "level": 10
+     },
+     "10": {
+      "currentGold": 484,
+      "totalGold": 12689,
+      "level": 18
+     }
+    },
     "events": [
      {
       "killerId": 2,
@@ -1820,6 +4258,59 @@
     ]
    },
    {
+    "timestamp": 2751661,
+    "participantFrames": {
+     "1": {
+      "currentGold": 1863,
+      "totalGold": 17530,
+      "level": 20
+     },
+     "2": {
+      "currentGold": 2715,
+      "totalGold": 22909,
+      "level": 18
+     },
+     "3": {
+      "currentGold": 1119,
+      "totalGold": 15288,
+      "level": 18
+     },
+     "4": {
+      "currentGold": 3365,
+      "totalGold": 18789,
+      "level": 18
+     },
+     "5": {
+      "currentGold": 2265,
+      "totalGold": 14170,
+      "level": 17
+     },
+     "6": {
+      "currentGold": 4125,
+      "totalGold": 24144,
+      "level": 20
+     },
+     "7": {
+      "currentGold": 5466,
+      "totalGold": 25164,
+      "level": 18
+     },
+     "8": {
+      "currentGold": 2646,
+      "totalGold": 20099,
+      "level": 18
+     },
+     "9": {
+      "currentGold": 4529,
+      "totalGold": 9379,
+      "level": 10
+     },
+     "10": {
+      "currentGold": 632,
+      "totalGold": 12837,
+      "level": 18
+     }
+    },
     "events": [
      {
       "buildingType": "INHIBITOR_BUILDING",

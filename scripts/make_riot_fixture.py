@@ -13,9 +13,13 @@ OUT = Path(__file__).resolve().parents[1] / "tests" / "fixtures" / "riot"
 
 match, timeline = get_match(MATCH_ID), get_timeline(MATCH_ID)
 players = [{"participantId": p["participantId"], "championName": p["championName"], "teamId": p["teamId"],
+            "teamPosition": p["teamPosition"],
             "riotIdGameName": "Me" if p["championName"] == ME else f"Player{p['participantId']}",
             "riotIdTagline": "NA1"} for p in match["info"]["participants"]]
-frames = [{"events": [{k: v for k, v in e.items() if k in EVENT_FIELDS}
+frames = [{"timestamp": f["timestamp"],
+           "participantFrames": {pid: {k: pf[k] for k in ("currentGold", "totalGold", "level")}
+                                 for pid, pf in f["participantFrames"].items()},
+           "events": [{k: v for k, v in e.items() if k in EVENT_FIELDS}
                       for e in f["events"] if e["type"] in KEEP_EVENTS]}
           for f in timeline["info"]["frames"]]
 
