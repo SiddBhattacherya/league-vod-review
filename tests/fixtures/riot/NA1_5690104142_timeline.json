@@ -7,52 +7,122 @@
      "1": {
       "currentGold": 500,
       "totalGold": 500,
-      "level": 1
+      "level": 1,
+      "position": {
+       "x": 603,
+       "y": 611
+      },
+      "xp": 0,
+      "minionsKilled": 0,
+      "jungleMinionsKilled": 0
      },
      "2": {
       "currentGold": 500,
       "totalGold": 500,
-      "level": 1
+      "level": 1,
+      "position": {
+       "x": 662,
+       "y": 285
+      },
+      "xp": 0,
+      "minionsKilled": 0,
+      "jungleMinionsKilled": 0
      },
      "3": {
       "currentGold": 500,
       "totalGold": 500,
-      "level": 1
+      "level": 1,
+      "position": {
+       "x": 362,
+       "y": 135
+      },
+      "xp": 0,
+      "minionsKilled": 0,
+      "jungleMinionsKilled": 0
      },
      "4": {
       "currentGold": 500,
       "totalGold": 500,
-      "level": 1
+      "level": 1,
+      "position": {
+       "x": 130,
+       "y": 401
+      },
+      "xp": 0,
+      "minionsKilled": 0,
+      "jungleMinionsKilled": 0
      },
      "5": {
       "currentGold": 100,
       "totalGold": 500,
-      "level": 1
+      "level": 1,
+      "position": {
+       "x": 298,
+       "y": 675
+      },
+      "xp": 0,
+      "minionsKilled": 0,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 500,
       "totalGold": 500,
-      "level": 1
+      "level": 1,
+      "position": {
+       "x": 14103,
+       "y": 14195
+      },
+      "xp": 0,
+      "minionsKilled": 0,
+      "jungleMinionsKilled": 0
      },
      "7": {
       "currentGold": 500,
       "totalGold": 500,
-      "level": 1
+      "level": 1,
+      "position": {
+       "x": 14426,
+       "y": 14170
+      },
+      "xp": 0,
+      "minionsKilled": 0,
+      "jungleMinionsKilled": 0
      },
      "8": {
       "currentGold": 500,
       "totalGold": 500,
-      "level": 1
+      "level": 1,
+      "position": {
+       "x": 14321,
+       "y": 14673
+      },
+      "xp": 0,
+      "minionsKilled": 0,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 500,
       "totalGold": 500,
-      "level": 1
+      "level": 1,
+      "position": {
+       "x": 14589,
+       "y": 14454
+      },
+      "xp": 0,
+      "minionsKilled": 0,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 100,
       "totalGold": 500,
-      "level": 1
+      "level": 1,
+      "position": {
+       "x": 14055,
+       "y": 14493
+      },
+      "xp": 0,
+      "minionsKilled": 0,
+      "jungleMinionsKilled": 0
      }
     },
     "events": []
@@ -63,52 +133,122 @@
      "1": {
       "currentGold": 0,
       "totalGold": 500,
-      "level": 1
+      "level": 1,
+      "position": {
+       "x": 1881,
+       "y": 12867
+      },
+      "xp": 0,
+      "minionsKilled": 0,
+      "jungleMinionsKilled": 0
      },
      "2": {
       "currentGold": 0,
       "totalGold": 500,
-      "level": 1
+      "level": 1,
+      "position": {
+       "x": 3505,
+       "y": 7957
+      },
+      "xp": 0,
+      "minionsKilled": 0,
+      "jungleMinionsKilled": 0
      },
      "3": {
       "currentGold": 20,
       "totalGold": 520,
-      "level": 1
+      "level": 1,
+      "position": {
+       "x": 7306,
+       "y": 7420
+      },
+      "xp": 62,
+      "minionsKilled": 1,
+      "jungleMinionsKilled": 0
      },
      "4": {
       "currentGold": 0,
       "totalGold": 500,
-      "level": 1
+      "level": 1,
+      "position": {
+       "x": 11979,
+       "y": 1976
+      },
+      "xp": 0,
+      "minionsKilled": 0,
+      "jungleMinionsKilled": 0
      },
      "5": {
       "currentGold": 10,
       "totalGold": 510,
-      "level": 1
+      "level": 1,
+      "position": {
+       "x": 12450,
+       "y": 1500
+      },
+      "xp": 0,
+      "minionsKilled": 0,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 0,
       "totalGold": 500,
-      "level": 1
+      "level": 1,
+      "position": {
+       "x": 3427,
+       "y": 13068
+      },
+      "xp": 0,
+      "minionsKilled": 0,
+      "jungleMinionsKilled": 0
      },
      "7": {
       "currentGold": 50,
       "totalGold": 500,
-      "level": 1
+      "level": 1,
+      "position": {
+       "x": 7284,
+       "y": 11285
+      },
+      "xp": 0,
+      "minionsKilled": 0,
+      "jungleMinionsKilled": 0
      },
      "8": {
       "currentGold": 0,
       "totalGold": 500,
-      "level": 1
+      "level": 1,
+      "position": {
+       "x": 8050,
+       "y": 7508
+      },
+      "xp": 0,
+      "minionsKilled": 0,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 0,
       "totalGold": 500,
-      "level": 1
+      "level": 1,
+      "position": {
+       "x": 13235,
+       "y": 2501
+      },
+      "xp": 0,
+      "minionsKilled": 0,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 0,
       "totalGold": 500,
-      "level": 1
+      "level": 1,
+      "position": {
+       "x": 12988,
+       "y": 2818
+      },
+      "xp": 0,
+      "minionsKilled": 0,
+      "jungleMinionsKilled": 0
      }
     },
     "events": []
@@ -119,52 +259,122 @@
      "1": {
       "currentGold": 201,
       "totalGold": 701,
-      "level": 2
+      "level": 2,
+      "position": {
+       "x": 823,
+       "y": 10372
+      },
+      "xp": 403,
+      "minionsKilled": 5,
+      "jungleMinionsKilled": 0
      },
      "2": {
       "currentGold": 368,
       "totalGold": 868,
-      "level": 3
+      "level": 3,
+      "position": {
+       "x": 6743,
+       "y": 4868
+      },
+      "xp": 685,
+      "minionsKilled": 0,
+      "jungleMinionsKilled": 12
      },
      "3": {
       "currentGold": 323,
       "totalGold": 823,
-      "level": 3
+      "level": 3,
+      "position": {
+       "x": 7738,
+       "y": 8364
+      },
+      "xp": 682,
+      "minionsKilled": 12,
+      "jungleMinionsKilled": 0
      },
      "4": {
       "currentGold": 235,
       "totalGold": 735,
-      "level": 2
+      "level": 2,
+      "position": {
+       "x": 11814,
+       "y": 1782
+      },
+      "xp": 336,
+      "minionsKilled": 7,
+      "jungleMinionsKilled": 0
      },
      "5": {
       "currentGold": 175,
       "totalGold": 675,
-      "level": 1
+      "level": 1,
+      "position": {
+       "x": 2684,
+       "y": 670
+      },
+      "xp": 181,
+      "minionsKilled": 0,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 603,
       "totalGold": 1103,
-      "level": 3
+      "level": 3,
+      "position": {
+       "x": 1697,
+       "y": 11530
+      },
+      "xp": 672,
+      "minionsKilled": 10,
+      "jungleMinionsKilled": 0
      },
      "7": {
       "currentGold": 437,
       "totalGold": 887,
-      "level": 3
+      "level": 3,
+      "position": {
+       "x": 9648,
+       "y": 9605
+      },
+      "xp": 676,
+      "minionsKilled": 0,
+      "jungleMinionsKilled": 12
      },
      "8": {
       "currentGold": 215,
       "totalGold": 715,
-      "level": 2
+      "level": 2,
+      "position": {
+       "x": 8497,
+       "y": 8288
+      },
+      "xp": 527,
+      "minionsKilled": 6,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 445,
       "totalGold": 945,
-      "level": 2
+      "level": 2,
+      "position": {
+       "x": 12561,
+       "y": 2030
+      },
+      "xp": 356,
+      "minionsKilled": 10,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 570,
       "totalGold": 1070,
-      "level": 2
+      "level": 2,
+      "position": {
+       "x": 12942,
+       "y": 2310
+      },
+      "xp": 356,
+      "minionsKilled": 0,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
@@ -172,21 +382,25 @@
       "assistingParticipantIds": [
        9
       ],
+      "bounty": 400,
       "killerId": 10,
       "position": {
        "x": 11185,
        "y": 1786
       },
+      "shutdownBounty": 0,
       "timestamp": 105314,
       "type": "CHAMPION_KILL",
       "victimId": 5
      },
      {
+      "bounty": 300,
       "killerId": 6,
       "position": {
        "x": 823,
        "y": 10372
       },
+      "shutdownBounty": 0,
       "timestamp": 115986,
       "type": "CHAMPION_KILL",
       "victimId": 1
@@ -199,52 +413,122 @@
      "1": {
       "currentGold": 283,
       "totalGold": 933,
-      "level": 3
+      "level": 3,
+      "position": {
+       "x": 2675,
+       "y": 12863
+      },
+      "xp": 868,
+      "minionsKilled": 12,
+      "jungleMinionsKilled": 0
      },
      "2": {
       "currentGold": 784,
       "totalGold": 1284,
-      "level": 4
+      "level": 4,
+      "position": {
+       "x": 11484,
+       "y": 3084
+      },
+      "xp": 1238,
+      "minionsKilled": 0,
+      "jungleMinionsKilled": 24
      },
      "3": {
       "currentGold": 597,
       "totalGold": 1097,
-      "level": 4
+      "level": 4,
+      "position": {
+       "x": 7624,
+       "y": 7544
+      },
+      "xp": 1191,
+      "minionsKilled": 19,
+      "jungleMinionsKilled": 0
      },
      "4": {
       "currentGold": 563,
       "totalGold": 1063,
-      "level": 3
+      "level": 3,
+      "position": {
+       "x": 11857,
+       "y": 1437
+      },
+      "xp": 904,
+      "minionsKilled": 17,
+      "jungleMinionsKilled": 0
      },
      "5": {
       "currentGold": 388,
       "totalGold": 888,
-      "level": 2
+      "level": 2,
+      "position": {
+       "x": 12185,
+       "y": 1282
+      },
+      "xp": 532,
+      "minionsKilled": 2,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 127,
       "totalGold": 1377,
-      "level": 4
+      "level": 4,
+      "position": {
+       "x": 3079,
+       "y": 13251
+      },
+      "xp": 1150,
+      "minionsKilled": 17,
+      "jungleMinionsKilled": 0
      },
      "7": {
       "currentGold": 923,
       "totalGold": 1373,
-      "level": 3
+      "level": 3,
+      "position": {
+       "x": 9306,
+       "y": 6153
+      },
+      "xp": 1076,
+      "minionsKilled": 0,
+      "jungleMinionsKilled": 20
      },
      "8": {
       "currentGold": 771,
       "totalGold": 1271,
-      "level": 4
+      "level": 4,
+      "position": {
+       "x": 7047,
+       "y": 7075
+      },
+      "xp": 1331,
+      "minionsKilled": 12,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 747,
       "totalGold": 1247,
-      "level": 3
+      "level": 3,
+      "position": {
+       "x": 12894,
+       "y": 2160
+      },
+      "xp": 788,
+      "minionsKilled": 19,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 783,
       "totalGold": 1283,
-      "level": 3
+      "level": 3,
+      "position": {
+       "x": 12426,
+       "y": 2491
+      },
+      "xp": 788,
+      "minionsKilled": 2,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
@@ -252,11 +536,13 @@
       "assistingParticipantIds": [
        7
       ],
+      "bounty": 300,
       "killerId": 8,
       "position": {
        "x": 7624,
        "y": 7544
       },
+      "shutdownBounty": 0,
       "timestamp": 173160,
       "type": "CHAMPION_KILL",
       "victimId": 3
@@ -269,61 +555,133 @@
      "1": {
       "currentGold": 190,
       "totalGold": 1090,
-      "level": 3
+      "level": 3,
+      "position": {
+       "x": 1253,
+       "y": 11291
+      },
+      "xp": 1098,
+      "minionsKilled": 14,
+      "jungleMinionsKilled": 0
      },
      "2": {
       "currentGold": 926,
       "totalGold": 1426,
-      "level": 4
+      "level": 4,
+      "position": {
+       "x": 12108,
+       "y": 6499
+      },
+      "xp": 1276,
+      "minionsKilled": 1,
+      "jungleMinionsKilled": 24
      },
      "3": {
       "currentGold": 239,
       "totalGold": 1339,
-      "level": 4
+      "level": 4,
+      "position": {
+       "x": 7757,
+       "y": 8178
+      },
+      "xp": 1545,
+      "minionsKilled": 24,
+      "jungleMinionsKilled": 0
      },
      "4": {
       "currentGold": 873,
       "totalGold": 1373,
-      "level": 4
+      "level": 4,
+      "position": {
+       "x": 12431,
+       "y": 2772
+      },
+      "xp": 1290,
+      "minionsKilled": 26,
+      "jungleMinionsKilled": 0
      },
      "5": {
       "currentGold": 582,
       "totalGold": 1082,
-      "level": 3
+      "level": 3,
+      "position": {
+       "x": 13188,
+       "y": 2551
+      },
+      "xp": 856,
+      "minionsKilled": 3,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 374,
       "totalGold": 1974,
-      "level": 5
+      "level": 5,
+      "position": {
+       "x": 14340,
+       "y": 14391
+      },
+      "xp": 2082,
+      "minionsKilled": 30,
+      "jungleMinionsKilled": 0
      },
      "7": {
       "currentGold": 1214,
       "totalGold": 1664,
-      "level": 4
+      "level": 4,
+      "position": {
+       "x": 12068,
+       "y": 6575
+      },
+      "xp": 1445,
+      "minionsKilled": 0,
+      "jungleMinionsKilled": 28
      },
      "8": {
       "currentGold": 177,
       "totalGold": 1527,
-      "level": 5
+      "level": 5,
+      "position": {
+       "x": 8418,
+       "y": 8458
+      },
+      "xp": 1809,
+      "minionsKilled": 18,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 911,
       "totalGold": 1411,
-      "level": 4
+      "level": 4,
+      "position": {
+       "x": 13879,
+       "y": 4749
+      },
+      "xp": 1157,
+      "minionsKilled": 22,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 59,
       "totalGold": 1459,
-      "level": 3
+      "level": 3,
+      "position": {
+       "x": 13646,
+       "y": 9542
+      },
+      "xp": 882,
+      "minionsKilled": 2,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
      {
+      "bounty": 236,
       "killerId": 6,
       "position": {
        "x": 1694,
        "y": 11226
       },
+      "shutdownBounty": 0,
       "timestamp": 196679,
       "type": "CHAMPION_KILL",
       "victimId": 1
@@ -336,52 +694,122 @@
      "1": {
       "currentGold": 428,
       "totalGold": 1328,
-      "level": 4
+      "level": 4,
+      "position": {
+       "x": 1730,
+       "y": 12123
+      },
+      "xp": 1687,
+      "minionsKilled": 21,
+      "jungleMinionsKilled": 0
      },
      "2": {
       "currentGold": 373,
       "totalGold": 1648,
-      "level": 4
+      "level": 4,
+      "position": {
+       "x": 2796,
+       "y": 7908
+      },
+      "xp": 1512,
+      "minionsKilled": 1,
+      "jungleMinionsKilled": 28
      },
      "3": {
       "currentGold": 571,
       "totalGold": 1671,
-      "level": 5
+      "level": 5,
+      "position": {
+       "x": 7505,
+       "y": 7443
+      },
+      "xp": 2227,
+      "minionsKilled": 36,
+      "jungleMinionsKilled": 0
      },
      "4": {
       "currentGold": 1225,
       "totalGold": 1725,
-      "level": 4
+      "level": 4,
+      "position": {
+       "x": 12257,
+       "y": 1343
+      },
+      "xp": 1653,
+      "minionsKilled": 36,
+      "jungleMinionsKilled": 0
      },
      "5": {
       "currentGold": 819,
       "totalGold": 1319,
-      "level": 4
+      "level": 4,
+      "position": {
+       "x": 11748,
+       "y": 2333
+      },
+      "xp": 1219,
+      "minionsKilled": 4,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 263,
       "totalGold": 2213,
-      "level": 6
+      "level": 6,
+      "position": {
+       "x": 2715,
+       "y": 12144
+      },
+      "xp": 2485,
+      "minionsKilled": 37,
+      "jungleMinionsKilled": 0
      },
      "7": {
       "currentGold": 6,
       "totalGold": 2106,
-      "level": 4
+      "level": 4,
+      "position": {
+       "x": 13387,
+       "y": 14096
+      },
+      "xp": 1484,
+      "minionsKilled": 0,
+      "jungleMinionsKilled": 28
      },
      "8": {
       "currentGold": 347,
       "totalGold": 1697,
-      "level": 5
+      "level": 5,
+      "position": {
+       "x": 8482,
+       "y": 8515
+      },
+      "xp": 2367,
+      "minionsKilled": 21,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 310,
       "totalGold": 1685,
-      "level": 4
+      "level": 4,
+      "position": {
+       "x": 13336,
+       "y": 3735
+      },
+      "xp": 1336,
+      "minionsKilled": 26,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 349,
       "totalGold": 1749,
-      "level": 4
+      "level": 4,
+      "position": {
+       "x": 13544,
+       "y": 3204
+      },
+      "xp": 1247,
+      "minionsKilled": 5,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
@@ -390,14 +818,27 @@
        9,
        10
       ],
+      "bounty": 300,
       "killerId": 7,
       "position": {
        "x": 11502,
        "y": 7078
       },
+      "shutdownBounty": 0,
       "timestamp": 249778,
       "type": "CHAMPION_KILL",
       "victimId": 2
+     },
+     {
+      "killerId": 4,
+      "laneType": "BOT_LANE",
+      "position": {
+       "x": 13861,
+       "y": 4516
+      },
+      "teamId": 200,
+      "timestamp": 254655,
+      "type": "TURRET_PLATE_DESTROYED"
      }
     ]
    },
@@ -407,61 +848,133 @@
      "1": {
       "currentGold": 644,
       "totalGold": 1544,
-      "level": 5
+      "level": 5,
+      "position": {
+       "x": 1593,
+       "y": 11920
+      },
+      "xp": 2258,
+      "minionsKilled": 26,
+      "jungleMinionsKilled": 0
      },
      "2": {
       "currentGold": 695,
       "totalGold": 1970,
-      "level": 5
+      "level": 5,
+      "position": {
+       "x": 8710,
+       "y": 2504
+      },
+      "xp": 1875,
+      "minionsKilled": 1,
+      "jungleMinionsKilled": 36
      },
      "3": {
       "currentGold": 1259,
       "totalGold": 2359,
-      "level": 6
+      "level": 6,
+      "position": {
+       "x": 8014,
+       "y": 7936
+      },
+      "xp": 3094,
+      "minionsKilled": 48,
+      "jungleMinionsKilled": 0
      },
      "4": {
       "currentGold": 365,
       "totalGold": 2015,
-      "level": 5
+      "level": 5,
+      "position": {
+       "x": 12222,
+       "y": 1730
+      },
+      "xp": 1983,
+      "minionsKilled": 44,
+      "jungleMinionsKilled": 0
      },
      "5": {
       "currentGold": 213,
       "totalGold": 1513,
-      "level": 4
+      "level": 4,
+      "position": {
+       "x": 12898,
+       "y": 1432
+      },
+      "xp": 1549,
+      "minionsKilled": 5,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 587,
       "totalGold": 2537,
-      "level": 6
+      "level": 6,
+      "position": {
+       "x": 2137,
+       "y": 12155
+      },
+      "xp": 3056,
+      "minionsKilled": 47,
+      "jungleMinionsKilled": 0
      },
      "7": {
       "currentGold": 352,
       "totalGold": 2452,
-      "level": 5
+      "level": 5,
+      "position": {
+       "x": 6197,
+       "y": 9178
+      },
+      "xp": 1958,
+      "minionsKilled": 0,
+      "jungleMinionsKilled": 36
      },
      "8": {
       "currentGold": 251,
       "totalGold": 1901,
-      "level": 6
+      "level": 6,
+      "position": {
+       "x": 8430,
+       "y": 8701
+      },
+      "xp": 2845,
+      "minionsKilled": 26,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 648,
       "totalGold": 2023,
-      "level": 5
+      "level": 5,
+      "position": {
+       "x": 12824,
+       "y": 2845
+      },
+      "xp": 1768,
+      "minionsKilled": 37,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 543,
       "totalGold": 1943,
-      "level": 4
+      "level": 4,
+      "position": {
+       "x": 13388,
+       "y": 2513
+      },
+      "xp": 1679,
+      "minionsKilled": 8,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
      {
+      "bounty": 300,
       "killerId": 3,
       "position": {
        "x": 8430,
        "y": 8701
       },
+      "shutdownBounty": 23,
       "timestamp": 346154,
       "type": "CHAMPION_KILL",
       "victimId": 8
@@ -474,61 +987,133 @@
      "1": {
       "currentGold": 767,
       "totalGold": 1667,
-      "level": 6
+      "level": 6,
+      "position": {
+       "x": 858,
+       "y": 10828
+      },
+      "xp": 2630,
+      "minionsKilled": 26,
+      "jungleMinionsKilled": 0
      },
      "2": {
       "currentGold": 1466,
       "totalGold": 2741,
-      "level": 6
+      "level": 6,
+      "position": {
+       "x": 12364,
+       "y": 6044
+      },
+      "xp": 2582,
+      "minionsKilled": 1,
+      "jungleMinionsKilled": 44
      },
      "3": {
       "currentGold": 91,
       "totalGold": 2516,
-      "level": 7
+      "level": 7,
+      "position": {
+       "x": 6395,
+       "y": 6602
+      },
+      "xp": 3373,
+      "minionsKilled": 50,
+      "jungleMinionsKilled": 0
      },
      "4": {
       "currentGold": 901,
       "totalGold": 2551,
-      "level": 6
+      "level": 6,
+      "position": {
+       "x": 12038,
+       "y": 3094
+      },
+      "xp": 2467,
+      "minionsKilled": 54,
+      "jungleMinionsKilled": 0
      },
      "5": {
       "currentGold": 790,
       "totalGold": 2090,
-      "level": 5
+      "level": 5,
+      "position": {
+       "x": 12701,
+       "y": 2238
+      },
+      "xp": 2002,
+      "minionsKilled": 6,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 1235,
       "totalGold": 3185,
-      "level": 8
+      "level": 8,
+      "position": {
+       "x": 1182,
+       "y": 11112
+      },
+      "xp": 4214,
+      "minionsKilled": 63,
+      "jungleMinionsKilled": 0
      },
      "7": {
       "currentGold": 158,
       "totalGold": 2958,
-      "level": 5
+      "level": 5,
+      "position": {
+       "x": 12396,
+       "y": 6009
+      },
+      "xp": 2328,
+      "minionsKilled": 0,
+      "jungleMinionsKilled": 40
      },
      "8": {
       "currentGold": 529,
       "totalGold": 2179,
-      "level": 7
+      "level": 7,
+      "position": {
+       "x": 11999,
+       "y": 5040
+      },
+      "xp": 3230,
+      "minionsKilled": 33,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 113,
       "totalGold": 2188,
-      "level": 5
+      "level": 5,
+      "position": {
+       "x": 12676,
+       "y": 4462
+      },
+      "xp": 2014,
+      "minionsKilled": 40,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 69,
       "totalGold": 2119,
-      "level": 5
+      "level": 5,
+      "position": {
+       "x": 13583,
+       "y": 8300
+      },
+      "xp": 1739,
+      "minionsKilled": 8,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
      {
+      "bounty": 300,
       "killerId": 7,
       "position": {
        "x": 6510,
        "y": 6406
       },
+      "shutdownBounty": 0,
       "timestamp": 374807,
       "type": "CHAMPION_KILL",
       "victimId": 3
@@ -537,31 +1122,48 @@
       "assistingParticipantIds": [
        4
       ],
+      "bounty": 300,
       "killerId": 5,
       "position": {
        "x": 13597,
        "y": 2714
       },
+      "shutdownBounty": 0,
       "timestamp": 377312,
       "type": "CHAMPION_KILL",
       "victimId": 9
      },
      {
+      "bounty": 300,
       "killerId": 2,
       "position": {
        "x": 14084,
        "y": 4663
       },
+      "shutdownBounty": 68,
       "timestamp": 382399,
       "type": "CHAMPION_KILL",
       "victimId": 10
      },
      {
+      "killerId": 4,
+      "laneType": "BOT_LANE",
+      "position": {
+       "x": 13861,
+       "y": 4516
+      },
+      "teamId": 200,
+      "timestamp": 407799,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "bounty": 201,
       "killerId": 6,
       "position": {
        "x": 858,
        "y": 10828
       },
+      "shutdownBounty": 0,
       "timestamp": 411708,
       "type": "CHAMPION_KILL",
       "victimId": 1
@@ -574,68 +1176,173 @@
      "1": {
       "currentGold": 327,
       "totalGold": 1877,
-      "level": 6
+      "level": 6,
+      "position": {
+       "x": 1885,
+       "y": 12359
+      },
+      "xp": 2971,
+      "minionsKilled": 31,
+      "jungleMinionsKilled": 0
      },
      "2": {
       "currentGold": 238,
       "totalGold": 2963,
-      "level": 6
+      "level": 6,
+      "position": {
+       "x": 3139,
+       "y": 7734
+      },
+      "xp": 2836,
+      "minionsKilled": 1,
+      "jungleMinionsKilled": 48
      },
      "3": {
       "currentGold": 497,
       "totalGold": 2922,
-      "level": 7
+      "level": 7,
+      "position": {
+       "x": 7223,
+       "y": 7723
+      },
+      "xp": 3869,
+      "minionsKilled": 60,
+      "jungleMinionsKilled": 0
      },
      "4": {
       "currentGold": 1179,
       "totalGold": 2829,
-      "level": 6
+      "level": 6,
+      "position": {
+       "x": 12296,
+       "y": 1332
+      },
+      "xp": 2830,
+      "minionsKilled": 63,
+      "jungleMinionsKilled": 0
      },
      "5": {
       "currentGold": 1004,
       "totalGold": 2304,
-      "level": 5
+      "level": 5,
+      "position": {
+       "x": 11246,
+       "y": 1012
+      },
+      "xp": 2365,
+      "minionsKilled": 9,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 152,
       "totalGold": 3502,
-      "level": 8
+      "level": 8,
+      "position": {
+       "x": 2939,
+       "y": 12696
+      },
+      "xp": 4493,
+      "minionsKilled": 67,
+      "jungleMinionsKilled": 0
      },
      "7": {
       "currentGold": 480,
       "totalGold": 3280,
-      "level": 6
+      "level": 6,
+      "position": {
+       "x": 12176,
+       "y": 1301
+      },
+      "xp": 2629,
+      "minionsKilled": 0,
+      "jungleMinionsKilled": 44
      },
      "8": {
       "currentGold": 1101,
       "totalGold": 2751,
-      "level": 7
+      "level": 7,
+      "position": {
+       "x": 8155,
+       "y": 8179
+      },
+      "xp": 3902,
+      "minionsKilled": 41,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 460,
       "totalGold": 2535,
-      "level": 5
+      "level": 5,
+      "position": {
+       "x": 12287,
+       "y": 1988
+      },
+      "xp": 2389,
+      "minionsKilled": 48,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 315,
       "totalGold": 2365,
-      "level": 5
+      "level": 5,
+      "position": {
+       "x": 12610,
+       "y": 2055
+      },
+      "xp": 2062,
+      "minionsKilled": 9,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
+     {
+      "killerId": 6,
+      "laneType": "TOP_LANE",
+      "position": {
+       "x": 981,
+       "y": 10441
+      },
+      "teamId": 100,
+      "timestamp": 423716,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
      {
       "assistingParticipantIds": [
        7,
        9
       ],
+      "bounty": 300,
       "killerId": 8,
       "position": {
        "x": 12423,
        "y": 5490
       },
+      "shutdownBounty": 0,
       "timestamp": 423749,
       "type": "CHAMPION_KILL",
       "victimId": 2
+     },
+     {
+      "killerId": 3,
+      "laneType": "MID_LANE",
+      "position": {
+       "x": 8955,
+       "y": 8510
+      },
+      "teamId": 200,
+      "timestamp": 432936,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "killerId": 0,
+      "laneType": "TOP_LANE",
+      "position": {
+       "x": 981,
+       "y": 10441
+      },
+      "teamId": 100,
+      "timestamp": 439184,
+      "type": "TURRET_PLATE_DESTROYED"
      }
     ]
    },
@@ -645,52 +1352,122 @@
      "1": {
       "currentGold": 626,
       "totalGold": 2176,
-      "level": 7
+      "level": 7,
+      "position": {
+       "x": 880,
+       "y": 10759
+      },
+      "xp": 3604,
+      "minionsKilled": 39,
+      "jungleMinionsKilled": 0
      },
      "2": {
       "currentGold": 720,
       "totalGold": 3445,
-      "level": 7
+      "level": 7,
+      "position": {
+       "x": 8672,
+       "y": 2471
+      },
+      "xp": 3644,
+      "minionsKilled": 1,
+      "jungleMinionsKilled": 64
      },
      "3": {
       "currentGold": 877,
       "totalGold": 3302,
-      "level": 8
+      "level": 8,
+      "position": {
+       "x": 7622,
+       "y": 7824
+      },
+      "xp": 4502,
+      "minionsKilled": 73,
+      "jungleMinionsKilled": 0
      },
      "4": {
       "currentGold": 245,
       "totalGold": 3020,
-      "level": 6
+      "level": 6,
+      "position": {
+       "x": 12395,
+       "y": 1976
+      },
+      "xp": 3011,
+      "minionsKilled": 67,
+      "jungleMinionsKilled": 0
      },
      "5": {
       "currentGold": 1294,
       "totalGold": 2594,
-      "level": 6
+      "level": 6,
+      "position": {
+       "x": 12683,
+       "y": 2139
+      },
+      "xp": 2900,
+      "minionsKilled": 15,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 460,
       "totalGold": 3810,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 2215,
+       "y": 12568
+      },
+      "xp": 5064,
+      "minionsKilled": 77,
+      "jungleMinionsKilled": 0
      },
      "7": {
       "currentGold": 1106,
       "totalGold": 3906,
-      "level": 6
+      "level": 6,
+      "position": {
+       "x": 11114,
+       "y": 6578
+      },
+      "xp": 3068,
+      "minionsKilled": 4,
+      "jungleMinionsKilled": 44
      },
      "8": {
       "currentGold": 252,
       "totalGold": 3102,
-      "level": 8
+      "level": 8,
+      "position": {
+       "x": 13448,
+       "y": 13792
+      },
+      "xp": 4536,
+      "minionsKilled": 44,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 806,
       "totalGold": 3281,
-      "level": 6
+      "level": 6,
+      "position": {
+       "x": 14053,
+       "y": 11331
+      },
+      "xp": 2873,
+      "minionsKilled": 56,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 473,
       "totalGold": 2673,
-      "level": 5
+      "level": 5,
+      "position": {
+       "x": 14340,
+       "y": 14391
+      },
+      "xp": 2267,
+      "minionsKilled": 9,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
@@ -699,24 +1476,50 @@
        7,
        10
       ],
+      "bounty": 300,
       "killerId": 9,
       "position": {
        "x": 11380,
        "y": 1101
       },
+      "shutdownBounty": 0,
       "timestamp": 482874,
       "type": "CHAMPION_KILL",
       "victimId": 4
      },
      {
+      "killerId": 9,
+      "laneType": "BOT_LANE",
+      "position": {
+       "x": 10504,
+       "y": 1029
+      },
+      "teamId": 100,
+      "timestamp": 494438,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "killerId": 0,
+      "laneType": "BOT_LANE",
+      "position": {
+       "x": 10504,
+       "y": 1029
+      },
+      "teamId": 100,
+      "timestamp": 503791,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
       "assistingParticipantIds": [
        8
       ],
+      "bounty": 320,
       "killerId": 7,
       "position": {
        "x": 7622,
        "y": 7824
       },
+      "shutdownBounty": 0,
       "timestamp": 516368,
       "type": "CHAMPION_KILL",
       "victimId": 3
@@ -729,64 +1532,147 @@
      "1": {
       "currentGold": 202,
       "totalGold": 2352,
-      "level": 7
+      "level": 7,
+      "position": {
+       "x": 1274,
+       "y": 10739
+      },
+      "xp": 3883,
+      "minionsKilled": 42,
+      "jungleMinionsKilled": 0
      },
      "2": {
       "currentGold": 1043,
       "totalGold": 3768,
-      "level": 8
+      "level": 8,
+      "position": {
+       "x": 10072,
+       "y": 4415
+      },
+      "xp": 4254,
+      "minionsKilled": 1,
+      "jungleMinionsKilled": 72
      },
      "3": {
       "currentGold": 335,
       "totalGold": 3610,
-      "level": 8
+      "level": 8,
+      "position": {
+       "x": 7664,
+       "y": 7500
+      },
+      "xp": 4961,
+      "minionsKilled": 82,
+      "jungleMinionsKilled": 0
      },
      "4": {
       "currentGold": 606,
       "totalGold": 3381,
-      "level": 7
+      "level": 7,
+      "position": {
+       "x": 13409,
+       "y": 3330
+      },
+      "xp": 3576,
+      "minionsKilled": 79,
+      "jungleMinionsKilled": 0
      },
      "5": {
       "currentGold": 179,
       "totalGold": 2829,
-      "level": 6
+      "level": 6,
+      "position": {
+       "x": 13346,
+       "y": 3340
+      },
+      "xp": 3142,
+      "minionsKilled": 16,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 176,
       "totalGold": 4526,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 12604,
+       "y": 13995
+      },
+      "xp": 5965,
+      "minionsKilled": 90,
+      "jungleMinionsKilled": 0
      },
      "7": {
       "currentGold": 118,
       "totalGold": 4173,
-      "level": 7
+      "level": 7,
+      "position": {
+       "x": 10204,
+       "y": 5811
+      },
+      "xp": 3341,
+      "minionsKilled": 5,
+      "jungleMinionsKilled": 48
      },
      "8": {
       "currentGold": 444,
       "totalGold": 3294,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 7991,
+       "y": 8225
+      },
+      "xp": 5045,
+      "minionsKilled": 49,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 1086,
       "totalGold": 3561,
-      "level": 7
+      "level": 7,
+      "position": {
+       "x": 14040,
+       "y": 4510
+      },
+      "xp": 3328,
+      "minionsKilled": 63,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 168,
       "totalGold": 2868,
-      "level": 5
+      "level": 5,
+      "position": {
+       "x": 13515,
+       "y": 4759
+      },
+      "xp": 2368,
+      "minionsKilled": 9,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
      {
+      "bounty": 194,
       "killerId": 6,
       "position": {
        "x": 755,
        "y": 10540
       },
+      "shutdownBounty": 0,
       "timestamp": 555033,
       "type": "CHAMPION_KILL",
       "victimId": 1
+     },
+     {
+      "killerId": 0,
+      "laneType": "TOP_LANE",
+      "position": {
+       "x": 981,
+       "y": 10441
+      },
+      "teamId": 100,
+      "timestamp": 586084,
+      "type": "TURRET_PLATE_DESTROYED"
      }
     ]
    },
@@ -796,61 +1682,133 @@
      "1": {
       "currentGold": 90,
       "totalGold": 2590,
-      "level": 8
+      "level": 8,
+      "position": {
+       "x": 2273,
+       "y": 2749
+      },
+      "xp": 4348,
+      "minionsKilled": 49,
+      "jungleMinionsKilled": 0
      },
      "2": {
       "currentGold": 91,
       "totalGold": 3891,
-      "level": 8
+      "level": 8,
+      "position": {
+       "x": 3497,
+       "y": 6450
+      },
+      "xp": 4254,
+      "minionsKilled": 1,
+      "jungleMinionsKilled": 72
      },
      "3": {
       "currentGold": 221,
       "totalGold": 3746,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 6836,
+       "y": 6842
+      },
+      "xp": 5209,
+      "minionsKilled": 83,
+      "jungleMinionsKilled": 0
      },
      "4": {
       "currentGold": 856,
       "totalGold": 3631,
-      "level": 7
+      "level": 7,
+      "position": {
+       "x": 11180,
+       "y": 1679
+      },
+      "xp": 3898,
+      "minionsKilled": 86,
+      "jungleMinionsKilled": 0
      },
      "5": {
       "currentGold": 407,
       "totalGold": 3057,
-      "level": 7
+      "level": 7,
+      "position": {
+       "x": 11047,
+       "y": 1146
+      },
+      "xp": 3464,
+      "minionsKilled": 18,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 434,
       "totalGold": 4784,
-      "level": 10
+      "level": 10,
+      "position": {
+       "x": 3075,
+       "y": 13171
+      },
+      "xp": 6430,
+      "minionsKilled": 98,
+      "jungleMinionsKilled": 0
      },
      "7": {
       "currentGold": 696,
       "totalGold": 4751,
-      "level": 7
+      "level": 7,
+      "position": {
+       "x": 12526,
+       "y": 6137
+      },
+      "xp": 3743,
+      "minionsKilled": 6,
+      "jungleMinionsKilled": 52
      },
      "8": {
       "currentGold": 314,
       "totalGold": 3764,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 11968,
+       "y": 11739
+      },
+      "xp": 5905,
+      "minionsKilled": 55,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 1358,
       "totalGold": 3833,
-      "level": 7
+      "level": 7,
+      "position": {
+       "x": 12336,
+       "y": 1319
+      },
+      "xp": 3778,
+      "minionsKilled": 72,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 564,
       "totalGold": 3264,
-      "level": 6
+      "level": 6,
+      "position": {
+       "x": 12321,
+       "y": 2104
+      },
+      "xp": 2872,
+      "minionsKilled": 10,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
      {
+      "bounty": 231,
       "killerId": 8,
       "position": {
        "x": 7779,
        "y": 7772
       },
+      "shutdownBounty": 0,
       "timestamp": 606331,
       "type": "CHAMPION_KILL",
       "victimId": 3
@@ -859,11 +1817,13 @@
       "assistingParticipantIds": [
        10
       ],
+      "bounty": 320,
       "killerId": 7,
       "position": {
        "x": 10147,
        "y": 3971
       },
+      "shutdownBounty": 0,
       "timestamp": 615153,
       "type": "CHAMPION_KILL",
       "victimId": 2
@@ -874,6 +1834,7 @@
        5,
        10
       ],
+      "bounty": 0,
       "killerId": 7,
       "killerTeamId": 200,
       "monsterSubType": "HEXTECH_DRAGON",
@@ -893,66 +1854,139 @@
      "1": {
       "currentGold": 952,
       "totalGold": 3452,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 1111,
+       "y": 10956
+      },
+      "xp": 5569,
+      "minionsKilled": 54,
+      "jungleMinionsKilled": 0
      },
      "2": {
       "currentGold": 501,
       "totalGold": 4301,
-      "level": 8
+      "level": 8,
+      "position": {
+       "x": 5683,
+       "y": 8180
+      },
+      "xp": 4989,
+      "minionsKilled": 1,
+      "jungleMinionsKilled": 86
      },
      "3": {
       "currentGold": 510,
       "totalGold": 4035,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 6637,
+       "y": 6932
+      },
+      "xp": 5718,
+      "minionsKilled": 91,
+      "jungleMinionsKilled": 0
      },
      "4": {
       "currentGold": 1560,
       "totalGold": 4335,
-      "level": 8
+      "level": 8,
+      "position": {
+       "x": 12914,
+       "y": 3123
+      },
+      "xp": 4383,
+      "minionsKilled": 97,
+      "jungleMinionsKilled": 0
      },
      "5": {
       "currentGold": 977,
       "totalGold": 3627,
-      "level": 7
+      "level": 7,
+      "position": {
+       "x": 13572,
+       "y": 2634
+      },
+      "xp": 3954,
+      "minionsKilled": 18,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 797,
       "totalGold": 5147,
-      "level": 11
+      "level": 11,
+      "position": {
+       "x": 739,
+       "y": 9108
+      },
+      "xp": 7728,
+      "minionsKilled": 110,
+      "jungleMinionsKilled": 0
      },
      "7": {
       "currentGold": 1138,
       "totalGold": 5193,
-      "level": 8
+      "level": 8,
+      "position": {
+       "x": 7778,
+       "y": 9568
+      },
+      "xp": 4543,
+      "minionsKilled": 7,
+      "jungleMinionsKilled": 60
      },
      "8": {
       "currentGold": 866,
       "totalGold": 4316,
-      "level": 10
+      "level": 10,
+      "position": {
+       "x": 7020,
+       "y": 7085
+      },
+      "xp": 6910,
+      "minionsKilled": 66,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 280,
       "totalGold": 4080,
-      "level": 7
+      "level": 7,
+      "position": {
+       "x": 13488,
+       "y": 4526
+      },
+      "xp": 4048,
+      "minionsKilled": 77,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 430,
       "totalGold": 3430,
-      "level": 6
+      "level": 6,
+      "position": {
+       "x": 13797,
+       "y": 5193
+      },
+      "xp": 3067,
+      "minionsKilled": 11,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
      {
+      "bounty": 300,
       "killerId": 5,
       "position": {
        "x": 12124,
        "y": 3084
       },
+      "shutdownBounty": 0,
       "timestamp": 670838,
       "type": "CHAMPION_KILL",
       "victimId": 10
      },
      {
+      "bounty": 0,
       "killerId": 2,
       "killerTeamId": 100,
       "monsterType": "HORDE",
@@ -964,6 +1998,18 @@
       "type": "ELITE_MONSTER_KILL"
      },
      {
+      "killerId": 5,
+      "laneType": "BOT_LANE",
+      "position": {
+       "x": 13861,
+       "y": 4516
+      },
+      "teamId": 200,
+      "timestamp": 699597,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "bounty": 0,
       "killerId": 2,
       "killerTeamId": 100,
       "monsterType": "HORDE",
@@ -978,16 +2024,19 @@
       "assistingParticipantIds": [
        7
       ],
+      "bounty": 189,
       "killerId": 8,
       "position": {
        "x": 6637,
        "y": 6932
       },
+      "shutdownBounty": 0,
       "timestamp": 705489,
       "type": "CHAMPION_KILL",
       "victimId": 3
      },
      {
+      "bounty": 0,
       "killerId": 2,
       "killerTeamId": 100,
       "monsterType": "HORDE",
@@ -999,14 +2048,27 @@
       "type": "ELITE_MONSTER_KILL"
      },
      {
+      "bounty": 350,
       "killerId": 1,
       "position": {
        "x": 739,
        "y": 9108
       },
+      "shutdownBounty": 313,
       "timestamp": 711135,
       "type": "CHAMPION_KILL",
       "victimId": 6
+     },
+     {
+      "killerId": 0,
+      "laneType": "TOP_LANE",
+      "position": {
+       "x": 981,
+       "y": 10441
+      },
+      "teamId": 100,
+      "timestamp": 711201,
+      "type": "TURRET_PLATE_DESTROYED"
      }
     ]
    },
@@ -1016,64 +2078,158 @@
      "1": {
       "currentGold": 620,
       "totalGold": 3720,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 864,
+       "y": 10627
+      },
+      "xp": 6016,
+      "minionsKilled": 60,
+      "jungleMinionsKilled": 0
      },
      "2": {
       "currentGold": 1526,
       "totalGold": 5326,
-      "level": 10
+      "level": 10,
+      "position": {
+       "x": 10939,
+       "y": 4788
+      },
+      "xp": 6258,
+      "minionsKilled": 2,
+      "jungleMinionsKilled": 94
      },
      "3": {
       "currentGold": 375,
       "totalGold": 4450,
-      "level": 10
+      "level": 10,
+      "position": {
+       "x": 7935,
+       "y": 7458
+      },
+      "xp": 6227,
+      "minionsKilled": 100,
+      "jungleMinionsKilled": 0
      },
      "4": {
       "currentGold": 146,
       "totalGold": 4596,
-      "level": 8
+      "level": 8,
+      "position": {
+       "x": 12257,
+       "y": 2429
+      },
+      "xp": 4694,
+      "minionsKilled": 102,
+      "jungleMinionsKilled": 0
      },
      "5": {
       "currentGold": 227,
       "totalGold": 3827,
-      "level": 8
+      "level": 8,
+      "position": {
+       "x": 13468,
+       "y": 2588
+      },
+      "xp": 4264,
+      "minionsKilled": 20,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 432,
       "totalGold": 5382,
-      "level": 11
+      "level": 11,
+      "position": {
+       "x": 1571,
+       "y": 11430
+      },
+      "xp": 8155,
+      "minionsKilled": 115,
+      "jungleMinionsKilled": 0
      },
      "7": {
       "currentGold": 254,
       "totalGold": 5609,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 10410,
+       "y": 6224
+      },
+      "xp": 5198,
+      "minionsKilled": 7,
+      "jungleMinionsKilled": 72
      },
      "8": {
       "currentGold": 202,
       "totalGold": 4552,
-      "level": 10
+      "level": 10,
+      "position": {
+       "x": 8481,
+       "y": 8438
+      },
+      "xp": 7003,
+      "minionsKilled": 67,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 911,
       "totalGold": 4711,
-      "level": 8
+      "level": 8,
+      "position": {
+       "x": 13090,
+       "y": 3438
+      },
+      "xp": 4681,
+      "minionsKilled": 87,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 518,
       "totalGold": 3598,
-      "level": 6
+      "level": 6,
+      "position": {
+       "x": 12286,
+       "y": 4437
+      },
+      "xp": 3067,
+      "minionsKilled": 12,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
      {
+      "killerId": 8,
+      "laneType": "MID_LANE",
+      "position": {
+       "x": 5846,
+       "y": 6396
+      },
+      "teamId": 100,
+      "timestamp": 723564,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "bounty": 340,
       "killerId": 2,
       "position": {
        "x": 7667,
        "y": 7697
       },
+      "shutdownBounty": 229,
       "timestamp": 729309,
       "type": "CHAMPION_KILL",
       "victimId": 8
+     },
+     {
+      "killerId": 3,
+      "laneType": "MID_LANE",
+      "position": {
+       "x": 8955,
+       "y": 8510
+      },
+      "teamId": 200,
+      "timestamp": 767478,
+      "type": "TURRET_PLATE_DESTROYED"
      }
     ]
    },
@@ -1083,52 +2239,122 @@
      "1": {
       "currentGold": 878,
       "totalGold": 3978,
-      "level": 10
+      "level": 10,
+      "position": {
+       "x": 1217,
+       "y": 10974
+      },
+      "xp": 7174,
+      "minionsKilled": 68,
+      "jungleMinionsKilled": 0
      },
      "2": {
       "currentGold": 148,
       "totalGold": 5448,
-      "level": 10
+      "level": 10,
+      "position": {
+       "x": 4660,
+       "y": 5902
+      },
+      "xp": 6258,
+      "minionsKilled": 2,
+      "jungleMinionsKilled": 94
      },
      "3": {
       "currentGold": 147,
       "totalGold": 4573,
-      "level": 10
+      "level": 10,
+      "position": {
+       "x": 1501,
+       "y": 2033
+      },
+      "xp": 6227,
+      "minionsKilled": 100,
+      "jungleMinionsKilled": 0
      },
      "4": {
       "currentGold": 504,
       "totalGold": 4954,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 12267,
+       "y": 2322
+      },
+      "xp": 5057,
+      "minionsKilled": 112,
+      "jungleMinionsKilled": 0
      },
      "5": {
       "currentGold": 448,
       "totalGold": 4048,
-      "level": 8
+      "level": 8,
+      "position": {
+       "x": 13570,
+       "y": 2701
+      },
+      "xp": 4627,
+      "minionsKilled": 20,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 798,
       "totalGold": 5748,
-      "level": 12
+      "level": 12,
+      "position": {
+       "x": 1730,
+       "y": 11485
+      },
+      "xp": 8912,
+      "minionsKilled": 129,
+      "jungleMinionsKilled": 0
      },
      "7": {
       "currentGold": 320,
       "totalGold": 6075,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 13233,
+       "y": 12545
+      },
+      "xp": 5991,
+      "minionsKilled": 7,
+      "jungleMinionsKilled": 76
      },
      "8": {
       "currentGold": 219,
       "totalGold": 5219,
-      "level": 11
+      "level": 11,
+      "position": {
+       "x": 12038,
+       "y": 12972
+      },
+      "xp": 7721,
+      "minionsKilled": 74,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 80,
       "totalGold": 4930,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 14078,
+       "y": 11099
+      },
+      "xp": 5051,
+      "minionsKilled": 93,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 886,
       "totalGold": 3966,
-      "level": 7
+      "level": 7,
+      "position": {
+       "x": 13264,
+       "y": 3574
+      },
+      "xp": 3446,
+      "minionsKilled": 12,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
@@ -1136,25 +2362,40 @@
       "assistingParticipantIds": [
        7
       ],
+      "bounty": 340,
       "killerId": 8,
       "position": {
        "x": 9508,
        "y": 5614
       },
+      "shutdownBounty": 0,
       "timestamp": 793304,
       "type": "CHAMPION_KILL",
       "victimId": 2
+     },
+     {
+      "killerId": 5,
+      "laneType": "BOT_LANE",
+      "position": {
+       "x": 13861,
+       "y": 4516
+      },
+      "teamId": 200,
+      "timestamp": 797021,
+      "type": "TURRET_PLATE_DESTROYED"
      },
      {
       "assistingParticipantIds": [
        7,
        8
       ],
+      "bounty": 145,
       "killerId": 10,
       "position": {
        "x": 10197,
        "y": 6100
       },
+      "shutdownBounty": 0,
       "timestamp": 798793,
       "type": "CHAMPION_KILL",
       "victimId": 3
@@ -1167,66 +2408,150 @@
      "1": {
       "currentGold": 52,
       "totalGold": 4335,
-      "level": 11
+      "level": 11,
+      "position": {
+       "x": 1294,
+       "y": 10149
+      },
+      "xp": 7666,
+      "minionsKilled": 68,
+      "jungleMinionsKilled": 0
      },
      "2": {
       "currentGold": 1246,
       "totalGold": 6546,
-      "level": 11
+      "level": 11,
+      "position": {
+       "x": 3430,
+       "y": 8981
+      },
+      "xp": 7676,
+      "minionsKilled": 10,
+      "jungleMinionsKilled": 106
      },
      "3": {
       "currentGold": 450,
       "totalGold": 4875,
-      "level": 10
+      "level": 10,
+      "position": {
+       "x": 7525,
+       "y": 8329
+      },
+      "xp": 6599,
+      "minionsKilled": 108,
+      "jungleMinionsKilled": 0
      },
      "4": {
       "currentGold": 910,
       "totalGold": 5360,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 7717,
+       "y": 6627
+      },
+      "xp": 5545,
+      "minionsKilled": 120,
+      "jungleMinionsKilled": 0
      },
      "5": {
       "currentGold": 1055,
       "totalGold": 4660,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 7870,
+       "y": 5941
+      },
+      "xp": 5126,
+      "minionsKilled": 21,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 113,
       "totalGold": 6863,
-      "level": 13
+      "level": 13,
+      "position": {
+       "x": 1360,
+       "y": 10080
+      },
+      "xp": 10058,
+      "minionsKilled": 139,
+      "jungleMinionsKilled": 0
      },
      "7": {
       "currentGold": 797,
       "totalGold": 6557,
-      "level": 10
+      "level": 10,
+      "position": {
+       "x": 9941,
+       "y": 6105
+      },
+      "xp": 6673,
+      "minionsKilled": 8,
+      "jungleMinionsKilled": 88
      },
      "8": {
       "currentGold": 668,
       "totalGold": 5668,
-      "level": 12
+      "level": 12,
+      "position": {
+       "x": 8298,
+       "y": 8140
+      },
+      "xp": 8759,
+      "minionsKilled": 83,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 253,
       "totalGold": 5103,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 14340,
+       "y": 14390
+      },
+      "xp": 5051,
+      "minionsKilled": 93,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 112,
       "totalGold": 4192,
-      "level": 7
+      "level": 7,
+      "position": {
+       "x": 8470,
+       "y": 8150
+      },
+      "xp": 3580,
+      "minionsKilled": 12,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
      {
+      "bounty": 310,
       "killerId": 5,
       "position": {
        "x": 13196,
        "y": 3689
       },
+      "shutdownBounty": 0,
       "timestamp": 842094,
       "type": "CHAMPION_KILL",
       "victimId": 10
      },
      {
+      "killerId": 0,
+      "laneType": "TOP_LANE",
+      "position": {
+       "x": 981,
+       "y": 10441
+      },
+      "teamId": 100,
+      "timestamp": 853318,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "bounty": 0,
       "buildingType": "TOWER_BUILDING",
       "killerId": 6,
       "laneType": "TOP_LANE",
@@ -1240,9 +2565,21 @@
       "type": "BUILDING_KILL"
      },
      {
+      "killerId": 0,
+      "laneType": "BOT_LANE",
+      "position": {
+       "x": 13861,
+       "y": 4516
+      },
+      "teamId": 200,
+      "timestamp": 860997,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
       "assistingParticipantIds": [
        4
       ],
+      "bounty": 0,
       "buildingType": "TOWER_BUILDING",
       "killerId": 5,
       "laneType": "BOT_LANE",
@@ -1256,11 +2593,13 @@
       "type": "BUILDING_KILL"
      },
      {
+      "bounty": 340,
       "killerId": 6,
       "position": {
        "x": 1294,
        "y": 10149
       },
+      "shutdownBounty": 0,
       "timestamp": 873529,
       "type": "CHAMPION_KILL",
       "victimId": 1
@@ -1269,21 +2608,25 @@
       "assistingParticipantIds": [
        1
       ],
+      "bounty": 370,
       "killerId": 2,
       "position": {
        "x": 1360,
        "y": 10080
       },
+      "shutdownBounty": 0,
       "timestamp": 874999,
       "type": "CHAMPION_KILL",
       "victimId": 6
      },
      {
+      "bounty": 118,
       "killerId": 8,
       "position": {
        "x": 7525,
        "y": 8329
       },
+      "shutdownBounty": 0,
       "timestamp": 878907,
       "type": "CHAMPION_KILL",
       "victimId": 3
@@ -1296,56 +2639,127 @@
      "1": {
       "currentGold": 257,
       "totalGold": 4540,
-      "level": 11
+      "level": 11,
+      "position": {
+       "x": 5039,
+       "y": 6071
+      },
+      "xp": 7975,
+      "minionsKilled": 73,
+      "jungleMinionsKilled": 0
      },
      "2": {
       "currentGold": 328,
       "totalGold": 6878,
-      "level": 11
+      "level": 11,
+      "position": {
+       "x": 6907,
+       "y": 5281
+      },
+      "xp": 8291,
+      "minionsKilled": 10,
+      "jungleMinionsKilled": 114
      },
      "3": {
       "currentGold": 261,
       "totalGold": 5106,
-      "level": 10
+      "level": 10,
+      "position": {
+       "x": 12244,
+       "y": 4509
+      },
+      "xp": 6780,
+      "minionsKilled": 108,
+      "jungleMinionsKilled": 4
      },
      "4": {
       "currentGold": 1237,
       "totalGold": 5687,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 6676,
+       "y": 6656
+      },
+      "xp": 5937,
+      "minionsKilled": 129,
+      "jungleMinionsKilled": 0
      },
      "5": {
       "currentGold": 1236,
       "totalGold": 4841,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 7800,
+       "y": 4785
+      },
+      "xp": 5396,
+      "minionsKilled": 21,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 317,
       "totalGold": 7067,
-      "level": 13
+      "level": 13,
+      "position": {
+       "x": 2379,
+       "y": 12379
+      },
+      "xp": 10402,
+      "minionsKilled": 144,
+      "jungleMinionsKilled": 0
      },
      "7": {
       "currentGold": 318,
       "totalGold": 6833,
-      "level": 10
+      "level": 10,
+      "position": {
+       "x": 10464,
+       "y": 4908
+      },
+      "xp": 6963,
+      "minionsKilled": 9,
+      "jungleMinionsKilled": 92
      },
      "8": {
       "currentGold": 1102,
       "totalGold": 6107,
-      "level": 12
+      "level": 12,
+      "position": {
+       "x": 10353,
+       "y": 6183
+      },
+      "xp": 9219,
+      "minionsKilled": 97,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 375,
       "totalGold": 5225,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 14340,
+       "y": 14390
+      },
+      "xp": 5051,
+      "minionsKilled": 93,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 299,
       "totalGold": 4379,
-      "level": 8
+      "level": 8,
+      "position": {
+       "x": 9974,
+       "y": 5117
+      },
+      "xp": 4261,
+      "minionsKilled": 12,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
      {
+      "bounty": 0,
       "killerId": 2,
       "killerTeamId": 100,
       "monsterType": "RIFTHERALD",
@@ -1355,6 +2769,17 @@
       },
       "timestamp": 925645,
       "type": "ELITE_MONSTER_KILL"
+     },
+     {
+      "killerId": 0,
+      "laneType": "MID_LANE",
+      "position": {
+       "x": 5846,
+       "y": 6396
+      },
+      "teamId": 100,
+      "timestamp": 947579,
+      "type": "TURRET_PLATE_DESTROYED"
      }
     ]
    },
@@ -1364,75 +2789,192 @@
      "1": {
       "currentGold": 187,
       "totalGold": 4770,
-      "level": 11
+      "level": 11,
+      "position": {
+       "x": 1064,
+       "y": 7081
+      },
+      "xp": 8391,
+      "minionsKilled": 76,
+      "jungleMinionsKilled": 0
      },
      "2": {
       "currentGold": 556,
       "totalGold": 7106,
-      "level": 12
+      "level": 12,
+      "position": {
+       "x": 3113,
+       "y": 2603
+      },
+      "xp": 8777,
+      "minionsKilled": 10,
+      "jungleMinionsKilled": 118
      },
      "3": {
       "currentGold": 748,
       "totalGold": 5593,
-      "level": 11
+      "level": 11,
+      "position": {
+       "x": 8678,
+       "y": 8587
+      },
+      "xp": 7407,
+      "minionsKilled": 119,
+      "jungleMinionsKilled": 4
      },
      "4": {
       "currentGold": 283,
       "totalGold": 6033,
-      "level": 10
+      "level": 10,
+      "position": {
+       "x": 1480,
+       "y": 1062
+      },
+      "xp": 6468,
+      "minionsKilled": 132,
+      "jungleMinionsKilled": 4
      },
      "5": {
       "currentGold": 1872,
       "totalGold": 5477,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 8483,
+       "y": 8019
+      },
+      "xp": 5848,
+      "minionsKilled": 21,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 1187,
       "totalGold": 7937,
-      "level": 14
+      "level": 14,
+      "position": {
+       "x": 5608,
+       "y": 8288
+      },
+      "xp": 11532,
+      "minionsKilled": 163,
+      "jungleMinionsKilled": 0
      },
      "7": {
       "currentGold": 565,
       "totalGold": 7085,
-      "level": 10
+      "level": 10,
+      "position": {
+       "x": 6577,
+       "y": 12593
+      },
+      "xp": 7158,
+      "minionsKilled": 10,
+      "jungleMinionsKilled": 96
      },
      "8": {
       "currentGold": 202,
       "totalGold": 6407,
-      "level": 12
+      "level": 12,
+      "position": {
+       "x": 11701,
+       "y": 5871
+      },
+      "xp": 9573,
+      "minionsKilled": 106,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 498,
       "totalGold": 5348,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 14340,
+       "y": 14390
+      },
+      "xp": 5051,
+      "minionsKilled": 93,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 119,
       "totalGold": 4604,
-      "level": 8
+      "level": 8,
+      "position": {
+       "x": 8879,
+       "y": 9225
+      },
+      "xp": 4591,
+      "minionsKilled": 14,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
+     {
+      "killerId": 0,
+      "laneType": "MID_LANE",
+      "position": {
+       "x": 8955,
+       "y": 8510
+      },
+      "teamId": 200,
+      "timestamp": 982246,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
      {
       "assistingParticipantIds": [
        1,
        3,
        4
       ],
+      "bounty": 360,
       "killerId": 5,
       "position": {
        "x": 11701,
        "y": 5871
       },
+      "shutdownBounty": 98,
       "timestamp": 985419,
       "type": "CHAMPION_KILL",
       "victimId": 8
+     },
+     {
+      "killerId": 6,
+      "laneType": "TOP_LANE",
+      "position": {
+       "x": 1512,
+       "y": 6699
+      },
+      "teamId": 100,
+      "timestamp": 994290,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "killerId": 6,
+      "laneType": "TOP_LANE",
+      "position": {
+       "x": 1512,
+       "y": 6699
+      },
+      "teamId": 100,
+      "timestamp": 995525,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "killerId": 6,
+      "laneType": "TOP_LANE",
+      "position": {
+       "x": 1512,
+       "y": 6699
+      },
+      "teamId": 100,
+      "timestamp": 1001741,
+      "type": "TURRET_PLATE_DESTROYED"
      },
      {
       "assistingParticipantIds": [
        2,
        5
       ],
+      "bounty": 0,
       "killerId": 4,
       "killerTeamId": 100,
       "monsterSubType": "EARTH_DRAGON",
@@ -1443,6 +2985,17 @@
       },
       "timestamp": 1005096,
       "type": "ELITE_MONSTER_KILL"
+     },
+     {
+      "killerId": 3,
+      "laneType": "MID_LANE",
+      "position": {
+       "x": 8955,
+       "y": 8510
+      },
+      "teamId": 200,
+      "timestamp": 1007434,
+      "type": "TURRET_PLATE_DESTROYED"
      }
     ]
    },
@@ -1452,59 +3005,141 @@
      "1": {
       "currentGold": 1253,
       "totalGold": 5836,
-      "level": 12
+      "level": 12,
+      "position": {
+       "x": 4583,
+       "y": 9218
+      },
+      "xp": 9325,
+      "minionsKilled": 87,
+      "jungleMinionsKilled": 0
      },
      "2": {
       "currentGold": 1081,
       "totalGold": 7631,
-      "level": 12
+      "level": 12,
+      "position": {
+       "x": 4908,
+       "y": 8748
+      },
+      "xp": 9390,
+      "minionsKilled": 10,
+      "jungleMinionsKilled": 126
      },
      "3": {
       "currentGold": 293,
       "totalGold": 5863,
-      "level": 11
+      "level": 11,
+      "position": {
+       "x": 5432,
+       "y": 8481
+      },
+      "xp": 7581,
+      "minionsKilled": 119,
+      "jungleMinionsKilled": 4
      },
      "4": {
       "currentGold": 547,
       "totalGold": 6297,
-      "level": 10
+      "level": 10,
+      "position": {
+       "x": 5266,
+       "y": 8758
+      },
+      "xp": 7025,
+      "minionsKilled": 137,
+      "jungleMinionsKilled": 4
      },
      "5": {
       "currentGold": 246,
       "totalGold": 5801,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 5614,
+       "y": 8401
+      },
+      "xp": 6083,
+      "minionsKilled": 21,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 287,
       "totalGold": 8187,
-      "level": 14
+      "level": 14,
+      "position": {
+       "x": 7056,
+       "y": 9898
+      },
+      "xp": 11768,
+      "minionsKilled": 168,
+      "jungleMinionsKilled": 0
      },
      "7": {
       "currentGold": 457,
       "totalGold": 7727,
-      "level": 11
+      "level": 11,
+      "position": {
+       "x": 4573,
+       "y": 9370
+      },
+      "xp": 8225,
+      "minionsKilled": 10,
+      "jungleMinionsKilled": 100
      },
      "8": {
       "currentGold": 412,
       "totalGold": 6617,
-      "level": 12
+      "level": 12,
+      "position": {
+       "x": 6751,
+       "y": 9455
+      },
+      "xp": 9774,
+      "minionsKilled": 111,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 620,
       "totalGold": 5470,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 14340,
+       "y": 14390
+      },
+      "xp": 5051,
+      "minionsKilled": 93,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 323,
       "totalGold": 4809,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 6618,
+       "y": 9465
+      },
+      "xp": 5128,
+      "minionsKilled": 16,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
      {
+      "killerId": 3,
+      "laneType": "MID_LANE",
+      "position": {
+       "x": 8955,
+       "y": 8510
+      },
+      "teamId": 200,
+      "timestamp": 1021972,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
       "assistingParticipantIds": [
        5
       ],
+      "bounty": 0,
       "buildingType": "TOWER_BUILDING",
       "killerId": 3,
       "laneType": "MID_LANE",
@@ -1518,11 +3153,13 @@
       "type": "BUILDING_KILL"
      },
      {
+      "bounty": 360,
       "killerId": 7,
       "position": {
        "x": 4908,
        "y": 8748
       },
+      "shutdownBounty": 0,
       "timestamp": 1070798,
       "type": "CHAMPION_KILL",
       "victimId": 2
@@ -1533,11 +3170,13 @@
        3,
        5
       ],
+      "bounty": 350,
       "killerId": 1,
       "position": {
        "x": 4573,
        "y": 9370
       },
+      "shutdownBounty": 273,
       "timestamp": 1076276,
       "type": "CHAMPION_KILL",
       "victimId": 7
@@ -1550,61 +3189,177 @@
      "1": {
       "currentGold": 206,
       "totalGold": 6089,
-      "level": 12
+      "level": 12,
+      "position": {
+       "x": 1582,
+       "y": 11373
+      },
+      "xp": 9821,
+      "minionsKilled": 95,
+      "jungleMinionsKilled": 0
      },
      "2": {
       "currentGold": 155,
       "totalGold": 7830,
-      "level": 12
+      "level": 12,
+      "position": {
+       "x": 11096,
+       "y": 4589
+      },
+      "xp": 9687,
+      "minionsKilled": 15,
+      "jungleMinionsKilled": 126
      },
      "3": {
       "currentGold": 284,
       "totalGold": 6204,
-      "level": 11
+      "level": 11,
+      "position": {
+       "x": 4763,
+       "y": 2871
+      },
+      "xp": 7818,
+      "minionsKilled": 121,
+      "jungleMinionsKilled": 8
      },
      "4": {
       "currentGold": 913,
       "totalGold": 6663,
-      "level": 11
+      "level": 11,
+      "position": {
+       "x": 13377,
+       "y": 4777
+      },
+      "xp": 7329,
+      "minionsKilled": 142,
+      "jungleMinionsKilled": 4
      },
      "5": {
       "currentGold": 665,
       "totalGold": 6220,
-      "level": 10
+      "level": 10,
+      "position": {
+       "x": 8878,
+       "y": 8659
+      },
+      "xp": 6421,
+      "minionsKilled": 26,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 1303,
       "totalGold": 9203,
-      "level": 14
+      "level": 14,
+      "position": {
+       "x": 13241,
+       "y": 5346
+      },
+      "xp": 13002,
+      "minionsKilled": 177,
+      "jungleMinionsKilled": 0
      },
      "7": {
       "currentGold": 754,
       "totalGold": 8024,
-      "level": 11
+      "level": 11,
+      "position": {
+       "x": 12225,
+       "y": 4888
+      },
+      "xp": 8552,
+      "minionsKilled": 10,
+      "jungleMinionsKilled": 100
      },
      "8": {
       "currentGold": 549,
       "totalGold": 6754,
-      "level": 13
+      "level": 13,
+      "position": {
+       "x": 9008,
+       "y": 9460
+      },
+      "xp": 10066,
+      "minionsKilled": 112,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 742,
       "totalGold": 5592,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 14340,
+       "y": 14390
+      },
+      "xp": 5051,
+      "minionsKilled": 93,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 100,
       "totalGold": 4985,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 12167,
+       "y": 8888
+      },
+      "xp": 5128,
+      "minionsKilled": 16,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
      {
+      "killerId": 3,
+      "laneType": "MID_LANE",
+      "position": {
+       "x": 9767,
+       "y": 10113
+      },
+      "teamId": 200,
+      "timestamp": 1101392,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "killerId": 0,
+      "laneType": "MID_LANE",
+      "position": {
+       "x": 9767,
+       "y": 10113
+      },
+      "teamId": 200,
+      "timestamp": 1105769,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "killerId": 0,
+      "laneType": "BOT_LANE",
+      "position": {
+       "x": 10504,
+       "y": 1029
+      },
+      "teamId": 100,
+      "timestamp": 1108456,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "killerId": 0,
+      "laneType": "MID_LANE",
+      "position": {
+       "x": 9767,
+       "y": 10113
+      },
+      "teamId": 200,
+      "timestamp": 1120650,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "bounty": 340,
       "killerId": 6,
       "position": {
        "x": 8878,
        "y": 8659
       },
+      "shutdownBounty": 0,
       "timestamp": 1123979,
       "type": "CHAMPION_KILL",
       "victimId": 5
@@ -1613,11 +3368,13 @@
       "assistingParticipantIds": [
        7
       ],
+      "bounty": 350,
       "killerId": 6,
       "position": {
        "x": 13377,
        "y": 4777
       },
+      "shutdownBounty": 0,
       "timestamp": 1139887,
       "type": "CHAMPION_KILL",
       "victimId": 4
@@ -1630,52 +3387,122 @@
      "1": {
       "currentGold": 974,
       "totalGold": 6857,
-      "level": 13
+      "level": 13,
+      "position": {
+       "x": 6268,
+       "y": 7533
+      },
+      "xp": 10613,
+      "minionsKilled": 103,
+      "jungleMinionsKilled": 0
      },
      "2": {
       "currentGold": 277,
       "totalGold": 7952,
-      "level": 12
+      "level": 12,
+      "position": {
+       "x": 8751,
+       "y": 4596
+      },
+      "xp": 9687,
+      "minionsKilled": 15,
+      "jungleMinionsKilled": 126
      },
      "3": {
       "currentGold": 414,
       "totalGold": 6334,
-      "level": 11
+      "level": 11,
+      "position": {
+       "x": 2682,
+       "y": 2065
+      },
+      "xp": 7833,
+      "minionsKilled": 121,
+      "jungleMinionsKilled": 8
      },
      "4": {
       "currentGold": 230,
       "totalGold": 6855,
-      "level": 11
+      "level": 11,
+      "position": {
+       "x": 6217,
+       "y": 1704
+      },
+      "xp": 7639,
+      "minionsKilled": 146,
+      "jungleMinionsKilled": 4
      },
      "5": {
       "currentGold": 523,
       "totalGold": 6478,
-      "level": 10
+      "level": 10,
+      "position": {
+       "x": 5752,
+       "y": 6057
+      },
+      "xp": 6700,
+      "minionsKilled": 31,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 2170,
       "totalGold": 10070,
-      "level": 15
+      "level": 15,
+      "position": {
+       "x": 4270,
+       "y": 9236
+      },
+      "xp": 14525,
+      "minionsKilled": 203,
+      "jungleMinionsKilled": 0
      },
      "7": {
       "currentGold": 1397,
       "totalGold": 8667,
-      "level": 12
+      "level": 12,
+      "position": {
+       "x": 10345,
+       "y": 2860
+      },
+      "xp": 9490,
+      "minionsKilled": 10,
+      "jungleMinionsKilled": 107
      },
      "8": {
       "currentGold": 1590,
       "totalGold": 7795,
-      "level": 13
+      "level": 13,
+      "position": {
+       "x": 6563,
+       "y": 6647
+      },
+      "xp": 11178,
+      "minionsKilled": 125,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 915,
       "totalGold": 5765,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 14340,
+       "y": 14390
+      },
+      "xp": 5051,
+      "minionsKilled": 93,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 460,
       "totalGold": 5350,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 6774,
+       "y": 9106
+      },
+      "xp": 5885,
+      "minionsKilled": 18,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
@@ -1683,30 +3510,90 @@
       "assistingParticipantIds": [
        7
       ],
+      "bounty": 209,
       "killerId": 8,
       "position": {
        "x": 7897,
        "y": 4864
       },
+      "shutdownBounty": 0,
       "timestamp": 1157730,
       "type": "CHAMPION_KILL",
       "victimId": 3
+     },
+     {
+      "killerId": 1,
+      "laneType": "TOP_LANE",
+      "position": {
+       "x": 4318,
+       "y": 13875
+      },
+      "teamId": 200,
+      "timestamp": 1159169,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "killerId": 6,
+      "laneType": "BOT_LANE",
+      "position": {
+       "x": 10504,
+       "y": 1029
+      },
+      "teamId": 100,
+      "timestamp": 1159870,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "killerId": 0,
+      "laneType": "MID_LANE",
+      "position": {
+       "x": 5846,
+       "y": 6396
+      },
+      "teamId": 100,
+      "timestamp": 1160004,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "killerId": 1,
+      "laneType": "TOP_LANE",
+      "position": {
+       "x": 4318,
+       "y": 13875
+      },
+      "teamId": 200,
+      "timestamp": 1161753,
+      "type": "TURRET_PLATE_DESTROYED"
      },
      {
       "assistingParticipantIds": [
        7,
        10
       ],
+      "bounty": 360,
       "killerId": 8,
       "position": {
        "x": 8751,
        "y": 4596
       },
+      "shutdownBounty": 0,
       "timestamp": 1162325,
       "type": "CHAMPION_KILL",
       "victimId": 2
      },
      {
+      "killerId": 6,
+      "laneType": "BOT_LANE",
+      "position": {
+       "x": 10504,
+       "y": 1029
+      },
+      "teamId": 100,
+      "timestamp": 1164631,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "bounty": 0,
       "buildingType": "TOWER_BUILDING",
       "killerId": 6,
       "laneType": "BOT_LANE",
@@ -1720,11 +3607,13 @@
       "type": "BUILDING_KILL"
      },
      {
+      "bounty": 301,
       "killerId": 1,
       "position": {
        "x": 6774,
        "y": 9106
       },
+      "shutdownBounty": 0,
       "timestamp": 1194696,
       "type": "CHAMPION_KILL",
       "victimId": 10
@@ -1737,77 +3626,184 @@
      "1": {
       "currentGold": 1467,
       "totalGold": 7355,
-      "level": 13
+      "level": 13,
+      "position": {
+       "x": 2948,
+       "y": 11689
+      },
+      "xp": 11386,
+      "minionsKilled": 114,
+      "jungleMinionsKilled": 0
      },
      "2": {
       "currentGold": 859,
       "totalGold": 8534,
-      "level": 13
+      "level": 13,
+      "position": {
+       "x": 4780,
+       "y": 10053
+      },
+      "xp": 10618,
+      "minionsKilled": 19,
+      "jungleMinionsKilled": 138
      },
      "3": {
       "currentGold": 571,
       "totalGold": 6491,
-      "level": 11
+      "level": 11,
+      "position": {
+       "x": 1890,
+       "y": 1497
+      },
+      "xp": 7974,
+      "minionsKilled": 123,
+      "jungleMinionsKilled": 8
      },
      "4": {
       "currentGold": 568,
       "totalGold": 7193,
-      "level": 11
+      "level": 11,
+      "position": {
+       "x": 7369,
+       "y": 7464
+      },
+      "xp": 8289,
+      "minionsKilled": 158,
+      "jungleMinionsKilled": 4
      },
      "5": {
       "currentGold": 700,
       "totalGold": 6655,
-      "level": 10
+      "level": 10,
+      "position": {
+       "x": 767,
+       "y": 1005
+      },
+      "xp": 6700,
+      "minionsKilled": 31,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 657,
       "totalGold": 10487,
-      "level": 16
+      "level": 16,
+      "position": {
+       "x": 9431,
+       "y": 6186
+      },
+      "xp": 15117,
+      "minionsKilled": 212,
+      "jungleMinionsKilled": 0
      },
      "7": {
       "currentGold": 333,
       "totalGold": 9003,
-      "level": 13
+      "level": 13,
+      "position": {
+       "x": 6093,
+       "y": 9514
+      },
+      "xp": 10037,
+      "minionsKilled": 10,
+      "jungleMinionsKilled": 115
      },
      "8": {
       "currentGold": 182,
       "totalGold": 8437,
-      "level": 14
+      "level": 14,
+      "position": {
+       "x": 6268,
+       "y": 9408
+      },
+      "xp": 11832,
+      "minionsKilled": 127,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 1037,
       "totalGold": 5887,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 14340,
+       "y": 14390
+      },
+      "xp": 5051,
+      "minionsKilled": 93,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 657,
       "totalGold": 5547,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 6039,
+       "y": 9621
+      },
+      "xp": 6084,
+      "minionsKilled": 19,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
      {
+      "bounty": 340,
       "killerId": 8,
       "position": {
        "x": 5610,
        "y": 5978
       },
+      "shutdownBounty": 0,
       "timestamp": 1201043,
       "type": "CHAMPION_KILL",
       "victimId": 5
      },
      {
+      "killerId": 0,
+      "laneType": "MID_LANE",
+      "position": {
+       "x": 5846,
+       "y": 6396
+      },
+      "teamId": 100,
+      "timestamp": 1206087,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
       "assistingParticipantIds": [
        8
       ],
+      "bounty": 124,
       "killerId": 6,
       "position": {
        "x": 6978,
        "y": 7457
       },
+      "shutdownBounty": 0,
       "timestamp": 1219572,
       "type": "CHAMPION_KILL",
       "victimId": 3
+     },
+     {
+      "killerId": 1,
+      "laneType": "TOP_LANE",
+      "position": {
+       "x": 4318,
+       "y": 13875
+      },
+      "teamId": 200,
+      "timestamp": 1249100,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "killerId": 1,
+      "laneType": "TOP_LANE",
+      "position": {
+       "x": 4318,
+       "y": 13875
+      },
+      "teamId": 200,
+      "timestamp": 1249100,
+      "type": "TURRET_PLATE_DESTROYED"
      }
     ]
    },
@@ -1817,59 +3813,141 @@
      "1": {
       "currentGold": 438,
       "totalGold": 7726,
-      "level": 14
+      "level": 14,
+      "position": {
+       "x": 12085,
+       "y": 6002
+      },
+      "xp": 11951,
+      "minionsKilled": 123,
+      "jungleMinionsKilled": 0
      },
      "2": {
       "currentGold": 168,
       "totalGold": 8993,
-      "level": 13
+      "level": 13,
+      "position": {
+       "x": 7080,
+       "y": 4344
+      },
+      "xp": 11304,
+      "minionsKilled": 24,
+      "jungleMinionsKilled": 144
      },
      "3": {
       "currentGold": 826,
       "totalGold": 6746,
-      "level": 11
+      "level": 11,
+      "position": {
+       "x": 11707,
+       "y": 4687
+      },
+      "xp": 8100,
+      "minionsKilled": 125,
+      "jungleMinionsKilled": 8
      },
      "4": {
       "currentGold": 833,
       "totalGold": 7458,
-      "level": 11
+      "level": 11,
+      "position": {
+       "x": 8203,
+       "y": 6623
+      },
+      "xp": 8539,
+      "minionsKilled": 163,
+      "jungleMinionsKilled": 4
      },
      "5": {
       "currentGold": 254,
       "totalGold": 6909,
-      "level": 10
+      "level": 10,
+      "position": {
+       "x": 11905,
+       "y": 4809
+      },
+      "xp": 6942,
+      "minionsKilled": 33,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 1032,
       "totalGold": 10862,
-      "level": 16
+      "level": 16,
+      "position": {
+       "x": 6232,
+       "y": 8981
+      },
+      "xp": 15757,
+      "minionsKilled": 219,
+      "jungleMinionsKilled": 2
      },
      "7": {
       "currentGold": 570,
       "totalGold": 9239,
-      "level": 13
+      "level": 13,
+      "position": {
+       "x": 10305,
+       "y": 5391
+      },
+      "xp": 10249,
+      "minionsKilled": 11,
+      "jungleMinionsKilled": 115
      },
      "8": {
       "currentGold": 750,
       "totalGold": 9005,
-      "level": 14
+      "level": 14,
+      "position": {
+       "x": 8657,
+       "y": 6501
+      },
+      "xp": 12183,
+      "minionsKilled": 131,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 1160,
       "totalGold": 6010,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 14340,
+       "y": 14390
+      },
+      "xp": 5051,
+      "minionsKilled": 93,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 943,
       "totalGold": 5839,
-      "level": 10
+      "level": 10,
+      "position": {
+       "x": 9233,
+       "y": 6514
+      },
+      "xp": 6543,
+      "minionsKilled": 21,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
      {
+      "killerId": 2,
+      "laneType": "TOP_LANE",
+      "position": {
+       "x": 4318,
+       "y": 13875
+      },
+      "teamId": 200,
+      "timestamp": 1271455,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
       "assistingParticipantIds": [
        1
       ],
+      "bounty": 0,
       "buildingType": "TOWER_BUILDING",
       "killerId": 2,
       "laneType": "TOP_LANE",
@@ -1887,11 +3965,13 @@
        7,
        10
       ],
+      "bounty": 320,
       "killerId": 8,
       "position": {
        "x": 8203,
        "y": 6623
       },
+      "shutdownBounty": 0,
       "timestamp": 1310121,
       "type": "CHAMPION_KILL",
       "victimId": 4
@@ -1904,84 +3984,182 @@
      "1": {
       "currentGold": 1087,
       "totalGold": 8375,
-      "level": 14
+      "level": 14,
+      "position": {
+       "x": 10118,
+       "y": 4577
+      },
+      "xp": 12854,
+      "minionsKilled": 123,
+      "jungleMinionsKilled": 0
      },
      "2": {
       "currentGold": 130,
       "totalGold": 10305,
-      "level": 14
+      "level": 14,
+      "position": {
+       "x": 10587,
+       "y": 4667
+      },
+      "xp": 12106,
+      "minionsKilled": 24,
+      "jungleMinionsKilled": 148
      },
      "3": {
       "currentGold": 1282,
       "totalGold": 7202,
-      "level": 12
+      "level": 12,
+      "position": {
+       "x": 9937,
+       "y": 4742
+      },
+      "xp": 9051,
+      "minionsKilled": 125,
+      "jungleMinionsKilled": 12
      },
      "4": {
       "currentGold": 955,
       "totalGold": 7580,
-      "level": 12
+      "level": 12,
+      "position": {
+       "x": 10595,
+       "y": 4699
+      },
+      "xp": 8614,
+      "minionsKilled": 163,
+      "jungleMinionsKilled": 4
      },
      "5": {
       "currentGold": 499,
       "totalGold": 7154,
-      "level": 11
+      "level": 11,
+      "position": {
+       "x": 11177,
+       "y": 4435
+      },
+      "xp": 7454,
+      "minionsKilled": 33,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 299,
       "totalGold": 11454,
-      "level": 17
+      "level": 17,
+      "position": {
+       "x": 12366,
+       "y": 5241
+      },
+      "xp": 16559,
+      "minionsKilled": 224,
+      "jungleMinionsKilled": 2
      },
      "7": {
       "currentGold": 842,
       "totalGold": 9517,
-      "level": 13
+      "level": 13,
+      "position": {
+       "x": 10181,
+       "y": 5852
+      },
+      "xp": 10840,
+      "minionsKilled": 12,
+      "jungleMinionsKilled": 119
      },
      "8": {
       "currentGold": 275,
       "totalGold": 9229,
-      "level": 14
+      "level": 14,
+      "position": {
+       "x": 9794,
+       "y": 6688
+      },
+      "xp": 12365,
+      "minionsKilled": 137,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 1282,
       "totalGold": 6132,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 14340,
+       "y": 14390
+      },
+      "xp": 5051,
+      "minionsKilled": 93,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 425,
       "totalGold": 6020,
-      "level": 10
+      "level": 10,
+      "position": {
+       "x": 10495,
+       "y": 10715
+      },
+      "xp": 6724,
+      "minionsKilled": 21,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
      {
+      "killerId": 0,
+      "laneType": "BOT_LANE",
+      "position": {
+       "x": 13327,
+       "y": 8226
+      },
+      "teamId": 200,
+      "timestamp": 1322668,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "killerId": 0,
+      "laneType": "BOT_LANE",
+      "position": {
+       "x": 13327,
+       "y": 8226
+      },
+      "teamId": 200,
+      "timestamp": 1330932,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
       "assistingParticipantIds": [
        3
       ],
+      "bounty": 380,
       "killerId": 2,
       "position": {
        "x": 9794,
        "y": 6688
       },
+      "shutdownBounty": 292,
       "timestamp": 1335809,
       "type": "CHAMPION_KILL",
       "victimId": 8
      },
      {
+      "bounty": 254,
       "killerId": 2,
       "position": {
        "x": 10078,
        "y": 7187
       },
+      "shutdownBounty": 0,
       "timestamp": 1335842,
       "type": "CHAMPION_KILL",
       "victimId": 10
      },
      {
+      "bounty": 380,
       "killerId": 6,
       "position": {
        "x": 10587,
        "y": 4667
       },
+      "shutdownBounty": 0,
       "timestamp": 1354253,
       "type": "CHAMPION_KILL",
       "victimId": 2
@@ -1992,11 +4170,13 @@
        3,
        5
       ],
+      "bounty": 410,
       "killerId": 1,
       "position": {
        "x": 12366,
        "y": 5241
       },
+      "shutdownBounty": 112,
       "timestamp": 1357463,
       "type": "CHAMPION_KILL",
       "victimId": 6
@@ -2007,6 +4187,7 @@
        4,
        5
       ],
+      "bounty": 0,
       "killerId": 3,
       "killerTeamId": 100,
       "monsterSubType": "AIR_DRAGON",
@@ -2026,61 +4207,144 @@
      "1": {
       "currentGold": 272,
       "totalGold": 8760,
-      "level": 15
+      "level": 15,
+      "position": {
+       "x": 4070,
+       "y": 1538
+      },
+      "xp": 13591,
+      "minionsKilled": 136,
+      "jungleMinionsKilled": 0
      },
      "2": {
       "currentGold": 620,
       "totalGold": 10795,
-      "level": 14
+      "level": 14,
+      "position": {
+       "x": 1926,
+       "y": 11707
+      },
+      "xp": 13001,
+      "minionsKilled": 32,
+      "jungleMinionsKilled": 152
      },
      "3": {
       "currentGold": 698,
       "totalGold": 7494,
-      "level": 12
+      "level": 12,
+      "position": {
+       "x": 4172,
+       "y": 8558
+      },
+      "xp": 9545,
+      "minionsKilled": 129,
+      "jungleMinionsKilled": 12
      },
      "4": {
       "currentGold": 1561,
       "totalGold": 8186,
-      "level": 12
+      "level": 12,
+      "position": {
+       "x": 7033,
+       "y": 6802
+      },
+      "xp": 9049,
+      "minionsKilled": 165,
+      "jungleMinionsKilled": 4
      },
      "5": {
       "currentGold": 738,
       "totalGold": 7394,
-      "level": 11
+      "level": 11,
+      "position": {
+       "x": 4590,
+       "y": 8475
+      },
+      "xp": 7729,
+      "minionsKilled": 33,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 212,
       "totalGold": 11667,
-      "level": 17
+      "level": 17,
+      "position": {
+       "x": 7745,
+       "y": 7660
+      },
+      "xp": 16889,
+      "minionsKilled": 230,
+      "jungleMinionsKilled": 2
      },
      "7": {
       "currentGold": 1240,
       "totalGold": 9914,
-      "level": 14
+      "level": 14,
+      "position": {
+       "x": 7448,
+       "y": 10954
+      },
+      "xp": 11807,
+      "minionsKilled": 12,
+      "jungleMinionsKilled": 127
      },
      "8": {
       "currentGold": 1069,
       "totalGold": 9963,
-      "level": 14
+      "level": 14,
+      "position": {
+       "x": 4196,
+       "y": 8612
+      },
+      "xp": 12764,
+      "minionsKilled": 137,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 1404,
       "totalGold": 6255,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 14340,
+       "y": 14390
+      },
+      "xp": 5051,
+      "minionsKilled": 93,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 748,
       "totalGold": 6344,
-      "level": 10
+      "level": 10,
+      "position": {
+       "x": 8870,
+       "y": 9324
+      },
+      "xp": 7250,
+      "minionsKilled": 24,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
      {
+      "killerId": 0,
+      "laneType": "TOP_LANE",
+      "position": {
+       "x": 1512,
+       "y": 6699
+      },
+      "teamId": 100,
+      "timestamp": 1403818,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "bounty": 350,
       "killerId": 8,
       "position": {
        "x": 4590,
        "y": 8475
       },
+      "shutdownBounty": 0,
       "timestamp": 1420876,
       "type": "CHAMPION_KILL",
       "victimId": 5
@@ -2090,11 +4354,13 @@
        7,
        10
       ],
+      "bounty": 221,
       "killerId": 8,
       "position": {
        "x": 4172,
        "y": 8558
       },
+      "shutdownBounty": 0,
       "timestamp": 1423684,
       "type": "CHAMPION_KILL",
       "victimId": 3
@@ -2105,11 +4371,13 @@
        3,
        5
       ],
+      "bounty": 380,
       "killerId": 4,
       "position": {
        "x": 4196,
        "y": 8612
       },
+      "shutdownBounty": 0,
       "timestamp": 1424586,
       "type": "CHAMPION_KILL",
       "victimId": 8
@@ -2122,52 +4390,122 @@
      "1": {
       "currentGold": 160,
       "totalGold": 8998,
-      "level": 15
+      "level": 15,
+      "position": {
+       "x": 944,
+       "y": 4120
+      },
+      "xp": 14038,
+      "minionsKilled": 143,
+      "jungleMinionsKilled": 0
      },
      "2": {
       "currentGold": 324,
       "totalGold": 10999,
-      "level": 15
+      "level": 15,
+      "position": {
+       "x": 5234,
+       "y": 12919
+      },
+      "xp": 13293,
+      "minionsKilled": 37,
+      "jungleMinionsKilled": 152
      },
      "3": {
       "currentGold": 821,
       "totalGold": 7616,
-      "level": 12
+      "level": 12,
+      "position": {
+       "x": 357,
+       "y": 546
+      },
+      "xp": 9545,
+      "minionsKilled": 129,
+      "jungleMinionsKilled": 12
      },
      "4": {
       "currentGold": 382,
       "totalGold": 8682,
-      "level": 12
+      "level": 12,
+      "position": {
+       "x": 9263,
+       "y": 9555
+      },
+      "xp": 9438,
+      "minionsKilled": 174,
+      "jungleMinionsKilled": 4
      },
      "5": {
       "currentGold": 943,
       "totalGold": 7598,
-      "level": 11
+      "level": 11,
+      "position": {
+       "x": 9644,
+       "y": 7784
+      },
+      "xp": 8042,
+      "minionsKilled": 35,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 1259,
       "totalGold": 12714,
-      "level": 17
+      "level": 17,
+      "position": {
+       "x": 1720,
+       "y": 9302
+      },
+      "xp": 18178,
+      "minionsKilled": 247,
+      "jungleMinionsKilled": 2
      },
      "7": {
       "currentGold": 316,
       "totalGold": 10621,
-      "level": 15
+      "level": 15,
+      "position": {
+       "x": 11340,
+       "y": 7518
+      },
+      "xp": 13216,
+      "minionsKilled": 13,
+      "jungleMinionsKilled": 139
      },
      "8": {
       "currentGold": 1218,
       "totalGold": 10173,
-      "level": 14
+      "level": 14,
+      "position": {
+       "x": 11462,
+       "y": 9636
+      },
+      "xp": 12922,
+      "minionsKilled": 141,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 1552,
       "totalGold": 6402,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 14340,
+       "y": 14390
+      },
+      "xp": 5051,
+      "minionsKilled": 93,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 464,
       "totalGold": 6559,
-      "level": 11
+      "level": 11,
+      "position": {
+       "x": 14340,
+       "y": 14391
+      },
+      "xp": 7457,
+      "minionsKilled": 25,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
@@ -2175,16 +4513,30 @@
       "assistingParticipantIds": [
        7
       ],
+      "bounty": 390,
       "killerId": 6,
       "position": {
        "x": 5234,
        "y": 12919
       },
+      "shutdownBounty": 0,
       "timestamp": 1460796,
       "type": "CHAMPION_KILL",
       "victimId": 2
      },
      {
+      "killerId": 0,
+      "laneType": "TOP_LANE",
+      "position": {
+       "x": 1512,
+       "y": 6699
+      },
+      "teamId": 100,
+      "timestamp": 1495417,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "bounty": 0,
       "buildingType": "TOWER_BUILDING",
       "killerId": 6,
       "laneType": "TOP_LANE",
@@ -2196,6 +4548,17 @@
       "timestamp": 1495417,
       "towerType": "INNER_TURRET",
       "type": "BUILDING_KILL"
+     },
+     {
+      "killerId": 0,
+      "laneType": "MID_LANE",
+      "position": {
+       "x": 9767,
+       "y": 10113
+      },
+      "teamId": 200,
+      "timestamp": 1498290,
+      "type": "TURRET_PLATE_DESTROYED"
      }
     ]
    },
@@ -2205,56 +4568,138 @@
      "1": {
       "currentGold": 551,
       "totalGold": 9389,
-      "level": 16
+      "level": 16,
+      "position": {
+       "x": 7604,
+       "y": 7698
+      },
+      "xp": 15044,
+      "minionsKilled": 154,
+      "jungleMinionsKilled": 0
      },
      "2": {
       "currentGold": 881,
       "totalGold": 11556,
-      "level": 15
+      "level": 15,
+      "position": {
+       "x": 13566,
+       "y": 5951
+      },
+      "xp": 14229,
+      "minionsKilled": 50,
+      "jungleMinionsKilled": 156
      },
      "3": {
       "currentGold": 344,
       "totalGold": 7964,
-      "level": 13
+      "level": 13,
+      "position": {
+       "x": 7907,
+       "y": 8236
+      },
+      "xp": 10161,
+      "minionsKilled": 132,
+      "jungleMinionsKilled": 16
      },
      "4": {
       "currentGold": 1250,
       "totalGold": 9550,
-      "level": 12
+      "level": 12,
+      "position": {
+       "x": 7564,
+       "y": 6964
+      },
+      "xp": 9955,
+      "minionsKilled": 182,
+      "jungleMinionsKilled": 4
      },
      "5": {
       "currentGold": 1211,
       "totalGold": 7866,
-      "level": 12
+      "level": 12,
+      "position": {
+       "x": 7145,
+       "y": 6928
+      },
+      "xp": 8615,
+      "minionsKilled": 35,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 1487,
       "totalGold": 12941,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 6556,
+       "y": 7336
+      },
+      "xp": 18606,
+      "minionsKilled": 254,
+      "jungleMinionsKilled": 2
      },
      "7": {
       "currentGold": 468,
       "totalGold": 11173,
-      "level": 15
+      "level": 15,
+      "position": {
+       "x": 7954,
+       "y": 8055
+      },
+      "xp": 14007,
+      "minionsKilled": 14,
+      "jungleMinionsKilled": 147
      },
      "8": {
       "currentGold": 1653,
       "totalGold": 10608,
-      "level": 15
+      "level": 15,
+      "position": {
+       "x": 7439,
+       "y": 7068
+      },
+      "xp": 13669,
+      "minionsKilled": 154,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 1675,
       "totalGold": 6525,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 14340,
+       "y": 14390
+      },
+      "xp": 5051,
+      "minionsKilled": 93,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 283,
       "totalGold": 6778,
-      "level": 11
+      "level": 11,
+      "position": {
+       "x": 8204,
+       "y": 8276
+      },
+      "xp": 7813,
+      "minionsKilled": 25,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
      {
+      "killerId": 4,
+      "laneType": "MID_LANE",
+      "position": {
+       "x": 9767,
+       "y": 10113
+      },
+      "teamId": 200,
+      "timestamp": 1501909,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "bounty": 0,
       "buildingType": "TOWER_BUILDING",
       "killerId": 4,
       "laneType": "MID_LANE",
@@ -2272,11 +4717,13 @@
        8,
        10
       ],
+      "bounty": 163,
       "killerId": 7,
       "position": {
        "x": 7907,
        "y": 8236
       },
+      "shutdownBounty": 0,
       "timestamp": 1552542,
       "type": "CHAMPION_KILL",
       "victimId": 3
@@ -2287,11 +4734,13 @@
        3,
        5
       ],
+      "bounty": 390,
       "killerId": 4,
       "position": {
        "x": 7954,
        "y": 8055
       },
+      "shutdownBounty": 0,
       "timestamp": 1558488,
       "type": "CHAMPION_KILL",
       "victimId": 7
@@ -2304,52 +4753,122 @@
      "1": {
       "currentGold": 1301,
       "totalGold": 10139,
-      "level": 16
+      "level": 16,
+      "position": {
+       "x": 7802,
+       "y": 8259
+      },
+      "xp": 16208,
+      "minionsKilled": 164,
+      "jungleMinionsKilled": 0
      },
      "2": {
       "currentGold": 264,
       "totalGold": 12989,
-      "level": 16
+      "level": 16,
+      "position": {
+       "x": 11061,
+       "y": 10972
+      },
+      "xp": 14815,
+      "minionsKilled": 64,
+      "jungleMinionsKilled": 156
      },
      "3": {
       "currentGold": 290,
       "totalGold": 8260,
-      "level": 13
+      "level": 13,
+      "position": {
+       "x": 3203,
+       "y": 7379
+      },
+      "xp": 10519,
+      "minionsKilled": 132,
+      "jungleMinionsKilled": 20
      },
      "4": {
       "currentGold": 619,
       "totalGold": 10354,
-      "level": 13
+      "level": 13,
+      "position": {
+       "x": 4123,
+       "y": 5069
+      },
+      "xp": 10614,
+      "minionsKilled": 191,
+      "jungleMinionsKilled": 4
      },
      "5": {
       "currentGold": 1702,
       "totalGold": 8357,
-      "level": 12
+      "level": 12,
+      "position": {
+       "x": 9201,
+       "y": 9356
+      },
+      "xp": 9459,
+      "minionsKilled": 37,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 2343,
       "totalGold": 13798,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 10991,
+       "y": 10492
+      },
+      "xp": 19815,
+      "minionsKilled": 262,
+      "jungleMinionsKilled": 2
      },
      "7": {
       "currentGold": 640,
       "totalGold": 11345,
-      "level": 15
+      "level": 15,
+      "position": {
+       "x": 10570,
+       "y": 10018
+      },
+      "xp": 14007,
+      "minionsKilled": 14,
+      "jungleMinionsKilled": 147
      },
      "8": {
       "currentGold": 686,
       "totalGold": 10780,
-      "level": 15
+      "level": 15,
+      "position": {
+       "x": 13430,
+       "y": 10311
+      },
+      "xp": 13784,
+      "minionsKilled": 154,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 1848,
       "totalGold": 6698,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 14340,
+       "y": 14390
+      },
+      "xp": 5051,
+      "minionsKilled": 93,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 119,
       "totalGold": 7064,
-      "level": 11
+      "level": 11,
+      "position": {
+       "x": 9281,
+       "y": 9377
+      },
+      "xp": 8026,
+      "minionsKilled": 26,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
@@ -2359,19 +4878,55 @@
        3,
        5
       ],
+      "bounty": 378,
       "killerId": 4,
       "position": {
        "x": 7801,
        "y": 6917
       },
+      "shutdownBounty": 0,
       "timestamp": 1564201,
       "type": "CHAMPION_KILL",
       "victimId": 8
      },
      {
+      "killerId": 2,
+      "laneType": "BOT_LANE",
+      "position": {
+       "x": 13327,
+       "y": 8226
+      },
+      "teamId": 200,
+      "timestamp": 1568612,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "killerId": 0,
+      "laneType": "BOT_LANE",
+      "position": {
+       "x": 13327,
+       "y": 8226
+      },
+      "teamId": 200,
+      "timestamp": 1571808,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "killerId": 6,
+      "laneType": "MID_LANE",
+      "position": {
+       "x": 5846,
+       "y": 6396
+      },
+      "teamId": 100,
+      "timestamp": 1574681,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
       "assistingParticipantIds": [
        10
       ],
+      "bounty": 0,
       "buildingType": "TOWER_BUILDING",
       "killerId": 6,
       "laneType": "MID_LANE",
@@ -2385,6 +4940,18 @@
       "type": "BUILDING_KILL"
      },
      {
+      "killerId": 2,
+      "laneType": "BOT_LANE",
+      "position": {
+       "x": 13327,
+       "y": 8226
+      },
+      "teamId": 200,
+      "timestamp": 1575482,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "bounty": 0,
       "buildingType": "TOWER_BUILDING",
       "killerId": 2,
       "laneType": "BOT_LANE",
@@ -2398,24 +4965,94 @@
       "type": "BUILDING_KILL"
      },
      {
+      "killerId": 0,
+      "laneType": "BOT_LANE",
+      "position": {
+       "x": 13624,
+       "y": 10572
+      },
+      "teamId": 200,
+      "timestamp": 1587135,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "killerId": 2,
+      "laneType": "BOT_LANE",
+      "position": {
+       "x": 13624,
+       "y": 10572
+      },
+      "teamId": 200,
+      "timestamp": 1588438,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "killerId": 2,
+      "laneType": "BOT_LANE",
+      "position": {
+       "x": 13624,
+       "y": 10572
+      },
+      "teamId": 200,
+      "timestamp": 1590409,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
       "assistingParticipantIds": [
        5
       ],
+      "bounty": 237,
       "killerId": 1,
       "position": {
        "x": 9281,
        "y": 9377
       },
+      "shutdownBounty": 0,
       "timestamp": 1593821,
       "type": "CHAMPION_KILL",
       "victimId": 10
      },
      {
+      "killerId": 0,
+      "laneType": "BOT_LANE",
+      "position": {
+       "x": 13624,
+       "y": 10572
+      },
+      "teamId": 200,
+      "timestamp": 1597830,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "killerId": 2,
+      "laneType": "MID_LANE",
+      "position": {
+       "x": 11134,
+       "y": 11207
+      },
+      "teamId": 200,
+      "timestamp": 1605297,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "killerId": 2,
+      "laneType": "MID_LANE",
+      "position": {
+       "x": 11134,
+       "y": 11207
+      },
+      "teamId": 200,
+      "timestamp": 1607237,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "bounty": 400,
       "killerId": 6,
       "position": {
        "x": 11061,
        "y": 10972
       },
+      "shutdownBounty": 0,
       "timestamp": 1612700,
       "type": "CHAMPION_KILL",
       "victimId": 2
@@ -2428,52 +5065,122 @@
      "1": {
       "currentGold": 297,
       "totalGold": 10275,
-      "level": 16
+      "level": 16,
+      "position": {
+       "x": 8323,
+       "y": 8572
+      },
+      "xp": 16268,
+      "minionsKilled": 165,
+      "jungleMinionsKilled": 0
      },
      "2": {
       "currentGold": 387,
       "totalGold": 13111,
-      "level": 16
+      "level": 16,
+      "position": {
+       "x": 8370,
+       "y": 2545
+      },
+      "xp": 14815,
+      "minionsKilled": 64,
+      "jungleMinionsKilled": 156
      },
      "3": {
       "currentGold": 860,
       "totalGold": 8830,
-      "level": 14
+      "level": 14,
+      "position": {
+       "x": 6264,
+       "y": 11539
+      },
+      "xp": 11535,
+      "minionsKilled": 142,
+      "jungleMinionsKilled": 31
      },
      "4": {
       "currentGold": 247,
       "totalGold": 10932,
-      "level": 13
+      "level": 13,
+      "position": {
+       "x": 3245,
+       "y": 1729
+      },
+      "xp": 11261,
+      "minionsKilled": 193,
+      "jungleMinionsKilled": 4
      },
      "5": {
       "currentGold": 46,
       "totalGold": 8802,
-      "level": 13
+      "level": 13,
+      "position": {
+       "x": 8280,
+       "y": 8202
+      },
+      "xp": 10166,
+      "minionsKilled": 40,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 383,
       "totalGold": 14438,
-      "level": 19
+      "level": 19,
+      "position": {
+       "x": 6748,
+       "y": 12627
+      },
+      "xp": 20675,
+      "minionsKilled": 274,
+      "jungleMinionsKilled": 2
      },
      "7": {
       "currentGold": 179,
       "totalGold": 12064,
-      "level": 15
+      "level": 15,
+      "position": {
+       "x": 5191,
+       "y": 9996
+      },
+      "xp": 14692,
+      "minionsKilled": 15,
+      "jungleMinionsKilled": 147
      },
      "8": {
       "currentGold": 81,
       "totalGold": 11476,
-      "level": 15
+      "level": 15,
+      "position": {
+       "x": 7072,
+       "y": 7546
+      },
+      "xp": 14624,
+      "minionsKilled": 163,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 1970,
       "totalGold": 6820,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 14340,
+       "y": 14390
+      },
+      "xp": 5051,
+      "minionsKilled": 93,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 363,
       "totalGold": 7308,
-      "level": 12
+      "level": 12,
+      "position": {
+       "x": 8088,
+       "y": 8715
+      },
+      "xp": 8704,
+      "minionsKilled": 27,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
@@ -2481,21 +5188,25 @@
       "assistingParticipantIds": [
        6
       ],
+      "bounty": 400,
       "killerId": 7,
       "position": {
        "x": 8323,
        "y": 8572
       },
+      "shutdownBounty": 161,
       "timestamp": 1637411,
       "type": "CHAMPION_KILL",
       "victimId": 1
      },
      {
+      "bounty": 360,
       "killerId": 8,
       "position": {
        "x": 8280,
        "y": 8202
       },
+      "shutdownBounty": 1,
       "timestamp": 1646127,
       "type": "CHAMPION_KILL",
       "victimId": 5
@@ -2504,11 +5215,13 @@
       "assistingParticipantIds": [
        5
       ],
+      "bounty": 346,
       "killerId": 4,
       "position": {
        "x": 7072,
        "y": 7546
       },
+      "shutdownBounty": 0,
       "timestamp": 1655574,
       "type": "CHAMPION_KILL",
       "victimId": 8
@@ -2521,52 +5234,122 @@
      "1": {
       "currentGold": 634,
       "totalGold": 10611,
-      "level": 17
+      "level": 17,
+      "position": {
+       "x": 10253,
+       "y": 6585
+      },
+      "xp": 17078,
+      "minionsKilled": 172,
+      "jungleMinionsKilled": 0
      },
      "2": {
       "currentGold": 1359,
       "totalGold": 14084,
-      "level": 16
+      "level": 16,
+      "position": {
+       "x": 10880,
+       "y": 6279
+      },
+      "xp": 15825,
+      "minionsKilled": 64,
+      "jungleMinionsKilled": 167
      },
      "3": {
       "currentGold": 183,
       "totalGold": 8952,
-      "level": 14
+      "level": 14,
+      "position": {
+       "x": 10473,
+       "y": 6151
+      },
+      "xp": 11774,
+      "minionsKilled": 142,
+      "jungleMinionsKilled": 31
      },
      "4": {
       "currentGold": 455,
       "totalGold": 11140,
-      "level": 14
+      "level": 14,
+      "position": {
+       "x": 10039,
+       "y": 5283
+      },
+      "xp": 11925,
+      "minionsKilled": 198,
+      "jungleMinionsKilled": 4
      },
      "5": {
       "currentGold": 327,
       "totalGold": 9082,
-      "level": 13
+      "level": 13,
+      "position": {
+       "x": 9619,
+       "y": 5750
+      },
+      "xp": 10321,
+      "minionsKilled": 40,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 1171,
       "totalGold": 15226,
-      "level": 19
+      "level": 19,
+      "position": {
+       "x": 10574,
+       "y": 6244
+      },
+      "xp": 21810,
+      "minionsKilled": 282,
+      "jungleMinionsKilled": 2
      },
      "7": {
       "currentGold": 1743,
       "totalGold": 13632,
-      "level": 16
+      "level": 16,
+      "position": {
+       "x": 10670,
+       "y": 6219
+      },
+      "xp": 15847,
+      "minionsKilled": 16,
+      "jungleMinionsKilled": 151
      },
      "8": {
       "currentGold": 608,
       "totalGold": 12003,
-      "level": 16
+      "level": 16,
+      "position": {
+       "x": 11014,
+       "y": 6267
+      },
+      "xp": 15197,
+      "minionsKilled": 163,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 2093,
       "totalGold": 6943,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 14340,
+       "y": 14390
+      },
+      "xp": 5051,
+      "minionsKilled": 93,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 324,
       "totalGold": 7669,
-      "level": 12
+      "level": 12,
+      "position": {
+       "x": 10756,
+       "y": 6091
+      },
+      "xp": 9937,
+      "minionsKilled": 27,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
@@ -2574,11 +5357,13 @@
       "assistingParticipantIds": [
        10
       ],
+      "bounty": 370,
       "killerId": 7,
       "position": {
        "x": 9619,
        "y": 5750
       },
+      "shutdownBounty": 0,
       "timestamp": 1722365,
       "type": "CHAMPION_KILL",
       "victimId": 5
@@ -2587,21 +5372,25 @@
       "assistingParticipantIds": [
        5
       ],
+      "bounty": 207,
       "killerId": 2,
       "position": {
        "x": 10756,
        "y": 6091
       },
+      "shutdownBounty": 0,
       "timestamp": 1727912,
       "type": "CHAMPION_KILL",
       "victimId": 10
      },
      {
+      "bounty": 380,
       "killerId": 6,
       "position": {
        "x": 10039,
        "y": 5283
       },
+      "shutdownBounty": 58,
       "timestamp": 1735916,
       "type": "CHAMPION_KILL",
       "victimId": 4
@@ -2610,11 +5399,13 @@
       "assistingParticipantIds": [
        1
       ],
+      "bounty": 208,
       "killerId": 2,
       "position": {
        "x": 11014,
        "y": 6267
       },
+      "shutdownBounty": 0,
       "timestamp": 1736450,
       "type": "CHAMPION_KILL",
       "victimId": 8
@@ -2623,11 +5414,13 @@
       "assistingParticipantIds": [
        8
       ],
+      "bounty": 410,
       "killerId": 7,
       "position": {
        "x": 10253,
        "y": 6585
       },
+      "shutdownBounty": 30,
       "timestamp": 1736651,
       "type": "CHAMPION_KILL",
       "victimId": 1
@@ -2636,11 +5429,13 @@
       "assistingParticipantIds": [
        8
       ],
+      "bounty": 400,
       "killerId": 7,
       "position": {
        "x": 10880,
        "y": 6279
       },
+      "shutdownBounty": 0,
       "timestamp": 1737185,
       "type": "CHAMPION_KILL",
       "victimId": 2
@@ -2653,52 +5448,122 @@
      "1": {
       "currentGold": 766,
       "totalGold": 10734,
-      "level": 17
+      "level": 17,
+      "position": {
+       "x": 5234,
+       "y": 910
+      },
+      "xp": 17078,
+      "minionsKilled": 172,
+      "jungleMinionsKilled": 0
      },
      "2": {
       "currentGold": 231,
       "totalGold": 14206,
-      "level": 16
+      "level": 16,
+      "position": {
+       "x": 4102,
+       "y": 4701
+      },
+      "xp": 15825,
+      "minionsKilled": 64,
+      "jungleMinionsKilled": 167
      },
      "3": {
       "currentGold": 305,
       "totalGold": 9075,
-      "level": 14
+      "level": 14,
+      "position": {
+       "x": 4686,
+       "y": 5094
+      },
+      "xp": 11774,
+      "minionsKilled": 142,
+      "jungleMinionsKilled": 31
      },
      "4": {
       "currentGold": 701,
       "totalGold": 11386,
-      "level": 14
+      "level": 14,
+      "position": {
+       "x": 5981,
+       "y": 5791
+      },
+      "xp": 12124,
+      "minionsKilled": 202,
+      "jungleMinionsKilled": 4
      },
      "5": {
       "currentGold": 640,
       "totalGold": 9395,
-      "level": 13
+      "level": 13,
+      "position": {
+       "x": 6589,
+       "y": 4545
+      },
+      "xp": 10613,
+      "minionsKilled": 45,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 1746,
       "totalGold": 15801,
-      "level": 20
+      "level": 20,
+      "position": {
+       "x": 10941,
+       "y": 1557
+      },
+      "xp": 22650,
+      "minionsKilled": 288,
+      "jungleMinionsKilled": 2
      },
      "7": {
       "currentGold": 2227,
       "totalGold": 14117,
-      "level": 17
+      "level": 17,
+      "position": {
+       "x": 4844,
+       "y": 10309
+      },
+      "xp": 16559,
+      "minionsKilled": 21,
+      "jungleMinionsKilled": 155
      },
      "8": {
       "currentGold": 331,
       "totalGold": 12125,
-      "level": 16
+      "level": 16,
+      "position": {
+       "x": 11302,
+       "y": 10824
+      },
+      "xp": 15384,
+      "minionsKilled": 163,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 2215,
       "totalGold": 7065,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 14340,
+       "y": 14390
+      },
+      "xp": 5051,
+      "minionsKilled": 93,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 500,
       "totalGold": 7846,
-      "level": 13
+      "level": 13,
+      "position": {
+       "x": 14312,
+       "y": 14506
+      },
+      "xp": 10107,
+      "minionsKilled": 27,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
@@ -2706,11 +5571,13 @@
       "assistingParticipantIds": [
        7
       ],
+      "bounty": 232,
       "killerId": 6,
       "position": {
        "x": 11035,
        "y": 6516
       },
+      "shutdownBounty": 0,
       "timestamp": 1741744,
       "type": "CHAMPION_KILL",
       "victimId": 3
@@ -2719,6 +5586,7 @@
       "assistingParticipantIds": [
        6
       ],
+      "bounty": 0,
       "killerId": 7,
       "killerTeamId": 200,
       "monsterSubType": "AIR_DRAGON",
@@ -2738,52 +5606,122 @@
      "1": {
       "currentGold": 1274,
       "totalGold": 11241,
-      "level": 17
+      "level": 17,
+      "position": {
+       "x": 4977,
+       "y": 5161
+      },
+      "xp": 17947,
+      "minionsKilled": 186,
+      "jungleMinionsKilled": 0
      },
      "2": {
       "currentGold": 1518,
       "totalGold": 15497,
-      "level": 17
+      "level": 17,
+      "position": {
+       "x": 8125,
+       "y": 12375
+      },
+      "xp": 17434,
+      "minionsKilled": 74,
+      "jungleMinionsKilled": 175
      },
      "3": {
       "currentGold": 1116,
       "totalGold": 9886,
-      "level": 15
+      "level": 15,
+      "position": {
+       "x": 6744,
+       "y": 13409
+      },
+      "xp": 13420,
+      "minionsKilled": 146,
+      "jungleMinionsKilled": 43
      },
      "4": {
       "currentGold": 847,
       "totalGold": 12082,
-      "level": 14
+      "level": 14,
+      "position": {
+       "x": 9657,
+       "y": 9707
+      },
+      "xp": 12822,
+      "minionsKilled": 210,
+      "jungleMinionsKilled": 4
      },
      "5": {
       "currentGold": 51,
       "totalGold": 9656,
-      "level": 13
+      "level": 13,
+      "position": {
+       "x": 9499,
+       "y": 9974
+      },
+      "xp": 11236,
+      "minionsKilled": 46,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 1274,
       "totalGold": 16148,
-      "level": 20
+      "level": 20,
+      "position": {
+       "x": 8596,
+       "y": 13656
+      },
+      "xp": 23665,
+      "minionsKilled": 291,
+      "jungleMinionsKilled": 3
      },
      "7": {
       "currentGold": 1778,
       "totalGold": 15068,
-      "level": 17
+      "level": 17,
+      "position": {
+       "x": 11522,
+       "y": 7208
+      },
+      "xp": 18198,
+      "minionsKilled": 24,
+      "jungleMinionsKilled": 167
      },
      "8": {
       "currentGold": 1481,
       "totalGold": 13276,
-      "level": 17
+      "level": 17,
+      "position": {
+       "x": 8166,
+       "y": 12281
+      },
+      "xp": 16777,
+      "minionsKilled": 167,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 2487,
       "totalGold": 7337,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 14340,
+       "y": 14390
+      },
+      "xp": 5701,
+      "minionsKilled": 93,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 912,
       "totalGold": 8257,
-      "level": 13
+      "level": 13,
+      "position": {
+       "x": 10357,
+       "y": 10278
+      },
+      "xp": 10979,
+      "minionsKilled": 27,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
@@ -2791,6 +5729,7 @@
       "assistingParticipantIds": [
        8
       ],
+      "bounty": 0,
       "killerId": 7,
       "killerTeamId": 200,
       "monsterType": "BARON_NASHOR",
@@ -2805,38 +5744,66 @@
       "assistingParticipantIds": [
        5
       ],
+      "bounty": 128,
       "killerId": 4,
       "position": {
        "x": 10357,
        "y": 10278
       },
+      "shutdownBounty": 0,
       "timestamp": 1821666,
       "type": "CHAMPION_KILL",
       "victimId": 10
+     },
+     {
+      "killerId": 4,
+      "laneType": "MID_LANE",
+      "position": {
+       "x": 11134,
+       "y": 11207
+      },
+      "teamId": 200,
+      "timestamp": 1828882,
+      "type": "TURRET_PLATE_DESTROYED"
      },
      {
       "assistingParticipantIds": [
        7,
        10
       ],
+      "bounty": 341,
       "killerId": 8,
       "position": {
        "x": 9499,
        "y": 9974
       },
+      "shutdownBounty": 0,
       "timestamp": 1835497,
       "type": "CHAMPION_KILL",
       "victimId": 5
      },
      {
+      "killerId": 0,
+      "laneType": "MID_LANE",
+      "position": {
+       "x": 11134,
+       "y": 11207
+      },
+      "teamId": 200,
+      "timestamp": 1835497,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
       "assistingParticipantIds": [
        7
       ],
+      "bounty": 380,
       "killerId": 8,
       "position": {
        "x": 9657,
        "y": 9707
       },
+      "shutdownBounty": 0,
       "timestamp": 1835898,
       "type": "CHAMPION_KILL",
       "victimId": 4
@@ -2845,14 +5812,27 @@
       "assistingParticipantIds": [
        3
       ],
+      "bounty": 420,
       "killerId": 2,
       "position": {
        "x": 8596,
        "y": 13656
       },
+      "shutdownBounty": 210,
       "timestamp": 1856123,
       "type": "CHAMPION_KILL",
       "victimId": 6
+     },
+     {
+      "killerId": 2,
+      "laneType": "TOP_LANE",
+      "position": {
+       "x": 7943,
+       "y": 13411
+      },
+      "teamId": 200,
+      "timestamp": 1857526,
+      "type": "TURRET_PLATE_DESTROYED"
      }
     ]
    },
@@ -2862,52 +5842,122 @@
      "1": {
       "currentGold": 1554,
       "totalGold": 11521,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 6955,
+       "y": 7255
+      },
+      "xp": 18434,
+      "minionsKilled": 192,
+      "jungleMinionsKilled": 0
      },
      "2": {
       "currentGold": 765,
       "totalGold": 15619,
-      "level": 17
+      "level": 17,
+      "position": {
+       "x": 1354,
+       "y": 830
+      },
+      "xp": 17434,
+      "minionsKilled": 74,
+      "jungleMinionsKilled": 175
      },
      "3": {
       "currentGold": 139,
       "totalGold": 10008,
-      "level": 15
+      "level": 15,
+      "position": {
+       "x": 9352,
+       "y": 13622
+      },
+      "xp": 13482,
+      "minionsKilled": 146,
+      "jungleMinionsKilled": 43
      },
      "4": {
       "currentGold": 639,
       "totalGold": 12474,
-      "level": 15
+      "level": 15,
+      "position": {
+       "x": 6832,
+       "y": 6768
+      },
+      "xp": 13146,
+      "minionsKilled": 222,
+      "jungleMinionsKilled": 4
      },
      "5": {
       "currentGold": 227,
       "totalGold": 9832,
-      "level": 14
+      "level": 14,
+      "position": {
+       "x": 7369,
+       "y": 6772
+      },
+      "xp": 11599,
+      "minionsKilled": 46,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 1601,
       "totalGold": 16475,
-      "level": 20
+      "level": 20,
+      "position": {
+       "x": 14277,
+       "y": 12683
+      },
+      "xp": 24042,
+      "minionsKilled": 291,
+      "jungleMinionsKilled": 3
      },
      "7": {
       "currentGold": 573,
       "totalGold": 15563,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 8513,
+       "y": 4750
+      },
+      "xp": 18781,
+      "minionsKilled": 24,
+      "jungleMinionsKilled": 171
      },
      "8": {
       "currentGold": 357,
       "totalGold": 14202,
-      "level": 17
+      "level": 17,
+      "position": {
+       "x": 8208,
+       "y": 8064
+      },
+      "xp": 18023,
+      "minionsKilled": 174,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 2610,
       "totalGold": 7460,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 14340,
+       "y": 14390
+      },
+      "xp": 5701,
+      "minionsKilled": 93,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 244,
       "totalGold": 8490,
-      "level": 13
+      "level": 13,
+      "position": {
+       "x": 8982,
+       "y": 8378
+      },
+      "xp": 11353,
+      "minionsKilled": 31,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
@@ -2915,11 +5965,13 @@
       "assistingParticipantIds": [
        6
       ],
+      "bounty": 410,
       "killerId": 8,
       "position": {
        "x": 8297,
        "y": 12330
       },
+      "shutdownBounty": 0,
       "timestamp": 1862072,
       "type": "CHAMPION_KILL",
       "victimId": 2
@@ -2928,11 +5980,13 @@
       "assistingParticipantIds": [
        8
       ],
+      "bounty": 262,
       "killerId": 7,
       "position": {
        "x": 9352,
        "y": 13622
       },
+      "shutdownBounty": 0,
       "timestamp": 1876729,
       "type": "CHAMPION_KILL",
       "victimId": 3
@@ -2945,52 +5999,122 @@
      "1": {
       "currentGold": 201,
       "totalGold": 11819,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 2485,
+       "y": 2207
+      },
+      "xp": 18966,
+      "minionsKilled": 193,
+      "jungleMinionsKilled": 0
      },
      "2": {
       "currentGold": 1151,
       "totalGold": 16006,
-      "level": 17
+      "level": 17,
+      "position": {
+       "x": 4741,
+       "y": 5102
+      },
+      "xp": 18029,
+      "minionsKilled": 74,
+      "jungleMinionsKilled": 179
      },
      "3": {
       "currentGold": 295,
       "totalGold": 10915,
-      "level": 15
+      "level": 15,
+      "position": {
+       "x": 6220,
+       "y": 5708
+      },
+      "xp": 13985,
+      "minionsKilled": 147,
+      "jungleMinionsKilled": 43
      },
      "4": {
       "currentGold": 162,
       "totalGold": 12596,
-      "level": 15
+      "level": 15,
+      "position": {
+       "x": 6396,
+       "y": 6672
+      },
+      "xp": 13178,
+      "minionsKilled": 222,
+      "jungleMinionsKilled": 4
      },
      "5": {
       "currentGold": 404,
       "totalGold": 10009,
-      "level": 14
+      "level": 14,
+      "position": {
+       "x": 1882,
+       "y": 1389
+      },
+      "xp": 11631,
+      "minionsKilled": 46,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 2749,
       "totalGold": 17624,
-      "level": 20
+      "level": 20,
+      "position": {
+       "x": 2639,
+       "y": 2865
+      },
+      "xp": 25417,
+      "minionsKilled": 305,
+      "jungleMinionsKilled": 3
      },
      "7": {
       "currentGold": 2242,
       "totalGold": 17231,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 2796,
+       "y": 3208
+      },
+      "xp": 19804,
+      "minionsKilled": 34,
+      "jungleMinionsKilled": 171
      },
      "8": {
       "currentGold": 221,
       "totalGold": 15216,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 6035,
+       "y": 5648
+      },
+      "xp": 18803,
+      "minionsKilled": 175,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 2782,
       "totalGold": 7632,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 14340,
+       "y": 14390
+      },
+      "xp": 5701,
+      "minionsKilled": 93,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 1221,
       "totalGold": 9466,
-      "level": 14
+      "level": 14,
+      "position": {
+       "x": 3319,
+       "y": 3008
+      },
+      "xp": 12773,
+      "minionsKilled": 31,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
@@ -2998,11 +6122,13 @@
       "assistingParticipantIds": [
        7
       ],
+      "bounty": 205,
       "killerId": 8,
       "position": {
        "x": 6927,
        "y": 6755
       },
+      "shutdownBounty": 0,
       "timestamp": 1927607,
       "type": "CHAMPION_KILL",
       "victimId": 5
@@ -3012,25 +6138,62 @@
        7,
        10
       ],
+      "bounty": 390,
       "killerId": 8,
       "position": {
        "x": 6396,
        "y": 6672
       },
+      "shutdownBounty": 0,
       "timestamp": 1930247,
       "type": "CHAMPION_KILL",
       "victimId": 4
+     },
+     {
+      "killerId": 7,
+      "laneType": "MID_LANE",
+      "position": {
+       "x": 5048,
+       "y": 4812
+      },
+      "teamId": 100,
+      "timestamp": 1936931,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "killerId": 0,
+      "laneType": "MID_LANE",
+      "position": {
+       "x": 5048,
+       "y": 4812
+      },
+      "teamId": 100,
+      "timestamp": 1936965,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "killerId": 0,
+      "laneType": "MID_LANE",
+      "position": {
+       "x": 5048,
+       "y": 4812
+      },
+      "teamId": 100,
+      "timestamp": 1942210,
+      "type": "TURRET_PLATE_DESTROYED"
      },
      {
       "assistingParticipantIds": [
        1,
        2
       ],
+      "bounty": 420,
       "killerId": 3,
       "position": {
        "x": 6035,
        "y": 5648
       },
+      "shutdownBounty": 344,
       "timestamp": 1949597,
       "type": "CHAMPION_KILL",
       "victimId": 8
@@ -3039,11 +6202,13 @@
       "assistingParticipantIds": [
        10
       ],
+      "bounty": 371,
       "killerId": 7,
       "position": {
        "x": 6220,
        "y": 5708
       },
+      "shutdownBounty": 0,
       "timestamp": 1950539,
       "type": "CHAMPION_KILL",
       "victimId": 3
@@ -3054,20 +6219,45 @@
        8,
        10
       ],
+      "bounty": 399,
       "killerId": 6,
       "position": {
        "x": 4741,
        "y": 5102
       },
+      "shutdownBounty": 0,
       "timestamp": 1953563,
       "type": "CHAMPION_KILL",
       "victimId": 2
+     },
+     {
+      "killerId": 7,
+      "laneType": "MID_LANE",
+      "position": {
+       "x": 5048,
+       "y": 4812
+      },
+      "teamId": 100,
+      "timestamp": 1958240,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "killerId": 0,
+      "laneType": "MID_LANE",
+      "position": {
+       "x": 5048,
+       "y": 4812
+      },
+      "teamId": 100,
+      "timestamp": 1959376,
+      "type": "TURRET_PLATE_DESTROYED"
      },
      {
       "assistingParticipantIds": [
        6,
        10
       ],
+      "bounty": 0,
       "buildingType": "TOWER_BUILDING",
       "killerId": 7,
       "laneType": "MID_LANE",
@@ -3081,10 +6271,66 @@
       "type": "BUILDING_KILL"
      },
      {
+      "killerId": 7,
+      "laneType": "MID_LANE",
+      "position": {
+       "x": 3651,
+       "y": 3696
+      },
+      "teamId": 100,
+      "timestamp": 1966578,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "killerId": 7,
+      "laneType": "MID_LANE",
+      "position": {
+       "x": 3651,
+       "y": 3696
+      },
+      "teamId": 100,
+      "timestamp": 1966946,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "killerId": 6,
+      "laneType": "MID_LANE",
+      "position": {
+       "x": 3651,
+       "y": 3696
+      },
+      "teamId": 100,
+      "timestamp": 1967981,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "killerId": 0,
+      "laneType": "MID_LANE",
+      "position": {
+       "x": 3651,
+       "y": 3696
+      },
+      "teamId": 100,
+      "timestamp": 1969351,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "killerId": 6,
+      "laneType": "MID_LANE",
+      "position": {
+       "x": 3651,
+       "y": 3696
+      },
+      "teamId": 100,
+      "timestamp": 1971289,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
       "assistingParticipantIds": [
        7,
        10
       ],
+      "bounty": 0,
       "buildingType": "TOWER_BUILDING",
       "killerId": 6,
       "laneType": "MID_LANE",
@@ -3102,6 +6348,7 @@
        6,
        10
       ],
+      "bounty": 0,
       "buildingType": "INHIBITOR_BUILDING",
       "killerId": 7,
       "laneType": "MID_LANE",
@@ -3121,65 +6368,148 @@
      "1": {
       "currentGold": 174,
       "totalGold": 13097,
-      "level": 19
+      "level": 19,
+      "position": {
+       "x": 394,
+       "y": 461
+      },
+      "xp": 20372,
+      "minionsKilled": 203,
+      "jungleMinionsKilled": 0
      },
      "2": {
       "currentGold": 1488,
       "totalGold": 16342,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 7280,
+       "y": 6080
+      },
+      "xp": 18475,
+      "minionsKilled": 83,
+      "jungleMinionsKilled": 179
      },
      "3": {
       "currentGold": 466,
       "totalGold": 11385,
-      "level": 16
+      "level": 16,
+      "position": {
+       "x": 12143,
+       "y": 1984
+      },
+      "xp": 14724,
+      "minionsKilled": 162,
+      "jungleMinionsKilled": 43
      },
      "4": {
       "currentGold": 759,
       "totalGold": 13194,
-      "level": 15
+      "level": 15,
+      "position": {
+       "x": 4307,
+       "y": 6020
+      },
+      "xp": 14482,
+      "minionsKilled": 230,
+      "jungleMinionsKilled": 8
      },
      "5": {
       "currentGold": 769,
       "totalGold": 10374,
-      "level": 14
+      "level": 14,
+      "position": {
+       "x": 7348,
+       "y": 4922
+      },
+      "xp": 12835,
+      "minionsKilled": 52,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 1214,
       "totalGold": 17788,
-      "level": 20
+      "level": 20,
+      "position": {
+       "x": 1024,
+       "y": 7856
+      },
+      "xp": 25847,
+      "minionsKilled": 308,
+      "jungleMinionsKilled": 3
      },
      "7": {
       "currentGold": 2646,
       "totalGold": 17635,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 6042,
+       "y": 8441
+      },
+      "xp": 20207,
+      "minionsKilled": 37,
+      "jungleMinionsKilled": 175
      },
      "8": {
       "currentGold": 344,
       "totalGold": 15338,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 9871,
+       "y": 7265
+      },
+      "xp": 18803,
+      "minionsKilled": 175,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 2905,
       "totalGold": 7755,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 14340,
+       "y": 14390
+      },
+      "xp": 5701,
+      "minionsKilled": 93,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 247,
       "totalGold": 9642,
-      "level": 14
+      "level": 14,
+      "position": {
+       "x": 9110,
+       "y": 8285
+      },
+      "xp": 12805,
+      "minionsKilled": 31,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
+     {
+      "killerId": 0,
+      "laneType": "BOT_LANE",
+      "position": {
+       "x": 6919,
+       "y": 1483
+      },
+      "teamId": 100,
+      "timestamp": 2015372,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
      {
       "assistingParticipantIds": [
        4,
        5
       ],
+      "bounty": 420,
       "killerId": 1,
       "position": {
        "x": 1024,
        "y": 7856
       },
+      "shutdownBounty": 462,
       "timestamp": 2020684,
       "type": "CHAMPION_KILL",
       "victimId": 6
@@ -3192,61 +6522,133 @@
      "1": {
       "currentGold": 349,
       "totalGold": 13271,
-      "level": 19
+      "level": 19,
+      "position": {
+       "x": 9402,
+       "y": 4152
+      },
+      "xp": 20630,
+      "minionsKilled": 203,
+      "jungleMinionsKilled": 0
      },
      "2": {
       "currentGold": 2187,
       "totalGold": 17047,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 11138,
+       "y": 6744
+      },
+      "xp": 20002,
+      "minionsKilled": 84,
+      "jungleMinionsKilled": 183
      },
      "3": {
       "currentGold": 809,
       "totalGold": 11728,
-      "level": 16
+      "level": 16,
+      "position": {
+       "x": 10063,
+       "y": 4908
+      },
+      "xp": 15445,
+      "minionsKilled": 169,
+      "jungleMinionsKilled": 43
      },
      "4": {
       "currentGold": 1750,
       "totalGold": 14184,
-      "level": 16
+      "level": 16,
+      "position": {
+       "x": 10602,
+       "y": 4671
+      },
+      "xp": 14700,
+      "minionsKilled": 230,
+      "jungleMinionsKilled": 8
      },
      "5": {
       "currentGold": 1003,
       "totalGold": 10608,
-      "level": 15
+      "level": 15,
+      "position": {
+       "x": 10244,
+       "y": 4967
+      },
+      "xp": 13088,
+      "minionsKilled": 52,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 1070,
       "totalGold": 18144,
-      "level": 20
+      "level": 20,
+      "position": {
+       "x": 13577,
+       "y": 6484
+      },
+      "xp": 26124,
+      "minionsKilled": 316,
+      "jungleMinionsKilled": 3
      },
      "7": {
       "currentGold": 468,
       "totalGold": 18157,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 12440,
+       "y": 4398
+      },
+      "xp": 20652,
+      "minionsKilled": 37,
+      "jungleMinionsKilled": 175
      },
      "8": {
       "currentGold": 1516,
       "totalGold": 15460,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 13471,
+       "y": 8191
+      },
+      "xp": 18803,
+      "minionsKilled": 175,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 3027,
       "totalGold": 7877,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 14340,
+       "y": 14390
+      },
+      "xp": 5701,
+      "minionsKilled": 93,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 627,
       "totalGold": 10022,
-      "level": 15
+      "level": 15,
+      "position": {
+       "x": 13044,
+       "y": 10306
+      },
+      "xp": 14042,
+      "minionsKilled": 32,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
      {
+      "bounty": 344,
       "killerId": 2,
       "position": {
        "x": 13471,
        "y": 8191
       },
+      "shutdownBounty": 0,
       "timestamp": 2055713,
       "type": "CHAMPION_KILL",
       "victimId": 8
@@ -3255,11 +6657,13 @@
       "assistingParticipantIds": [
        10
       ],
+      "bounty": 378,
       "killerId": 7,
       "position": {
        "x": 11138,
        "y": 6744
       },
+      "shutdownBounty": 0,
       "timestamp": 2073228,
       "type": "CHAMPION_KILL",
       "victimId": 2
@@ -3271,11 +6675,13 @@
        3,
        5
       ],
+      "bounty": 420,
       "killerId": 4,
       "position": {
        "x": 12440,
        "y": 4398
       },
+      "shutdownBounty": 382,
       "timestamp": 2084352,
       "type": "CHAMPION_KILL",
       "victimId": 7
@@ -3288,52 +6694,122 @@
      "1": {
       "currentGold": 653,
       "totalGold": 13576,
-      "level": 19
+      "level": 19,
+      "position": {
+       "x": 8997,
+       "y": 8357
+      },
+      "xp": 21549,
+      "minionsKilled": 207,
+      "jungleMinionsKilled": 0
      },
      "2": {
       "currentGold": 2995,
       "totalGold": 17854,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 9077,
+       "y": 8840
+      },
+      "xp": 20340,
+      "minionsKilled": 85,
+      "jungleMinionsKilled": 183
      },
      "3": {
       "currentGold": 1373,
       "totalGold": 12292,
-      "level": 16
+      "level": 16,
+      "position": {
+       "x": 7898,
+       "y": 8687
+      },
+      "xp": 16465,
+      "minionsKilled": 182,
+      "jungleMinionsKilled": 47
      },
      "4": {
       "currentGold": 608,
       "totalGold": 14492,
-      "level": 16
+      "level": 16,
+      "position": {
+       "x": 8521,
+       "y": 8325
+      },
+      "xp": 15528,
+      "minionsKilled": 235,
+      "jungleMinionsKilled": 8
      },
      "5": {
       "currentGold": 1264,
       "totalGold": 10869,
-      "level": 15
+      "level": 15,
+      "position": {
+       "x": 8118,
+       "y": 8014
+      },
+      "xp": 13648,
+      "minionsKilled": 52,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 1333,
       "totalGold": 18407,
-      "level": 20
+      "level": 20,
+      "position": {
+       "x": 9499,
+       "y": 9609
+      },
+      "xp": 26539,
+      "minionsKilled": 321,
+      "jungleMinionsKilled": 3
      },
      "7": {
       "currentGold": 90,
       "totalGold": 18279,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 9128,
+       "y": 9358
+      },
+      "xp": 20652,
+      "minionsKilled": 37,
+      "jungleMinionsKilled": 175
      },
      "8": {
       "currentGold": 660,
       "totalGold": 15704,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 8373,
+       "y": 8359
+      },
+      "xp": 18916,
+      "minionsKilled": 179,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 3149,
       "totalGold": 7999,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 14340,
+       "y": 14390
+      },
+      "xp": 5701,
+      "minionsKilled": 93,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 823,
       "totalGold": 10219,
-      "level": 15
+      "level": 15,
+      "position": {
+       "x": 7347,
+       "y": 8033
+      },
+      "xp": 14155,
+      "minionsKilled": 33,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
@@ -3343,6 +6819,7 @@
        4,
        5
       ],
+      "bounty": 0,
       "killerId": 3,
       "killerTeamId": 100,
       "monsterSubType": "AIR_DRAGON",
@@ -3360,11 +6837,13 @@
        3,
        5
       ],
+      "bounty": 311,
       "killerId": 2,
       "position": {
        "x": 7347,
        "y": 8033
       },
+      "shutdownBounty": 0,
       "timestamp": 2152199,
       "type": "CHAMPION_KILL",
       "victimId": 10
@@ -3376,11 +6855,13 @@
        4,
        5
       ],
+      "bounty": 263,
       "killerId": 2,
       "position": {
        "x": 8373,
        "y": 8359
       },
+      "shutdownBounty": 0,
       "timestamp": 2158483,
       "type": "CHAMPION_KILL",
       "victimId": 8
@@ -3393,59 +6874,141 @@
      "1": {
       "currentGold": 880,
       "totalGold": 13802,
-      "level": 19
+      "level": 19,
+      "position": {
+       "x": 5836,
+       "y": 6907
+      },
+      "xp": 21718,
+      "minionsKilled": 208,
+      "jungleMinionsKilled": 0
      },
      "2": {
       "currentGold": 1000,
       "totalGold": 18189,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 394,
+       "y": 461
+      },
+      "xp": 20603,
+      "minionsKilled": 89,
+      "jungleMinionsKilled": 187
      },
      "3": {
       "currentGold": 1598,
       "totalGold": 12518,
-      "level": 17
+      "level": 17,
+      "position": {
+       "x": 3908,
+       "y": 6565
+      },
+      "xp": 16617,
+      "minionsKilled": 185,
+      "jungleMinionsKilled": 47
      },
      "4": {
       "currentGold": 87,
       "totalGold": 14692,
-      "level": 16
+      "level": 16,
+      "position": {
+       "x": 9476,
+       "y": 9564
+      },
+      "xp": 15680,
+      "minionsKilled": 236,
+      "jungleMinionsKilled": 8
      },
      "5": {
       "currentGold": 1546,
       "totalGold": 11151,
-      "level": 15
+      "level": 15,
+      "position": {
+       "x": 5006,
+       "y": 5050
+      },
+      "xp": 13801,
+      "minionsKilled": 52,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 2270,
       "totalGold": 19344,
-      "level": 20
+      "level": 20,
+      "position": {
+       "x": 3791,
+       "y": 6342
+      },
+      "xp": 27703,
+      "minionsKilled": 324,
+      "jungleMinionsKilled": 3
      },
      "7": {
       "currentGold": 997,
       "totalGold": 19186,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 4138,
+       "y": 9559
+      },
+      "xp": 21877,
+      "minionsKilled": 40,
+      "jungleMinionsKilled": 175
      },
      "8": {
       "currentGold": 782,
       "totalGold": 15826,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 14340,
+       "y": 14391
+      },
+      "xp": 18916,
+      "minionsKilled": 179,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 3272,
       "totalGold": 8122,
-      "level": 9
+      "level": 9,
+      "position": {
+       "x": 14340,
+       "y": 14390
+      },
+      "xp": 5701,
+      "minionsKilled": 93,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 1000,
       "totalGold": 10395,
-      "level": 15
+      "level": 15,
+      "position": {
+       "x": 10305,
+       "y": 9944
+      },
+      "xp": 14155,
+      "minionsKilled": 33,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
      {
+      "killerId": 5,
+      "laneType": "MID_LANE",
+      "position": {
+       "x": 11134,
+       "y": 11207
+      },
+      "teamId": 200,
+      "timestamp": 2173834,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
       "assistingParticipantIds": [
        4
       ],
+      "bounty": 0,
       "buildingType": "TOWER_BUILDING",
       "killerId": 5,
       "laneType": "MID_LANE",
@@ -3463,6 +7026,7 @@
        3,
        4
       ],
+      "bounty": 0,
       "buildingType": "INHIBITOR_BUILDING",
       "killerId": 5,
       "laneType": "MID_LANE",
@@ -3478,27 +7042,53 @@
       "assistingParticipantIds": [
        6
       ],
+      "bounty": 400,
       "killerId": 7,
       "position": {
        "x": 9476,
        "y": 9564
       },
+      "shutdownBounty": 21,
       "timestamp": 2195203,
       "type": "CHAMPION_KILL",
       "victimId": 4
      },
      {
+      "killerId": 0,
+      "laneType": "TOP_LANE",
+      "position": {
+       "x": 7943,
+       "y": 13411
+      },
+      "teamId": 200,
+      "timestamp": 2203680,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
       "assistingParticipantIds": [
        7
       ],
+      "bounty": 420,
       "killerId": 6,
       "position": {
        "x": 5836,
        "y": 6907
       },
+      "shutdownBounty": 41,
       "timestamp": 2209660,
       "type": "CHAMPION_KILL",
       "victimId": 1
+     },
+     {
+      "killerId": 0,
+      "laneType": "TOP_LANE",
+      "position": {
+       "x": 7943,
+       "y": 13411
+      },
+      "teamId": 200,
+      "timestamp": 2216760,
+      "type": "TURRET_PLATE_DESTROYED"
      }
     ]
    },
@@ -3508,71 +7098,178 @@
      "1": {
       "currentGold": 1002,
       "totalGold": 13924,
-      "level": 19
+      "level": 19,
+      "position": {
+       "x": 4683,
+       "y": 1064
+      },
+      "xp": 21718,
+      "minionsKilled": 208,
+      "jungleMinionsKilled": 0
      },
      "2": {
       "currentGold": 436,
       "totalGold": 18625,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 4950,
+       "y": 10126
+      },
+      "xp": 21553,
+      "minionsKilled": 92,
+      "jungleMinionsKilled": 187
      },
      "3": {
       "currentGold": 421,
       "totalGold": 12640,
-      "level": 17
+      "level": 17,
+      "position": {
+       "x": 394,
+       "y": 461
+      },
+      "xp": 16617,
+      "minionsKilled": 185,
+      "jungleMinionsKilled": 47
      },
      "4": {
       "currentGold": 397,
       "totalGold": 15001,
-      "level": 16
+      "level": 16,
+      "position": {
+       "x": 7183,
+       "y": 7081
+      },
+      "xp": 16043,
+      "minionsKilled": 243,
+      "jungleMinionsKilled": 8
      },
      "5": {
       "currentGold": 1727,
       "totalGold": 11332,
-      "level": 15
+      "level": 15,
+      "position": {
+       "x": 7615,
+       "y": 7104
+      },
+      "xp": 14040,
+      "minionsKilled": 52,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 4945,
       "totalGold": 20164,
-      "level": 20
+      "level": 20,
+      "position": {
+       "x": 14340,
+       "y": 14391
+      },
+      "xp": 29400,
+      "minionsKilled": 324,
+      "jungleMinionsKilled": 3
      },
      "7": {
       "currentGold": 1496,
       "totalGold": 20190,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 12296,
+       "y": 12038
+      },
+      "xp": 23194,
+      "minionsKilled": 41,
+      "jungleMinionsKilled": 183
      },
      "8": {
       "currentGold": 1367,
       "totalGold": 16411,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 11833,
+       "y": 12983
+      },
+      "xp": 20248,
+      "minionsKilled": 187,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 3544,
       "totalGold": 8394,
-      "level": 10
+      "level": 10,
+      "position": {
+       "x": 14340,
+       "y": 14390
+      },
+      "xp": 7001,
+      "minionsKilled": 93,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 1340,
       "totalGold": 10735,
-      "level": 16
+      "level": 16,
+      "position": {
+       "x": 8436,
+       "y": 7850
+      },
+      "xp": 15532,
+      "minionsKilled": 34,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
      {
+      "killerId": 0,
+      "laneType": "BOT_LANE",
+      "position": {
+       "x": 6919,
+       "y": 1483
+      },
+      "teamId": 100,
+      "timestamp": 2221035,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "bounty": 403,
       "killerId": 6,
       "position": {
        "x": 3586,
        "y": 6611
       },
+      "shutdownBounty": 0,
       "timestamp": 2221904,
       "type": "CHAMPION_KILL",
       "victimId": 3
      },
      {
+      "killerId": 0,
+      "laneType": "BOT_LANE",
+      "position": {
+       "x": 6919,
+       "y": 1483
+      },
+      "teamId": 100,
+      "timestamp": 2228652,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "killerId": 0,
+      "laneType": "TOP_LANE",
+      "position": {
+       "x": 7943,
+       "y": 13411
+      },
+      "teamId": 200,
+      "timestamp": 2231737,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "bounty": 179,
       "killerId": 2,
       "position": {
        "x": 8436,
        "y": 7850
       },
+      "shutdownBounty": 0,
       "timestamp": 2240189,
       "type": "CHAMPION_KILL",
       "victimId": 10
@@ -3582,6 +7279,7 @@
        2,
        5
       ],
+      "bounty": 0,
       "killerId": 7,
       "killerTeamId": 200,
       "monsterType": "BARON_NASHOR",
@@ -3597,11 +7295,13 @@
        6,
        8
       ],
+      "bounty": 420,
       "killerId": 7,
       "position": {
        "x": 4950,
        "y": 10126
       },
+      "shutdownBounty": 0,
       "timestamp": 2267333,
       "type": "CHAMPION_KILL",
       "victimId": 2
@@ -3614,71 +7314,145 @@
      "1": {
       "currentGold": 503,
       "totalGold": 14495,
-      "level": 20
+      "level": 20,
+      "position": {
+       "x": 3171,
+       "y": 4235
+      },
+      "xp": 22624,
+      "minionsKilled": 225,
+      "jungleMinionsKilled": 0
      },
      "2": {
       "currentGold": 559,
       "totalGold": 18748,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 3543,
+       "y": 4821
+      },
+      "xp": 21639,
+      "minionsKilled": 92,
+      "jungleMinionsKilled": 187
      },
      "3": {
       "currentGold": 672,
       "totalGold": 12891,
-      "level": 17
+      "level": 17,
+      "position": {
+       "x": 4104,
+       "y": 4217
+      },
+      "xp": 16925,
+      "minionsKilled": 186,
+      "jungleMinionsKilled": 51
      },
      "4": {
       "currentGold": 519,
       "totalGold": 15123,
-      "level": 16
+      "level": 16,
+      "position": {
+       "x": 7396,
+       "y": 6817
+      },
+      "xp": 16158,
+      "minionsKilled": 243,
+      "jungleMinionsKilled": 8
      },
      "5": {
       "currentGold": 1971,
       "totalGold": 11576,
-      "level": 15
+      "level": 15,
+      "position": {
+       "x": 8518,
+       "y": 7079
+      },
+      "xp": 14204,
+      "minionsKilled": 56,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 1350,
       "totalGold": 20368,
-      "level": 20
+      "level": 20,
+      "position": {
+       "x": 14234,
+       "y": 12819
+      },
+      "xp": 29732,
+      "minionsKilled": 329,
+      "jungleMinionsKilled": 3
      },
      "7": {
       "currentGold": 2266,
       "totalGold": 20960,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 4112,
+       "y": 5053
+      },
+      "xp": 25042,
+      "minionsKilled": 42,
+      "jungleMinionsKilled": 183
      },
      "8": {
       "currentGold": 1938,
       "totalGold": 16982,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 4740,
+       "y": 5289
+      },
+      "xp": 20811,
+      "minionsKilled": 200,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 3667,
       "totalGold": 8516,
-      "level": 10
+      "level": 10,
+      "position": {
+       "x": 14340,
+       "y": 14390
+      },
+      "xp": 7001,
+      "minionsKilled": 93,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 1517,
       "totalGold": 10912,
-      "level": 16
+      "level": 16,
+      "position": {
+       "x": 4527,
+       "y": 4882
+      },
+      "xp": 15532,
+      "minionsKilled": 34,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
      {
+      "bounty": 218,
       "killerId": 7,
       "position": {
        "x": 8518,
        "y": 7079
       },
+      "shutdownBounty": 0,
       "timestamp": 2300715,
       "type": "CHAMPION_KILL",
       "victimId": 5
      },
      {
+      "bounty": 368,
       "killerId": 7,
       "position": {
        "x": 7396,
        "y": 6817
       },
+      "shutdownBounty": 0,
       "timestamp": 2303788,
       "type": "CHAMPION_KILL",
       "victimId": 4
@@ -3687,6 +7461,7 @@
       "assistingParticipantIds": [
        8
       ],
+      "bounty": 0,
       "buildingType": "INHIBITOR_BUILDING",
       "killerId": 6,
       "laneType": "MID_LANE",
@@ -3706,52 +7481,122 @@
      "1": {
       "currentGold": 715,
       "totalGold": 14707,
-      "level": 20
+      "level": 20,
+      "position": {
+       "x": 9899,
+       "y": 9311
+      },
+      "xp": 22960,
+      "minionsKilled": 225,
+      "jungleMinionsKilled": 4
      },
      "2": {
       "currentGold": 1240,
       "totalGold": 19429,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 5100,
+       "y": 13247
+      },
+      "xp": 22683,
+      "minionsKilled": 103,
+      "jungleMinionsKilled": 195
      },
      "3": {
       "currentGold": 992,
       "totalGold": 13211,
-      "level": 17
+      "level": 17,
+      "position": {
+       "x": 10320,
+       "y": 10498
+      },
+      "xp": 17663,
+      "minionsKilled": 193,
+      "jungleMinionsKilled": 55
      },
      "4": {
       "currentGold": 728,
       "totalGold": 15333,
-      "level": 16
+      "level": 16,
+      "position": {
+       "x": 9872,
+       "y": 10005
+      },
+      "xp": 16261,
+      "minionsKilled": 246,
+      "jungleMinionsKilled": 8
      },
      "5": {
       "currentGold": 2148,
       "totalGold": 11753,
-      "level": 15
+      "level": 15,
+      "position": {
+       "x": 9860,
+       "y": 9476
+      },
+      "xp": 14258,
+      "minionsKilled": 56,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 2092,
       "totalGold": 21111,
-      "level": 20
+      "level": 20,
+      "position": {
+       "x": 10655,
+       "y": 8790
+      },
+      "xp": 31180,
+      "minionsKilled": 353,
+      "jungleMinionsKilled": 3
      },
      "7": {
       "currentGold": 2559,
       "totalGold": 21253,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 10538,
+       "y": 10337
+      },
+      "xp": 25341,
+      "minionsKilled": 49,
+      "jungleMinionsKilled": 183
      },
      "8": {
       "currentGold": 365,
       "totalGold": 17309,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 10908,
+       "y": 10610
+      },
+      "xp": 21227,
+      "minionsKilled": 209,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 3789,
       "totalGold": 8639,
-      "level": 10
+      "level": 10,
+      "position": {
+       "x": 14340,
+       "y": 14390
+      },
+      "xp": 7001,
+      "minionsKilled": 93,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 1698,
       "totalGold": 11093,
-      "level": 16
+      "level": 16,
+      "position": {
+       "x": 10714,
+       "y": 10973
+      },
+      "xp": 15831,
+      "minionsKilled": 34,
+      "jungleMinionsKilled": 0
      }
     },
     "events": []
@@ -3762,52 +7607,122 @@
      "1": {
       "currentGold": 62,
       "totalGold": 14854,
-      "level": 20
+      "level": 20,
+      "position": {
+       "x": 8969,
+       "y": 9485
+      },
+      "xp": 22996,
+      "minionsKilled": 225,
+      "jungleMinionsKilled": 4
      },
      "2": {
       "currentGold": 2233,
       "totalGold": 20922,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 10812,
+       "y": 13548
+      },
+      "xp": 25029,
+      "minionsKilled": 110,
+      "jungleMinionsKilled": 195
      },
      "3": {
       "currentGold": 388,
       "totalGold": 13407,
-      "level": 17
+      "level": 17,
+      "position": {
+       "x": 10136,
+       "y": 11043
+      },
+      "xp": 17696,
+      "minionsKilled": 194,
+      "jungleMinionsKilled": 55
      },
      "4": {
       "currentGold": 61,
       "totalGold": 15480,
-      "level": 16
+      "level": 16,
+      "position": {
+       "x": 8756,
+       "y": 9987
+      },
+      "xp": 16293,
+      "minionsKilled": 246,
+      "jungleMinionsKilled": 8
      },
      "5": {
       "currentGold": 2349,
       "totalGold": 11954,
-      "level": 15
+      "level": 15,
+      "position": {
+       "x": 8156,
+       "y": 8344
+      },
+      "xp": 14258,
+      "minionsKilled": 56,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 3690,
       "totalGold": 22708,
-      "level": 20
+      "level": 20,
+      "position": {
+       "x": 2433,
+       "y": 12767
+      },
+      "xp": 33436,
+      "minionsKilled": 372,
+      "jungleMinionsKilled": 3
      },
      "7": {
       "currentGold": 3473,
       "totalGold": 22167,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 8135,
+       "y": 1227
+      },
+      "xp": 27043,
+      "minionsKilled": 59,
+      "jungleMinionsKilled": 187
      },
      "8": {
       "currentGold": 829,
       "totalGold": 18273,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 10682,
+       "y": 13495
+      },
+      "xp": 22719,
+      "minionsKilled": 210,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 3911,
       "totalGold": 8761,
-      "level": 10
+      "level": 10,
+      "position": {
+       "x": 14340,
+       "y": 14390
+      },
+      "xp": 7001,
+      "minionsKilled": 93,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 1877,
       "totalGold": 11673,
-      "level": 17
+      "level": 17,
+      "position": {
+       "x": 11443,
+       "y": 13295
+      },
+      "xp": 17477,
+      "minionsKilled": 34,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
@@ -3816,11 +7731,13 @@
        7,
        10
       ],
+      "bounty": 275,
       "killerId": 6,
       "position": {
        "x": 8756,
        "y": 9987
       },
+      "shutdownBounty": 0,
       "timestamp": 2406994,
       "type": "CHAMPION_KILL",
       "victimId": 4
@@ -3830,11 +7747,13 @@
        6,
        10
       ],
+      "bounty": 420,
       "killerId": 8,
       "position": {
        "x": 8969,
        "y": 9485
       },
+      "shutdownBounty": 0,
       "timestamp": 2410726,
       "type": "CHAMPION_KILL",
       "victimId": 1
@@ -3844,16 +7763,30 @@
        8,
        10
       ],
+      "bounty": 341,
       "killerId": 7,
       "position": {
        "x": 10136,
        "y": 11043
       },
+      "shutdownBounty": 0,
       "timestamp": 2411538,
       "type": "CHAMPION_KILL",
       "victimId": 3
      },
      {
+      "killerId": 2,
+      "laneType": "TOP_LANE",
+      "position": {
+       "x": 7943,
+       "y": 13411
+      },
+      "teamId": 200,
+      "timestamp": 2413045,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "bounty": 0,
       "buildingType": "TOWER_BUILDING",
       "killerId": 2,
       "laneType": "TOP_LANE",
@@ -3871,31 +7804,70 @@
        6,
        10
       ],
+      "bounty": 155,
       "killerId": 8,
       "position": {
        "x": 8156,
        "y": 8344
       },
+      "shutdownBounty": 0,
       "timestamp": 2414047,
       "type": "CHAMPION_KILL",
       "victimId": 5
      },
      {
       "killerId": 2,
+      "laneType": "TOP_LANE",
+      "position": {
+       "x": 10481,
+       "y": 13650
+      },
+      "teamId": 200,
+      "timestamp": 2421947,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "killerId": 2,
+      "laneType": "TOP_LANE",
+      "position": {
+       "x": 10481,
+       "y": 13650
+      },
+      "teamId": 200,
+      "timestamp": 2422816,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "bounty": 233,
+      "killerId": 2,
       "position": {
        "x": 11443,
        "y": 13295
       },
+      "shutdownBounty": 0,
       "timestamp": 2426357,
       "type": "CHAMPION_KILL",
       "victimId": 10
      },
      {
+      "killerId": 0,
+      "laneType": "TOP_LANE",
+      "position": {
+       "x": 10481,
+       "y": 13650
+      },
+      "teamId": 200,
+      "timestamp": 2427960,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "bounty": 420,
       "killerId": 2,
       "position": {
        "x": 10682,
        "y": 13495
       },
+      "shutdownBounty": 0,
       "timestamp": 2431536,
       "type": "CHAMPION_KILL",
       "victimId": 8
@@ -3905,16 +7877,19 @@
        8,
        10
       ],
+      "bounty": 420,
       "killerId": 6,
       "position": {
        "x": 10812,
        "y": 13548
       },
+      "shutdownBounty": 0,
       "timestamp": 2431636,
       "type": "CHAMPION_KILL",
       "victimId": 2
      },
      {
+      "bounty": 0,
       "killerId": 7,
       "killerTeamId": 200,
       "monsterSubType": "AIR_DRAGON",
@@ -3934,56 +7909,149 @@
      "1": {
       "currentGold": 868,
       "totalGold": 15660,
-      "level": 20
+      "level": 20,
+      "position": {
+       "x": 7223,
+       "y": 2936
+      },
+      "xp": 23561,
+      "minionsKilled": 225,
+      "jungleMinionsKilled": 8
      },
      "2": {
       "currentGold": 1856,
       "totalGold": 21044,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 6190,
+       "y": 2054
+      },
+      "xp": 25166,
+      "minionsKilled": 110,
+      "jungleMinionsKilled": 195
      },
      "3": {
       "currentGold": 674,
       "totalGold": 13694,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 5289,
+       "y": 2624
+      },
+      "xp": 18563,
+      "minionsKilled": 200,
+      "jungleMinionsKilled": 55
      },
      "4": {
       "currentGold": 665,
       "totalGold": 16084,
-      "level": 17
+      "level": 17,
+      "position": {
+       "x": 6290,
+       "y": 2582
+      },
+      "xp": 17399,
+      "minionsKilled": 266,
+      "jungleMinionsKilled": 8
      },
      "5": {
       "currentGold": 553,
       "totalGold": 12457,
-      "level": 16
+      "level": 16,
+      "position": {
+       "x": 6917,
+       "y": 6534
+      },
+      "xp": 15117,
+      "minionsKilled": 61,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 3565,
       "totalGold": 23084,
-      "level": 20
+      "level": 20,
+      "position": {
+       "x": 3824,
+       "y": 8426
+      },
+      "xp": 33947,
+      "minionsKilled": 379,
+      "jungleMinionsKilled": 3
      },
      "7": {
       "currentGold": 4557,
       "totalGold": 23251,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 10740,
+       "y": 3352
+      },
+      "xp": 28617,
+      "minionsKilled": 69,
+      "jungleMinionsKilled": 187
      },
      "8": {
       "currentGold": 981,
       "totalGold": 18425,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 5705,
+       "y": 8986
+      },
+      "xp": 22719,
+      "minionsKilled": 210,
+      "jungleMinionsKilled": 0
      },
      "9": {
       "currentGold": 4059,
       "totalGold": 8909,
-      "level": 10
+      "level": 10,
+      "position": {
+       "x": 14340,
+       "y": 14390
+      },
+      "xp": 7001,
+      "minionsKilled": 93,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 204,
       "totalGold": 11904,
-      "level": 17
+      "level": 17,
+      "position": {
+       "x": 9779,
+       "y": 9786
+      },
+      "xp": 17477,
+      "minionsKilled": 35,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
      {
+      "killerId": 7,
+      "laneType": "BOT_LANE",
+      "position": {
+       "x": 6919,
+       "y": 1483
+      },
+      "teamId": 100,
+      "timestamp": 2463307,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "killerId": 0,
+      "laneType": "BOT_LANE",
+      "position": {
+       "x": 6919,
+       "y": 1483
+      },
+      "teamId": 100,
+      "timestamp": 2465011,
+      "type": "TURRET_PLATE_DESTROYED"
+     },
+     {
+      "bounty": 0,
       "buildingType": "TOWER_BUILDING",
       "killerId": 7,
       "laneType": "BOT_LANE",
@@ -4000,21 +8068,25 @@
       "assistingParticipantIds": [
        5
       ],
+      "bounty": 420,
       "killerId": 1,
       "position": {
        "x": 3824,
        "y": 8426
       },
+      "shutdownBounty": 173,
       "timestamp": 2492959,
       "type": "CHAMPION_KILL",
       "victimId": 6
      },
      {
+      "bounty": 388,
       "killerId": 7,
       "position": {
        "x": 6190,
        "y": 2054
       },
+      "shutdownBounty": 0,
       "timestamp": 2509073,
       "type": "CHAMPION_KILL",
       "victimId": 2
@@ -4027,61 +8099,133 @@
      "1": {
       "currentGold": 386,
       "totalGold": 16053,
-      "level": 20
+      "level": 20,
+      "position": {
+       "x": 2219,
+       "y": 12609
+      },
+      "xp": 24640,
+      "minionsKilled": 234,
+      "jungleMinionsKilled": 12
      },
      "2": {
       "currentGold": 1978,
       "totalGold": 21167,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 4546,
+       "y": 4067
+      },
+      "xp": 25166,
+      "minionsKilled": 110,
+      "jungleMinionsKilled": 195
      },
      "3": {
       "currentGold": 1151,
       "totalGold": 14170,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 13667,
+       "y": 5486
+      },
+      "xp": 19324,
+      "minionsKilled": 208,
+      "jungleMinionsKilled": 59
      },
      "4": {
       "currentGold": 998,
       "totalGold": 16417,
-      "level": 17
+      "level": 17,
+      "position": {
+       "x": 13641,
+       "y": 5474
+      },
+      "xp": 18136,
+      "minionsKilled": 278,
+      "jungleMinionsKilled": 8
      },
      "5": {
       "currentGold": 923,
       "totalGold": 12828,
-      "level": 16
+      "level": 16,
+      "position": {
+       "x": 9239,
+       "y": 5693
+      },
+      "xp": 15639,
+      "minionsKilled": 69,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 3688,
       "totalGold": 23206,
-      "level": 20
+      "level": 20,
+      "position": {
+       "x": 13131,
+       "y": 5140
+      },
+      "xp": 34549,
+      "minionsKilled": 379,
+      "jungleMinionsKilled": 3
      },
      "7": {
       "currentGold": 4615,
       "totalGold": 23814,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 12239,
+       "y": 5023
+      },
+      "xp": 29492,
+      "minionsKilled": 74,
+      "jungleMinionsKilled": 191
      },
      "8": {
       "currentGold": 1794,
       "totalGold": 19243,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 13016,
+       "y": 3556
+      },
+      "xp": 23499,
+      "minionsKilled": 212,
+      "jungleMinionsKilled": 4
      },
      "9": {
       "currentGold": 4181,
       "totalGold": 9031,
-      "level": 10
+      "level": 10,
+      "position": {
+       "x": 14340,
+       "y": 14390
+      },
+      "xp": 7001,
+      "minionsKilled": 93,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 505,
       "totalGold": 12205,
-      "level": 17
+      "level": 17,
+      "position": {
+       "x": 12784,
+       "y": 5774
+      },
+      "xp": 18337,
+      "minionsKilled": 39,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
      {
+      "bounty": 257,
       "killerId": 8,
       "position": {
        "x": 13641,
        "y": 5474
       },
+      "shutdownBounty": 0,
       "timestamp": 2573845,
       "type": "CHAMPION_KILL",
       "victimId": 4
@@ -4090,11 +8234,13 @@
       "assistingParticipantIds": [
        7
       ],
+      "bounty": 279,
       "killerId": 8,
       "position": {
        "x": 13667,
        "y": 5486
       },
+      "shutdownBounty": 0,
       "timestamp": 2574894,
       "type": "CHAMPION_KILL",
       "victimId": 3
@@ -4107,52 +8253,122 @@
      "1": {
       "currentGold": 703,
       "totalGold": 16370,
-      "level": 20
+      "level": 20,
+      "position": {
+       "x": 4286,
+       "y": 853
+      },
+      "xp": 25288,
+      "minionsKilled": 242,
+      "jungleMinionsKilled": 12
      },
      "2": {
       "currentGold": 2344,
       "totalGold": 21538,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 4789,
+       "y": 10347
+      },
+      "xp": 25688,
+      "minionsKilled": 120,
+      "jungleMinionsKilled": 195
      },
      "3": {
       "currentGold": 123,
       "totalGold": 14292,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 1851,
+       "y": 884
+      },
+      "xp": 19324,
+      "minionsKilled": 208,
+      "jungleMinionsKilled": 59
      },
      "4": {
       "currentGold": 1120,
       "totalGold": 16539,
-      "level": 17
+      "level": 17,
+      "position": {
+       "x": 2990,
+       "y": 3509
+      },
+      "xp": 18136,
+      "minionsKilled": 278,
+      "jungleMinionsKilled": 8
      },
      "5": {
       "currentGold": 1099,
       "totalGold": 13004,
-      "level": 16
+      "level": 16,
+      "position": {
+       "x": 6099,
+       "y": 4890
+      },
+      "xp": 15639,
+      "minionsKilled": 69,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 4224,
       "totalGold": 23742,
-      "level": 20
+      "level": 20,
+      "position": {
+       "x": 3861,
+       "y": 4136
+      },
+      "xp": 35598,
+      "minionsKilled": 394,
+      "jungleMinionsKilled": 3
      },
      "7": {
       "currentGold": 5181,
       "totalGold": 24380,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 5702,
+       "y": 1387
+      },
+      "xp": 30159,
+      "minionsKilled": 79,
+      "jungleMinionsKilled": 191
      },
      "8": {
       "currentGold": 2288,
       "totalGold": 19742,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 5655,
+       "y": 1512
+      },
+      "xp": 24281,
+      "minionsKilled": 225,
+      "jungleMinionsKilled": 4
      },
      "9": {
       "currentGold": 4304,
       "totalGold": 9153,
-      "level": 10
+      "level": 10,
+      "position": {
+       "x": 14340,
+       "y": 14390
+      },
+      "xp": 7001,
+      "minionsKilled": 93,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 765,
       "totalGold": 12470,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 5217,
+       "y": 2312
+      },
+      "xp": 18768,
+      "minionsKilled": 40,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
@@ -4161,11 +8377,13 @@
        8,
        10
       ],
+      "bounty": 214,
       "killerId": 7,
       "position": {
        "x": 6099,
        "y": 4890
       },
+      "shutdownBounty": 0,
       "timestamp": 2629107,
       "type": "CHAMPION_KILL",
       "victimId": 5
@@ -4178,56 +8396,127 @@
      "1": {
       "currentGold": 1348,
       "totalGold": 17015,
-      "level": 20
+      "level": 20,
+      "position": {
+       "x": 11133,
+       "y": 10706
+      },
+      "xp": 26946,
+      "minionsKilled": 247,
+      "jungleMinionsKilled": 12
      },
      "2": {
       "currentGold": 2820,
       "totalGold": 22513,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 11207,
+       "y": 6804
+      },
+      "xp": 26866,
+      "minionsKilled": 122,
+      "jungleMinionsKilled": 199
      },
      "3": {
       "currentGold": 662,
       "totalGold": 14831,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 9995,
+       "y": 8037
+      },
+      "xp": 21540,
+      "minionsKilled": 209,
+      "jungleMinionsKilled": 59
      },
      "4": {
       "currentGold": 1839,
       "totalGold": 17263,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 10438,
+       "y": 10543
+      },
+      "xp": 19881,
+      "minionsKilled": 297,
+      "jungleMinionsKilled": 8
      },
      "5": {
       "currentGold": 1426,
       "totalGold": 13331,
-      "level": 16
+      "level": 16,
+      "position": {
+       "x": 5985,
+       "y": 5923
+      },
+      "xp": 16289,
+      "minionsKilled": 69,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 4522,
       "totalGold": 24041,
-      "level": 20
+      "level": 20,
+      "position": {
+       "x": 3616,
+       "y": 2982
+      },
+      "xp": 35887,
+      "minionsKilled": 398,
+      "jungleMinionsKilled": 3
      },
      "7": {
       "currentGold": 5423,
       "totalGold": 24621,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 8677,
+       "y": 7988
+      },
+      "xp": 30481,
+      "minionsKilled": 80,
+      "jungleMinionsKilled": 195
      },
      "8": {
       "currentGold": 2543,
       "totalGold": 19997,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 11756,
+       "y": 11303
+      },
+      "xp": 24408,
+      "minionsKilled": 229,
+      "jungleMinionsKilled": 4
      },
      "9": {
       "currentGold": 4426,
       "totalGold": 9276,
-      "level": 10
+      "level": 10,
+      "position": {
+       "x": 14340,
+       "y": 14390
+      },
+      "xp": 7001,
+      "minionsKilled": 93,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 484,
       "totalGold": 12689,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 8754,
+       "y": 5077
+      },
+      "xp": 19080,
+      "minionsKilled": 43,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
      {
+      "bounty": 0,
       "killerId": 2,
       "killerTeamId": 100,
       "monsterType": "BARON_NASHOR",
@@ -4239,6 +8528,7 @@
       "type": "ELITE_MONSTER_KILL"
      },
      {
+      "bounty": 0,
       "buildingType": "INHIBITOR_BUILDING",
       "killerId": 6,
       "laneType": "MID_LANE",
@@ -4254,21 +8544,25 @@
       "assistingParticipantIds": [
        1
       ],
+      "bounty": 420,
       "killerId": 2,
       "position": {
        "x": 3616,
        "y": 2982
       },
+      "shutdownBounty": 0,
       "timestamp": 2665936,
       "type": "CHAMPION_KILL",
       "victimId": 6
      },
      {
+      "bounty": 246,
       "killerId": 3,
       "position": {
        "x": 8754,
        "y": 5077
       },
+      "shutdownBounty": 0,
       "timestamp": 2689905,
       "type": "CHAMPION_KILL",
       "victimId": 10
@@ -4281,56 +8575,127 @@
      "1": {
       "currentGold": 1863,
       "totalGold": 17530,
-      "level": 20
+      "level": 20,
+      "position": {
+       "x": 13256,
+       "y": 12845
+      },
+      "xp": 28243,
+      "minionsKilled": 249,
+      "jungleMinionsKilled": 12
      },
      "2": {
       "currentGold": 2715,
       "totalGold": 22909,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 9912,
+       "y": 9572
+      },
+      "xp": 27277,
+      "minionsKilled": 122,
+      "jungleMinionsKilled": 203
      },
      "3": {
       "currentGold": 1119,
       "totalGold": 15288,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 13420,
+       "y": 12855
+      },
+      "xp": 22516,
+      "minionsKilled": 213,
+      "jungleMinionsKilled": 59
      },
      "4": {
       "currentGold": 3365,
       "totalGold": 18789,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 12759,
+       "y": 12504
+      },
+      "xp": 21080,
+      "minionsKilled": 306,
+      "jungleMinionsKilled": 8
      },
      "5": {
       "currentGold": 2265,
       "totalGold": 14170,
-      "level": 17
+      "level": 17,
+      "position": {
+       "x": 12851,
+       "y": 12804
+      },
+      "xp": 17338,
+      "minionsKilled": 72,
+      "jungleMinionsKilled": 0
      },
      "6": {
       "currentGold": 4125,
       "totalGold": 24144,
-      "level": 20
+      "level": 20,
+      "position": {
+       "x": 13566,
+       "y": 12507
+      },
+      "xp": 35932,
+      "minionsKilled": 398,
+      "jungleMinionsKilled": 3
      },
      "7": {
       "currentGold": 5466,
       "totalGold": 25164,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 11328,
+       "y": 10117
+      },
+      "xp": 31471,
+      "minionsKilled": 80,
+      "jungleMinionsKilled": 195
      },
      "8": {
       "currentGold": 2646,
       "totalGold": 20099,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 13136,
+       "y": 12799
+      },
+      "xp": 24815,
+      "minionsKilled": 229,
+      "jungleMinionsKilled": 4
      },
      "9": {
       "currentGold": 4529,
       "totalGold": 9379,
-      "level": 10
+      "level": 10,
+      "position": {
+       "x": 14340,
+       "y": 14390
+      },
+      "xp": 7001,
+      "minionsKilled": 93,
+      "jungleMinionsKilled": 0
      },
      "10": {
       "currentGold": 632,
       "totalGold": 12837,
-      "level": 18
+      "level": 18,
+      "position": {
+       "x": 8754,
+       "y": 5077
+      },
+      "xp": 19080,
+      "minionsKilled": 43,
+      "jungleMinionsKilled": 0
      }
     },
     "events": [
      {
+      "bounty": 0,
       "buildingType": "INHIBITOR_BUILDING",
       "killerId": 4,
       "laneType": "MID_LANE",
@@ -4343,11 +8708,13 @@
       "type": "BUILDING_KILL"
      },
      {
+      "bounty": 420,
       "killerId": 7,
       "position": {
        "x": 9912,
        "y": 9572
       },
+      "shutdownBounty": 0,
       "timestamp": 2711639,
       "type": "CHAMPION_KILL",
       "victimId": 2
@@ -4359,11 +8726,13 @@
        3,
        5
       ],
+      "bounty": 420,
       "killerId": 4,
       "position": {
        "x": 11328,
        "y": 10117
       },
+      "shutdownBounty": 0,
       "timestamp": 2716984,
       "type": "CHAMPION_KILL",
       "victimId": 7
@@ -4372,6 +8741,7 @@
       "assistingParticipantIds": [
        3
       ],
+      "bounty": 0,
       "buildingType": "TOWER_BUILDING",
       "killerId": 4,
       "laneType": "MID_LANE",
@@ -4389,6 +8759,7 @@
        4,
        5
       ],
+      "bounty": 0,
       "buildingType": "TOWER_BUILDING",
       "killerId": 3,
       "laneType": "MID_LANE",
@@ -4407,11 +8778,13 @@
        3,
        5
       ],
+      "bounty": 420,
       "killerId": 4,
       "position": {
        "x": 13136,
        "y": 12799
       },
+      "shutdownBounty": 0,
       "timestamp": 2740236,
       "type": "CHAMPION_KILL",
       "victimId": 8
@@ -4422,11 +8795,13 @@
        3,
        4
       ],
+      "bounty": 420,
       "killerId": 5,
       "position": {
        "x": 13566,
        "y": 12507
       },
+      "shutdownBounty": 0,
       "timestamp": 2742975,
       "type": "CHAMPION_KILL",
       "victimId": 6

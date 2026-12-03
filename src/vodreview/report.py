@@ -2,9 +2,11 @@
 from pathlib import Path
 
 from vodreview.death_context import death_context, hp_before, mmss, team_gold
+from vodreview.economy import gold_spikes
 from vodreview.riot import get_match, get_timeline
 from vodreview.sync import measure
 from vodreview.timeline import deaths, events, find_player
+from vodreview.tower_context import tower_context
 
 REPORT_DIR = Path(__file__).resolve().parents[2] / "data" / "reports"
 
@@ -37,6 +39,17 @@ def analyze(video, match_id, riot_id):
          "victim": e.victim, "assists": list(e.assists)}
         for e in ev if e.kind == "kill" and e.killer == me["championName"]
     ]
+    spikes = gold_spikes(match, timeline, 300 - me["teamId"])
+    report["enemy_gold_spikes"] = [
+        {**s, "video_s": round(sync.to_video(s["start_s"]), 1), "video_end_s": round(sync.to_video(s["end_s"]), 1)}
+        for s in spikes
+    ]
+    report["towers_lost"] = []
+    for e in ev:
+        if e.kind in ("tower", "inhibitor") and e.team != me["teamId"]:  # credited to the enemy = one of yours fell
+            context = tower_context(match, timeline, ev, me, e, spikes)
+            context["video_s"] = round(sync.to_video(e.time_s), 1)
+            report["towers_lost"].append(context)
     minutes = [f["timestamp"] / 1000 for f in timeline["info"]["frames"]]
     report["gold_lead"] = []
     for t in minutes:

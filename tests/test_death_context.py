@@ -1,15 +1,9 @@
-import json
-from pathlib import Path
-
 from vodreview.death_context import death_context
 from vodreview.timeline import deaths, events, find_player
 
-FIXTURES = Path(__file__).parent / "fixtures" / "riot"
 
-
-def test_first_death_context():
-    load = lambda kind: json.loads((FIXTURES / f"NA1_5690104142_{kind}.json").read_text())
-    match, timeline = load("match"), load("timeline")
+def test_first_death_context(game2):
+    match, timeline = game2
     ev = events(match, timeline)
     f = death_context(match, timeline, ev, find_player(match, "Me#NA1"), deaths(ev, "Garen")[0])
     assert (f["game_time"], f["killer"], f["assists"]) == ("11:51", "Camille", [])

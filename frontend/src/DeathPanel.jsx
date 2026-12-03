@@ -2,7 +2,7 @@ import { Badge, Group, List, Paper, Table, Text, Title } from '@mantine/core'
 
 // One death: who killed you, how the game stood, your HP before, and what happened nearby.
 function DeathPanel({ death }) {
-  if (!death) return <Paper p="md" c="dimmed">Click a 💀 on the timeline to review a death.</Paper>
+  if (!death) return null
   const { you, lane_opponent: opp } = death
   const lead = death.team_gold_lead
   return (

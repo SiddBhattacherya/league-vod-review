@@ -6,9 +6,11 @@ from vodreview.riot import get_match, get_timeline
 
 MATCH_ID = "NA1_5690104142"
 ME = "Garen"
-KEEP_EVENTS = {"CHAMPION_KILL", "ELITE_MONSTER_KILL", "BUILDING_KILL"}
+KEEP_EVENTS = {"CHAMPION_KILL", "ELITE_MONSTER_KILL", "BUILDING_KILL", "TURRET_PLATE_DESTROYED"}
 EVENT_FIELDS = {"type", "timestamp", "killerId", "victimId", "assistingParticipantIds", "position",
-                "killerTeamId", "monsterType", "monsterSubType", "teamId", "buildingType", "towerType", "laneType"}
+                "killerTeamId", "monsterType", "monsterSubType", "teamId", "buildingType", "towerType", "laneType",
+                "bounty", "shutdownBounty"}
+FRAME_FIELDS = ("currentGold", "totalGold", "level", "position", "xp", "minionsKilled", "jungleMinionsKilled")
 OUT = Path(__file__).resolve().parents[1] / "tests" / "fixtures" / "riot"
 
 match, timeline = get_match(MATCH_ID), get_timeline(MATCH_ID)
@@ -17,7 +19,7 @@ players = [{"participantId": p["participantId"], "championName": p["championName
             "riotIdGameName": "Me" if p["championName"] == ME else f"Player{p['participantId']}",
             "riotIdTagline": "NA1"} for p in match["info"]["participants"]]
 frames = [{"timestamp": f["timestamp"],
-           "participantFrames": {pid: {k: pf[k] for k in ("currentGold", "totalGold", "level")}
+           "participantFrames": {pid: {k: pf[k] for k in FRAME_FIELDS}
                                  for pid, pf in f["participantFrames"].items()},
            "events": [{k: v for k, v in e.items() if k in EVENT_FIELDS}
                       for e in f["events"] if e["type"] in KEEP_EVENTS]}

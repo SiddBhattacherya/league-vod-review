@@ -1,5 +1,6 @@
 import { AreaChart } from '@mantine/charts'
 import { Group, Paper, Text, Title } from '@mantine/core'
+import { ReferenceArea } from 'recharts' // Mantine's charts are built on recharts, so its pieces can go inside
 
 const BLUE = '#4a90e2', RED = '#e04848' // same as the timeline: your team / enemy team
 
@@ -8,8 +9,8 @@ const signedK = (v) => `${v > 0 ? '+' : ''}${k(v)}`
 const mmss = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`
 
 // Your team's gold lead minute by minute. Above zero (blue) you're ahead, below (red) behind.
-// Click anywhere to jump the video to that minute.
-function GoldChart({ points, deaths, duration, time, onSeek }) {
+// Red bands mark an enemy out-earning the lobby (details in the side panel). Click anywhere to jump there.
+function GoldChart({ points, spikes, activeSpike, onHoverSpike, duration, time, onSeek }) {
   if (!points?.length || !duration) return null
   const offset = points[0].game_s - points[0].video_s // game clock = video time + offset
   // axis ticks every 5 minutes of game time (0:00, 5:00, ...), placed at their video second
@@ -38,17 +39,29 @@ function GoldChart({ points, deaths, duration, time, onSeek }) {
         withDots={false}
         valueFormatter={signedK}
         xAxisProps={{ type: 'number', domain: [0, duration], ticks, tickFormatter: (v) => mmss(v + offset) }}
-        referenceLines={[
-          { y: 0, color: 'gray.6' },
-          ...deaths.map((d) => ({ x: d.video_s, color: RED, label: '💀' })),
-          { x: time, color: 'white' },
-        ]}
+        referenceLines={[{ y: 0, color: 'gray.6' }, { x: time, color: 'white' }]}
         areaChartProps={{
           // activeLabel = the video_s of the minute under the mouse
           onClick: (state) => state?.activeLabel != null && onSeek(Number(state.activeLabel)),
           style: { cursor: 'pointer' },
         }}
-      />
+      >
+        {spikes.map((s) => (
+          <ReferenceArea
+            key={s.start_s}
+            x1={s.video_s}
+            x2={s.video_end_s}
+            fill={RED}
+            fillOpacity={s === activeSpike ? 0.3 : 0.15} // the band the side panel is describing
+            label={{ value: s.champion, position: 'insideTop', fill: RED, fontSize: 11 }}
+            onMouseEnter={() => onHoverSpike(s)}
+            onMouseLeave={() => onHoverSpike(null)}
+            onClick={() => onSeek(s.video_s)} // watch from the start of the spike
+            style={{ cursor: 'pointer' }}
+          />
+        ))}
+      </AreaChart>
+      <Text size="xs" c="dimmed" mt={4}>Red bands: an enemy out-earning the lobby</Text>
     </Paper>
   )
 }
