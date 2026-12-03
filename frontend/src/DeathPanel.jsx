@@ -1,10 +1,10 @@
-import { Badge, Group, List, Paper, Table, Text, Title } from '@mantine/core'
+import { Badge, Group, List, Paper, Table, Title } from '@mantine/core'
 
-// One death: who killed you, how the game stood, your HP before, and what happened nearby.
+// One death: who killed you, you vs your lane opponent, your HP before. The rest is in <Situation>.
 function DeathPanel({ death }) {
   if (!death) return null
-  const { you, lane_opponent: opp } = death
-  const lead = death.team_gold_lead
+  const you = death.situation.you
+  const opp = death.lane_opponent
   return (
     <Paper p="md">
       <Title order={4}>{death.game_time}: killed by {death.killer ?? 'minion/tower'}</Title>
@@ -22,14 +22,8 @@ function DeathPanel({ death }) {
           <Table.Tr><Table.Td>{opp.champion}</Table.Td><Table.Td>{opp.level}</Table.Td><Table.Td>{opp.total_gold}</Table.Td></Table.Tr>
         </Table.Tbody>
       </Table>
-      <Text size="sm" mt="xs">
-        Unspent gold: {you.unspent_gold} · Team gold lead:{' '}
-        <Text span c={lead >= 0 ? 'blue' : 'red'}>{lead > 0 ? '+' : ''}{lead}</Text>
-      </Text>
       <Title order={6} mt="md" c="dimmed">Your HP before</Title>
       <List size="sm">{death.your_hp_before.map((h, i) => <List.Item key={i}>{h}</List.Item>)}</List>
-      <Title order={6} mt="md" c="dimmed">Nearby events</Title>
-      <List size="sm">{death.nearby_events.map((e, i) => <List.Item key={i}>{e}</List.Item>)}</List>
     </Paper>
   )
 }

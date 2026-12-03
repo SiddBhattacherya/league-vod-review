@@ -1,7 +1,7 @@
 """Gold, XP and CS for all 10 champions, and the moments an enemy earned far more than the rest of the lobby."""
 from statistics import median
 
-from vodreview.death_context import mmss
+from vodreview.situation import mmss
 from vodreview.timeline import building_name
 
 WINDOW_MIN = 2     # compare what each champion earned over 2-minute windows

@@ -2,6 +2,7 @@ import { Button, Group, Paper, Select, Text } from '@mantine/core'
 import { useEffect, useRef, useState } from 'react'
 import DeathPanel from './DeathPanel.jsx'
 import GoldChart from './GoldChart.jsx'
+import Situation from './Situation.jsx'
 import SpikePanel from './SpikePanel.jsx'
 import TowerPanel from './TowerPanel.jsx'
 import Timeline from './Timeline.jsx'
@@ -59,6 +60,8 @@ function App() {
   const spikes = report?.enemy_gold_spikes ?? []
   // the spike under the mouse, else the one the video is playing through
   const activeSpike = hoveredSpike ?? spikes.find((s) => time >= s.video_s && time <= s.video_end_s)
+  // one situation block for the most specific active moment: a death, else a tower, else a spike
+  const moment = active ?? activeTower ?? activeSpike
 
   if (matchIds === null) return null
   if (!matchId) return <p>No reports yet: run <code>python -m vodreview analyze</code> first.</p>
@@ -117,11 +120,11 @@ function App() {
         </div>
         <div className="side">
           <DeathPanel death={active} />
-          <TowerPanel tower={activeTower} me={report?.player.champion} />
+          <TowerPanel tower={activeTower} />
           <SpikePanel spike={activeSpike} />
-          {!active && !activeTower && !activeSpike && (
-            <Paper p="md" c="dimmed">Click a 💀 or a tower on the timeline, or a red band on the gold chart.</Paper>
-          )}
+          {moment
+            ? <Situation situation={moment.situation} me={report?.player.champion} />
+            : <Paper p="md" c="dimmed">Click a 💀 or a tower on the timeline, or a red band on the gold chart.</Paper>}
         </div>
       </div>
     </main>

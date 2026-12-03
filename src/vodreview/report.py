@@ -1,9 +1,10 @@
 """Your deaths in a recording, each with its context and video time: built by `analyze`, read by the UI."""
 from pathlib import Path
 
-from vodreview.death_context import death_context, hp_before, mmss, team_gold
+from vodreview.death_context import death_context, hp_before
 from vodreview.economy import gold_spikes
 from vodreview.riot import get_match, get_timeline
+from vodreview.situation import mmss, situation, team_gold
 from vodreview.sync import measure
 from vodreview.timeline import deaths, events, find_player
 from vodreview.tower_context import tower_context
@@ -41,7 +42,8 @@ def analyze(video, match_id, riot_id):
     ]
     spikes = gold_spikes(match, timeline, 300 - me["teamId"])
     report["enemy_gold_spikes"] = [
-        {**s, "video_s": round(sync.to_video(s["start_s"]), 1), "video_end_s": round(sync.to_video(s["end_s"]), 1)}
+        {**s, "video_s": round(sync.to_video(s["start_s"]), 1), "video_end_s": round(sync.to_video(s["end_s"]), 1),
+         "situation": situation(match, timeline, ev, me, (s["start_s"] + s["end_s"]) / 2)}  # middle of the spike
         for s in spikes
     ]
     report["towers_lost"] = []
@@ -66,16 +68,18 @@ def to_markdown(report):
     lines = [f"# {report['match_id']}: {p['champion']} {p['role'].lower()}, {p['side']} side, {p['result']}", ""]
     for d in report["deaths"]:
         helpers = f" + {', '.join(d['assists'])}" if d["assists"] else " (solo)"
-        you, opp = d["you"], d["lane_opponent"]
+        s = d["situation"]
+        you, opp = s["you"], d["lane_opponent"]
+        lead = s["team_gold"]["yours"] - s["team_gold"]["enemy"]
         lines += [
             f"## {d['game_time']} (video {mmss(d['video_s'])}): killed by {d['killer'] or 'minion/tower'}{helpers}",
             "",
             f"- You: level {you['level']}, {you['total_gold']} gold ({you['unspent_gold']} unspent)",
             f"- {opp['champion']}: level {opp['level']}, {opp['total_gold']} gold",
-            f"- Team gold lead: {d['team_gold_lead']:+}",
+            f"- Team gold lead: {lead:+}",
             f"- HP before: {' | '.join(d['your_hp_before'])}",
             "- Nearby events:",
-            *[f"  - {e}" for e in d["nearby_events"]],
+            *[f"  - {e}" for e in s["nearby_events"]],
             "",
         ]
     return "\n".join(lines)
