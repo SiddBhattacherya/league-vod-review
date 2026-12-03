@@ -1,17 +1,6 @@
-import json
-from pathlib import Path
-
 import pytest
 
 from vodreview.timeline import deaths, events, find_player
-
-FIXTURES = Path(__file__).parent / "fixtures" / "riot"
-
-
-@pytest.fixture(scope="module")
-def game2():
-    load = lambda kind: json.loads((FIXTURES / f"NA1_5690104142_{kind}.json").read_text())
-    return load("match"), load("timeline")
 
 
 def test_find_player(game2):

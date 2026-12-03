@@ -1,7 +1,9 @@
-import { Button, Group, Select, Text } from '@mantine/core'
+import { Button, Group, Paper, Select, Text } from '@mantine/core'
 import { useEffect, useRef, useState } from 'react'
 import DeathPanel from './DeathPanel.jsx'
 import GoldChart from './GoldChart.jsx'
+import SpikePanel from './SpikePanel.jsx'
+import TowerPanel from './TowerPanel.jsx'
 import Timeline from './Timeline.jsx'
 
 const LEAD_S = 15 // jump this far before a death, to watch the lead-up
@@ -22,6 +24,7 @@ function App() {
   const [report, setReport] = useState(null)
   const [duration, setDuration] = useState(0)
   const [time, setTime] = useState(0)
+  const [hoveredSpike, setHoveredSpike] = useState(null) // the band under the mouse on the gold chart
   const video = useRef(null)
   const player = useRef(null) // video + timeline: the box that goes fullscreen
 
@@ -52,6 +55,10 @@ function App() {
   // worked out from the playhead on every redraw, so no extra state
   const active = report && activeMarker(report.deaths, time)
   const activeObjective = report && activeMarker(report.objectives ?? [], time)
+  const activeTower = report && activeMarker(report.towers_lost ?? [], time)
+  const spikes = report?.enemy_gold_spikes ?? []
+  // the spike under the mouse, else the one the video is playing through
+  const activeSpike = hoveredSpike ?? spikes.find((s) => time >= s.video_s && time <= s.video_end_s)
 
   if (matchIds === null) return null
   if (!matchId) return <p>No reports yet: run <code>python -m vodreview analyze</code> first.</p>
@@ -97,10 +104,25 @@ function App() {
             )}
           </div>
           {report && (
-            <GoldChart points={report.gold_lead} deaths={report.deaths} duration={duration} time={time} onSeek={seek} />
+            <GoldChart
+              points={report.gold_lead}
+              spikes={spikes}
+              activeSpike={activeSpike}
+              onHoverSpike={setHoveredSpike}
+              duration={duration}
+              time={time}
+              onSeek={seek}
+            />
           )}
         </div>
-        <DeathPanel death={active} />
+        <div className="side">
+          <DeathPanel death={active} />
+          <TowerPanel tower={activeTower} me={report?.player.champion} />
+          <SpikePanel spike={activeSpike} />
+          {!active && !activeTower && !activeSpike && (
+            <Paper p="md" c="dimmed">Click a 💀 or a tower on the timeline, or a red band on the gold chart.</Paper>
+          )}
+        </div>
       </div>
     </main>
   )

@@ -9,6 +9,7 @@ main { padding: 16px; }
   .review { grid-template-columns: minmax(0, 1fr) 300px; }
   .review > .center { grid-column: 1; }
 }
+.side { display: flex; flex-direction: column; gap: 12px; } /* the right column: death card, spike card, ... */
 video { width: 100%; background: #000; }
 
 /* fullscreen: the video fills the screen except a strip at the bottom for the timeline */
