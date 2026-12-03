@@ -1,0 +1,109 @@
+import { Button, Group, Select, Text } from '@mantine/core'
+import { useEffect, useRef, useState } from 'react'
+import DeathPanel from './DeathPanel.jsx'
+import GoldChart from './GoldChart.jsx'
+import Timeline from './Timeline.jsx'
+
+const LEAD_S = 15 // jump this far before a death, to watch the lead-up
+const WINDOW_BEFORE_S = 30, WINDOW_AFTER_S = 15 // a marker is "active" from 30 s before to 15 s after it
+
+// the marker being reviewed (or undefined): the playhead is inside its window,
+// and of those, it's the one a click would have jumped to most recently
+function activeMarker(markers, time) {
+  const distance = (m) => Math.abs(m.video_s - LEAD_S - time)
+  return markers
+    .filter((m) => time >= m.video_s - WINDOW_BEFORE_S && time <= m.video_s + WINDOW_AFTER_S)
+    .sort((a, b) => distance(a) - distance(b))[0]
+}
+
+function App() {
+  const [matchIds, setMatchIds] = useState(null) // null = still loading
+  const [matchId, setMatchId] = useState(null)
+  const [report, setReport] = useState(null)
+  const [duration, setDuration] = useState(0)
+  const [time, setTime] = useState(0)
+  const video = useRef(null)
+  const player = useRef(null) // video + timeline: the box that goes fullscreen
+
+  // on page load: which games have been analysed?
+  useEffect(() => {
+    fetch('/api/reports')
+      .then((r) => r.json())
+      .then((ids) => {
+        setMatchIds(ids)
+        setMatchId(ids[0] ?? null)
+      })
+  }, [])
+
+  // whenever the chosen game changes: load its report
+  useEffect(() => {
+    if (!matchId) return
+    fetch(`/api/reports/${matchId}`).then((r) => r.json()).then(setReport)
+  }, [matchId])
+
+  const seek = (s) => {
+    video.current.currentTime = Math.max(0, s)
+    video.current.play()
+  }
+
+  const toggleFullscreen = () =>
+    document.fullscreenElement ? document.exitFullscreen() : player.current.requestFullscreen()
+
+  // worked out from the playhead on every redraw, so no extra state
+  const active = report && activeMarker(report.deaths, time)
+  const activeObjective = report && activeMarker(report.objectives ?? [], time)
+
+  if (matchIds === null) return null
+  if (!matchId) return <p>No reports yet: run <code>python -m vodreview analyze</code> first.</p>
+  return (
+    <main>
+      <div className="review">
+        <div className="center">
+          <Group mb="sm">
+            <Select
+              data={matchIds}
+              value={matchId}
+              allowDeselect={false}
+              onChange={(id) => {
+                setReport(null) // hide the old game's markers until the new report arrives
+                setMatchId(id)
+              }}
+            />
+            {report && <Text>{report.player.champion} {report.player.role.toLowerCase()}, {report.player.result}</Text>}
+            <Button variant="default" onClick={toggleFullscreen}>Fullscreen</Button>
+          </Group>
+          <div className="player" ref={player}>
+            <video
+              ref={video}
+              src={`/api/reports/${matchId}/video`}
+              controls
+              controlsList="nofullscreen" // the browser's fullscreen would hide the timeline
+              onDoubleClick={toggleFullscreen}
+              onLoadedMetadata={(e) => setDuration(e.target.duration)}
+              onTimeUpdate={(e) => setTime(e.target.currentTime)}
+            />
+            {report && (
+              <Timeline
+                deaths={report.deaths}
+                kills={report.kills ?? []}
+                objectives={report.objectives ?? []}
+                duration={duration}
+                time={time}
+                leadS={LEAD_S}
+                active={active}
+                activeObjective={activeObjective}
+                onSeek={seek}
+              />
+            )}
+          </div>
+          {report && (
+            <GoldChart points={report.gold_lead} deaths={report.deaths} duration={duration} time={time} onSeek={seek} />
+          )}
+        </div>
+        <DeathPanel death={active} />
+      </div>
+    </main>
+  )
+}
+
+export default App

@@ -19,6 +19,13 @@ def snapshot(timeline, participant_id, game_s):
     return frames[-1]["participantFrames"][str(participant_id)]
 
 
+def team_gold(match, timeline, me, game_s):
+    """(your team's total gold, the enemy's) from the last per-minute snapshot at or before game_s."""
+    gold = lambda team: sum(snapshot(timeline, p["participantId"], game_s)["totalGold"]
+                            for p in match["info"]["participants"] if p["teamId"] == team)
+    return gold(me["teamId"]), gold(300 - me["teamId"])
+
+
 def describe(e: Event, my_team):
     side = "your team" if e.team == my_team else "enemy team"
     if e.kind == "kill":
@@ -30,8 +37,8 @@ def death_context(match, timeline, events, me, death: Event):
     players = match["info"]["participants"]
     opponent = next(p for p in players if p["teamId"] != me["teamId"] and p["teamPosition"] == me["teamPosition"])
     snap = lambda p: snapshot(timeline, p["participantId"], death.time_s)
-    team_gold = lambda team: sum(snap(p)["totalGold"] for p in players if p["teamId"] == team)
     context = [e for e in events if e is not death and -BEFORE_S <= e.time_s - death.time_s <= AFTER_S]
+    ours, theirs = team_gold(match, timeline, me, death.time_s)
     return {
         "game_time": mmss(death.time_s),
         "killer": death.killer,
@@ -41,7 +48,7 @@ def death_context(match, timeline, events, me, death: Event):
                 "unspent_gold": snap(me)["currentGold"]},
         "lane_opponent": {"champion": opponent["championName"], "level": snap(opponent)["level"],
                           "total_gold": snap(opponent)["totalGold"]},
-        "team_gold_lead": team_gold(me["teamId"]) - team_gold(300 - me["teamId"]),
+        "team_gold_lead": ours - theirs,
         "nearby_events": [describe(e, me["teamId"]) for e in context],
     }
 

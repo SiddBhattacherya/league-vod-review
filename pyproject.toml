@@ -14,6 +14,8 @@ dependencies = [
     "python-dotenv",
     "anthropic",
     "openai",
+    "fastapi",
+    "uvicorn",
 ]
 
 [project.optional-dependencies]
