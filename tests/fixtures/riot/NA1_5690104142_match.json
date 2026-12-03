@@ -1,0 +1,76 @@
+{
+ "info": {
+  "participants": [
+   {
+    "participantId": 1,
+    "championName": "Camille",
+    "teamId": 100,
+    "riotIdGameName": "Player1",
+    "riotIdTagline": "NA1"
+   },
+   {
+    "participantId": 2,
+    "championName": "MasterYi",
+    "teamId": 100,
+    "riotIdGameName": "Player2",
+    "riotIdTagline": "NA1"
+   },
+   {
+    "participantId": 3,
+    "championName": "Yasuo",
+    "teamId": 100,
+    "riotIdGameName": "Player3",
+    "riotIdTagline": "NA1"
+   },
+   {
+    "participantId": 4,
+    "championName": "Caitlyn",
+    "teamId": 100,
+    "riotIdGameName": "Player4",
+    "riotIdTagline": "NA1"
+   },
+   {
+    "participantId": 5,
+    "championName": "Lux",
+    "teamId": 100,
+    "riotIdGameName": "Player5",
+    "riotIdTagline": "NA1"
+   },
+   {
+    "participantId": 6,
+    "championName": "Garen",
+    "teamId": 200,
+    "riotIdGameName": "Me",
+    "riotIdTagline": "NA1"
+   },
+   {
+    "participantId": 7,
+    "championName": "Sett",
+    "teamId": 200,
+    "riotIdGameName": "Player7",
+    "riotIdTagline": "NA1"
+   },
+   {
+    "participantId": 8,
+    "championName": "Katarina",
+    "teamId": 200,
+    "riotIdGameName": "Player8",
+    "riotIdTagline": "NA1"
+   },
+   {
+    "participantId": 9,
+    "championName": "KogMaw",
+    "teamId": 200,
+    "riotIdGameName": "Player9",
+    "riotIdTagline": "NA1"
+   },
+   {
+    "participantId": 10,
+    "championName": "Soraka",
+    "teamId": 200,
+    "riotIdGameName": "Player10",
+    "riotIdTagline": "NA1"
+   }
+  ]
+ }
+}
