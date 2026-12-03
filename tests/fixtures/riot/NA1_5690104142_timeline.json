@@ -1,0 +1,1926 @@
+{
+ "info": {
+  "frames": [
+   {
+    "events": []
+   },
+   {
+    "events": []
+   },
+   {
+    "events": [
+     {
+      "assistingParticipantIds": [
+       9
+      ],
+      "killerId": 10,
+      "position": {
+       "x": 11185,
+       "y": 1786
+      },
+      "timestamp": 105314,
+      "type": "CHAMPION_KILL",
+      "victimId": 5
+     },
+     {
+      "killerId": 6,
+      "position": {
+       "x": 823,
+       "y": 10372
+      },
+      "timestamp": 115986,
+      "type": "CHAMPION_KILL",
+      "victimId": 1
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "assistingParticipantIds": [
+       7
+      ],
+      "killerId": 8,
+      "position": {
+       "x": 7624,
+       "y": 7544
+      },
+      "timestamp": 173160,
+      "type": "CHAMPION_KILL",
+      "victimId": 3
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "killerId": 6,
+      "position": {
+       "x": 1694,
+       "y": 11226
+      },
+      "timestamp": 196679,
+      "type": "CHAMPION_KILL",
+      "victimId": 1
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "assistingParticipantIds": [
+       9,
+       10
+      ],
+      "killerId": 7,
+      "position": {
+       "x": 11502,
+       "y": 7078
+      },
+      "timestamp": 249778,
+      "type": "CHAMPION_KILL",
+      "victimId": 2
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "killerId": 3,
+      "position": {
+       "x": 8430,
+       "y": 8701
+      },
+      "timestamp": 346154,
+      "type": "CHAMPION_KILL",
+      "victimId": 8
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "killerId": 7,
+      "position": {
+       "x": 6510,
+       "y": 6406
+      },
+      "timestamp": 374807,
+      "type": "CHAMPION_KILL",
+      "victimId": 3
+     },
+     {
+      "assistingParticipantIds": [
+       4
+      ],
+      "killerId": 5,
+      "position": {
+       "x": 13597,
+       "y": 2714
+      },
+      "timestamp": 377312,
+      "type": "CHAMPION_KILL",
+      "victimId": 9
+     },
+     {
+      "killerId": 2,
+      "position": {
+       "x": 14084,
+       "y": 4663
+      },
+      "timestamp": 382399,
+      "type": "CHAMPION_KILL",
+      "victimId": 10
+     },
+     {
+      "killerId": 6,
+      "position": {
+       "x": 858,
+       "y": 10828
+      },
+      "timestamp": 411708,
+      "type": "CHAMPION_KILL",
+      "victimId": 1
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "assistingParticipantIds": [
+       7,
+       9
+      ],
+      "killerId": 8,
+      "position": {
+       "x": 12423,
+       "y": 5490
+      },
+      "timestamp": 423749,
+      "type": "CHAMPION_KILL",
+      "victimId": 2
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "assistingParticipantIds": [
+       7,
+       10
+      ],
+      "killerId": 9,
+      "position": {
+       "x": 11380,
+       "y": 1101
+      },
+      "timestamp": 482874,
+      "type": "CHAMPION_KILL",
+      "victimId": 4
+     },
+     {
+      "assistingParticipantIds": [
+       8
+      ],
+      "killerId": 7,
+      "position": {
+       "x": 7622,
+       "y": 7824
+      },
+      "timestamp": 516368,
+      "type": "CHAMPION_KILL",
+      "victimId": 3
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "killerId": 6,
+      "position": {
+       "x": 755,
+       "y": 10540
+      },
+      "timestamp": 555033,
+      "type": "CHAMPION_KILL",
+      "victimId": 1
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "killerId": 8,
+      "position": {
+       "x": 7779,
+       "y": 7772
+      },
+      "timestamp": 606331,
+      "type": "CHAMPION_KILL",
+      "victimId": 3
+     },
+     {
+      "assistingParticipantIds": [
+       10
+      ],
+      "killerId": 7,
+      "position": {
+       "x": 10147,
+       "y": 3971
+      },
+      "timestamp": 615153,
+      "type": "CHAMPION_KILL",
+      "victimId": 2
+     },
+     {
+      "assistingParticipantIds": [
+       2,
+       5,
+       10
+      ],
+      "killerId": 7,
+      "killerTeamId": 200,
+      "monsterSubType": "HEXTECH_DRAGON",
+      "monsterType": "DRAGON",
+      "position": {
+       "x": 10069,
+       "y": 4809
+      },
+      "timestamp": 618428,
+      "type": "ELITE_MONSTER_KILL"
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "killerId": 5,
+      "position": {
+       "x": 12124,
+       "y": 3084
+      },
+      "timestamp": 670838,
+      "type": "CHAMPION_KILL",
+      "victimId": 10
+     },
+     {
+      "killerId": 2,
+      "killerTeamId": 100,
+      "monsterType": "HORDE",
+      "position": {
+       "x": 4790,
+       "y": 10182
+      },
+      "timestamp": 689368,
+      "type": "ELITE_MONSTER_KILL"
+     },
+     {
+      "killerId": 2,
+      "killerTeamId": 100,
+      "monsterType": "HORDE",
+      "position": {
+       "x": 4841,
+       "y": 10638
+      },
+      "timestamp": 700332,
+      "type": "ELITE_MONSTER_KILL"
+     },
+     {
+      "assistingParticipantIds": [
+       7
+      ],
+      "killerId": 8,
+      "position": {
+       "x": 6637,
+       "y": 6932
+      },
+      "timestamp": 705489,
+      "type": "CHAMPION_KILL",
+      "victimId": 3
+     },
+     {
+      "killerId": 2,
+      "killerTeamId": 100,
+      "monsterType": "HORDE",
+      "position": {
+       "x": 5210,
+       "y": 10424
+      },
+      "timestamp": 706592,
+      "type": "ELITE_MONSTER_KILL"
+     },
+     {
+      "killerId": 1,
+      "position": {
+       "x": 739,
+       "y": 9108
+      },
+      "timestamp": 711135,
+      "type": "CHAMPION_KILL",
+      "victimId": 6
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "killerId": 2,
+      "position": {
+       "x": 7667,
+       "y": 7697
+      },
+      "timestamp": 729309,
+      "type": "CHAMPION_KILL",
+      "victimId": 8
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "assistingParticipantIds": [
+       7
+      ],
+      "killerId": 8,
+      "position": {
+       "x": 9508,
+       "y": 5614
+      },
+      "timestamp": 793304,
+      "type": "CHAMPION_KILL",
+      "victimId": 2
+     },
+     {
+      "assistingParticipantIds": [
+       7,
+       8
+      ],
+      "killerId": 10,
+      "position": {
+       "x": 10197,
+       "y": 6100
+      },
+      "timestamp": 798793,
+      "type": "CHAMPION_KILL",
+      "victimId": 3
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "killerId": 5,
+      "position": {
+       "x": 13196,
+       "y": 3689
+      },
+      "timestamp": 842094,
+      "type": "CHAMPION_KILL",
+      "victimId": 10
+     },
+     {
+      "buildingType": "TOWER_BUILDING",
+      "killerId": 6,
+      "position": {
+       "x": 981,
+       "y": 10441
+      },
+      "teamId": 100,
+      "timestamp": 853318,
+      "towerType": "OUTER_TURRET",
+      "type": "BUILDING_KILL"
+     },
+     {
+      "assistingParticipantIds": [
+       4
+      ],
+      "buildingType": "TOWER_BUILDING",
+      "killerId": 5,
+      "position": {
+       "x": 13861,
+       "y": 4516
+      },
+      "teamId": 200,
+      "timestamp": 860997,
+      "towerType": "OUTER_TURRET",
+      "type": "BUILDING_KILL"
+     },
+     {
+      "killerId": 6,
+      "position": {
+       "x": 1294,
+       "y": 10149
+      },
+      "timestamp": 873529,
+      "type": "CHAMPION_KILL",
+      "victimId": 1
+     },
+     {
+      "assistingParticipantIds": [
+       1
+      ],
+      "killerId": 2,
+      "position": {
+       "x": 1360,
+       "y": 10080
+      },
+      "timestamp": 874999,
+      "type": "CHAMPION_KILL",
+      "victimId": 6
+     },
+     {
+      "killerId": 8,
+      "position": {
+       "x": 7525,
+       "y": 8329
+      },
+      "timestamp": 878907,
+      "type": "CHAMPION_KILL",
+      "victimId": 3
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "killerId": 2,
+      "killerTeamId": 100,
+      "monsterType": "RIFTHERALD",
+      "position": {
+       "x": 4554,
+       "y": 10064
+      },
+      "timestamp": 925645,
+      "type": "ELITE_MONSTER_KILL"
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "assistingParticipantIds": [
+       1,
+       3,
+       4
+      ],
+      "killerId": 5,
+      "position": {
+       "x": 11701,
+       "y": 5871
+      },
+      "timestamp": 985419,
+      "type": "CHAMPION_KILL",
+      "victimId": 8
+     },
+     {
+      "assistingParticipantIds": [
+       2,
+       5
+      ],
+      "killerId": 4,
+      "killerTeamId": 100,
+      "monsterSubType": "EARTH_DRAGON",
+      "monsterType": "DRAGON",
+      "position": {
+       "x": 9942,
+       "y": 4501
+      },
+      "timestamp": 1005096,
+      "type": "ELITE_MONSTER_KILL"
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "assistingParticipantIds": [
+       5
+      ],
+      "buildingType": "TOWER_BUILDING",
+      "killerId": 3,
+      "position": {
+       "x": 8955,
+       "y": 8510
+      },
+      "teamId": 200,
+      "timestamp": 1021972,
+      "towerType": "OUTER_TURRET",
+      "type": "BUILDING_KILL"
+     },
+     {
+      "killerId": 7,
+      "position": {
+       "x": 4908,
+       "y": 8748
+      },
+      "timestamp": 1070798,
+      "type": "CHAMPION_KILL",
+      "victimId": 2
+     },
+     {
+      "assistingParticipantIds": [
+       2,
+       3,
+       5
+      ],
+      "killerId": 1,
+      "position": {
+       "x": 4573,
+       "y": 9370
+      },
+      "timestamp": 1076276,
+      "type": "CHAMPION_KILL",
+      "victimId": 7
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "killerId": 6,
+      "position": {
+       "x": 8878,
+       "y": 8659
+      },
+      "timestamp": 1123979,
+      "type": "CHAMPION_KILL",
+      "victimId": 5
+     },
+     {
+      "assistingParticipantIds": [
+       7
+      ],
+      "killerId": 6,
+      "position": {
+       "x": 13377,
+       "y": 4777
+      },
+      "timestamp": 1139887,
+      "type": "CHAMPION_KILL",
+      "victimId": 4
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "assistingParticipantIds": [
+       7
+      ],
+      "killerId": 8,
+      "position": {
+       "x": 7897,
+       "y": 4864
+      },
+      "timestamp": 1157730,
+      "type": "CHAMPION_KILL",
+      "victimId": 3
+     },
+     {
+      "assistingParticipantIds": [
+       7,
+       10
+      ],
+      "killerId": 8,
+      "position": {
+       "x": 8751,
+       "y": 4596
+      },
+      "timestamp": 1162325,
+      "type": "CHAMPION_KILL",
+      "victimId": 2
+     },
+     {
+      "buildingType": "TOWER_BUILDING",
+      "killerId": 6,
+      "position": {
+       "x": 10504,
+       "y": 1029
+      },
+      "teamId": 100,
+      "timestamp": 1164631,
+      "towerType": "OUTER_TURRET",
+      "type": "BUILDING_KILL"
+     },
+     {
+      "killerId": 1,
+      "position": {
+       "x": 6774,
+       "y": 9106
+      },
+      "timestamp": 1194696,
+      "type": "CHAMPION_KILL",
+      "victimId": 10
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "killerId": 8,
+      "position": {
+       "x": 5610,
+       "y": 5978
+      },
+      "timestamp": 1201043,
+      "type": "CHAMPION_KILL",
+      "victimId": 5
+     },
+     {
+      "assistingParticipantIds": [
+       8
+      ],
+      "killerId": 6,
+      "position": {
+       "x": 6978,
+       "y": 7457
+      },
+      "timestamp": 1219572,
+      "type": "CHAMPION_KILL",
+      "victimId": 3
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "assistingParticipantIds": [
+       1
+      ],
+      "buildingType": "TOWER_BUILDING",
+      "killerId": 2,
+      "position": {
+       "x": 4318,
+       "y": 13875
+      },
+      "teamId": 200,
+      "timestamp": 1271455,
+      "towerType": "OUTER_TURRET",
+      "type": "BUILDING_KILL"
+     },
+     {
+      "assistingParticipantIds": [
+       7,
+       10
+      ],
+      "killerId": 8,
+      "position": {
+       "x": 8203,
+       "y": 6623
+      },
+      "timestamp": 1310121,
+      "type": "CHAMPION_KILL",
+      "victimId": 4
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "assistingParticipantIds": [
+       3
+      ],
+      "killerId": 2,
+      "position": {
+       "x": 9794,
+       "y": 6688
+      },
+      "timestamp": 1335809,
+      "type": "CHAMPION_KILL",
+      "victimId": 8
+     },
+     {
+      "killerId": 2,
+      "position": {
+       "x": 10078,
+       "y": 7187
+      },
+      "timestamp": 1335842,
+      "type": "CHAMPION_KILL",
+      "victimId": 10
+     },
+     {
+      "killerId": 6,
+      "position": {
+       "x": 10587,
+       "y": 4667
+      },
+      "timestamp": 1354253,
+      "type": "CHAMPION_KILL",
+      "victimId": 2
+     },
+     {
+      "assistingParticipantIds": [
+       2,
+       3,
+       5
+      ],
+      "killerId": 1,
+      "position": {
+       "x": 12366,
+       "y": 5241
+      },
+      "timestamp": 1357463,
+      "type": "CHAMPION_KILL",
+      "victimId": 6
+     },
+     {
+      "assistingParticipantIds": [
+       1,
+       4,
+       5
+      ],
+      "killerId": 3,
+      "killerTeamId": 100,
+      "monsterSubType": "AIR_DRAGON",
+      "monsterType": "DRAGON",
+      "position": {
+       "x": 9837,
+       "y": 4397
+      },
+      "timestamp": 1380233,
+      "type": "ELITE_MONSTER_KILL"
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "killerId": 8,
+      "position": {
+       "x": 4590,
+       "y": 8475
+      },
+      "timestamp": 1420876,
+      "type": "CHAMPION_KILL",
+      "victimId": 5
+     },
+     {
+      "assistingParticipantIds": [
+       7,
+       10
+      ],
+      "killerId": 8,
+      "position": {
+       "x": 4172,
+       "y": 8558
+      },
+      "timestamp": 1423684,
+      "type": "CHAMPION_KILL",
+      "victimId": 3
+     },
+     {
+      "assistingParticipantIds": [
+       2,
+       3,
+       5
+      ],
+      "killerId": 4,
+      "position": {
+       "x": 4196,
+       "y": 8612
+      },
+      "timestamp": 1424586,
+      "type": "CHAMPION_KILL",
+      "victimId": 8
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "assistingParticipantIds": [
+       7
+      ],
+      "killerId": 6,
+      "position": {
+       "x": 5234,
+       "y": 12919
+      },
+      "timestamp": 1460796,
+      "type": "CHAMPION_KILL",
+      "victimId": 2
+     },
+     {
+      "buildingType": "TOWER_BUILDING",
+      "killerId": 6,
+      "position": {
+       "x": 1512,
+       "y": 6699
+      },
+      "teamId": 100,
+      "timestamp": 1495417,
+      "towerType": "INNER_TURRET",
+      "type": "BUILDING_KILL"
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "buildingType": "TOWER_BUILDING",
+      "killerId": 4,
+      "position": {
+       "x": 9767,
+       "y": 10113
+      },
+      "teamId": 200,
+      "timestamp": 1501909,
+      "towerType": "INNER_TURRET",
+      "type": "BUILDING_KILL"
+     },
+     {
+      "assistingParticipantIds": [
+       8,
+       10
+      ],
+      "killerId": 7,
+      "position": {
+       "x": 7907,
+       "y": 8236
+      },
+      "timestamp": 1552542,
+      "type": "CHAMPION_KILL",
+      "victimId": 3
+     },
+     {
+      "assistingParticipantIds": [
+       1,
+       3,
+       5
+      ],
+      "killerId": 4,
+      "position": {
+       "x": 7954,
+       "y": 8055
+      },
+      "timestamp": 1558488,
+      "type": "CHAMPION_KILL",
+      "victimId": 7
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "assistingParticipantIds": [
+       1,
+       3,
+       5
+      ],
+      "killerId": 4,
+      "position": {
+       "x": 7801,
+       "y": 6917
+      },
+      "timestamp": 1564201,
+      "type": "CHAMPION_KILL",
+      "victimId": 8
+     },
+     {
+      "assistingParticipantIds": [
+       10
+      ],
+      "buildingType": "TOWER_BUILDING",
+      "killerId": 6,
+      "position": {
+       "x": 5846,
+       "y": 6396
+      },
+      "teamId": 100,
+      "timestamp": 1574681,
+      "towerType": "OUTER_TURRET",
+      "type": "BUILDING_KILL"
+     },
+     {
+      "buildingType": "TOWER_BUILDING",
+      "killerId": 2,
+      "position": {
+       "x": 13327,
+       "y": 8226
+      },
+      "teamId": 200,
+      "timestamp": 1575482,
+      "towerType": "INNER_TURRET",
+      "type": "BUILDING_KILL"
+     },
+     {
+      "assistingParticipantIds": [
+       5
+      ],
+      "killerId": 1,
+      "position": {
+       "x": 9281,
+       "y": 9377
+      },
+      "timestamp": 1593821,
+      "type": "CHAMPION_KILL",
+      "victimId": 10
+     },
+     {
+      "killerId": 6,
+      "position": {
+       "x": 11061,
+       "y": 10972
+      },
+      "timestamp": 1612700,
+      "type": "CHAMPION_KILL",
+      "victimId": 2
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "assistingParticipantIds": [
+       6
+      ],
+      "killerId": 7,
+      "position": {
+       "x": 8323,
+       "y": 8572
+      },
+      "timestamp": 1637411,
+      "type": "CHAMPION_KILL",
+      "victimId": 1
+     },
+     {
+      "killerId": 8,
+      "position": {
+       "x": 8280,
+       "y": 8202
+      },
+      "timestamp": 1646127,
+      "type": "CHAMPION_KILL",
+      "victimId": 5
+     },
+     {
+      "assistingParticipantIds": [
+       5
+      ],
+      "killerId": 4,
+      "position": {
+       "x": 7072,
+       "y": 7546
+      },
+      "timestamp": 1655574,
+      "type": "CHAMPION_KILL",
+      "victimId": 8
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "assistingParticipantIds": [
+       10
+      ],
+      "killerId": 7,
+      "position": {
+       "x": 9619,
+       "y": 5750
+      },
+      "timestamp": 1722365,
+      "type": "CHAMPION_KILL",
+      "victimId": 5
+     },
+     {
+      "assistingParticipantIds": [
+       5
+      ],
+      "killerId": 2,
+      "position": {
+       "x": 10756,
+       "y": 6091
+      },
+      "timestamp": 1727912,
+      "type": "CHAMPION_KILL",
+      "victimId": 10
+     },
+     {
+      "killerId": 6,
+      "position": {
+       "x": 10039,
+       "y": 5283
+      },
+      "timestamp": 1735916,
+      "type": "CHAMPION_KILL",
+      "victimId": 4
+     },
+     {
+      "assistingParticipantIds": [
+       1
+      ],
+      "killerId": 2,
+      "position": {
+       "x": 11014,
+       "y": 6267
+      },
+      "timestamp": 1736450,
+      "type": "CHAMPION_KILL",
+      "victimId": 8
+     },
+     {
+      "assistingParticipantIds": [
+       8
+      ],
+      "killerId": 7,
+      "position": {
+       "x": 10253,
+       "y": 6585
+      },
+      "timestamp": 1736651,
+      "type": "CHAMPION_KILL",
+      "victimId": 1
+     },
+     {
+      "assistingParticipantIds": [
+       8
+      ],
+      "killerId": 7,
+      "position": {
+       "x": 10880,
+       "y": 6279
+      },
+      "timestamp": 1737185,
+      "type": "CHAMPION_KILL",
+      "victimId": 2
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "assistingParticipantIds": [
+       7
+      ],
+      "killerId": 6,
+      "position": {
+       "x": 11035,
+       "y": 6516
+      },
+      "timestamp": 1741744,
+      "type": "CHAMPION_KILL",
+      "victimId": 3
+     },
+     {
+      "assistingParticipantIds": [
+       6
+      ],
+      "killerId": 7,
+      "killerTeamId": 200,
+      "monsterSubType": "AIR_DRAGON",
+      "monsterType": "DRAGON",
+      "position": {
+       "x": 9837,
+       "y": 4397
+      },
+      "timestamp": 1758796,
+      "type": "ELITE_MONSTER_KILL"
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "assistingParticipantIds": [
+       8
+      ],
+      "killerId": 7,
+      "killerTeamId": 200,
+      "monsterType": "BARON_NASHOR",
+      "position": {
+       "x": 5007,
+       "y": 10471
+      },
+      "timestamp": 1815629,
+      "type": "ELITE_MONSTER_KILL"
+     },
+     {
+      "assistingParticipantIds": [
+       5
+      ],
+      "killerId": 4,
+      "position": {
+       "x": 10357,
+       "y": 10278
+      },
+      "timestamp": 1821666,
+      "type": "CHAMPION_KILL",
+      "victimId": 10
+     },
+     {
+      "assistingParticipantIds": [
+       7,
+       10
+      ],
+      "killerId": 8,
+      "position": {
+       "x": 9499,
+       "y": 9974
+      },
+      "timestamp": 1835497,
+      "type": "CHAMPION_KILL",
+      "victimId": 5
+     },
+     {
+      "assistingParticipantIds": [
+       7
+      ],
+      "killerId": 8,
+      "position": {
+       "x": 9657,
+       "y": 9707
+      },
+      "timestamp": 1835898,
+      "type": "CHAMPION_KILL",
+      "victimId": 4
+     },
+     {
+      "assistingParticipantIds": [
+       3
+      ],
+      "killerId": 2,
+      "position": {
+       "x": 8596,
+       "y": 13656
+      },
+      "timestamp": 1856123,
+      "type": "CHAMPION_KILL",
+      "victimId": 6
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "assistingParticipantIds": [
+       6
+      ],
+      "killerId": 8,
+      "position": {
+       "x": 8297,
+       "y": 12330
+      },
+      "timestamp": 1862072,
+      "type": "CHAMPION_KILL",
+      "victimId": 2
+     },
+     {
+      "assistingParticipantIds": [
+       8
+      ],
+      "killerId": 7,
+      "position": {
+       "x": 9352,
+       "y": 13622
+      },
+      "timestamp": 1876729,
+      "type": "CHAMPION_KILL",
+      "victimId": 3
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "assistingParticipantIds": [
+       7
+      ],
+      "killerId": 8,
+      "position": {
+       "x": 6927,
+       "y": 6755
+      },
+      "timestamp": 1927607,
+      "type": "CHAMPION_KILL",
+      "victimId": 5
+     },
+     {
+      "assistingParticipantIds": [
+       7,
+       10
+      ],
+      "killerId": 8,
+      "position": {
+       "x": 6396,
+       "y": 6672
+      },
+      "timestamp": 1930247,
+      "type": "CHAMPION_KILL",
+      "victimId": 4
+     },
+     {
+      "assistingParticipantIds": [
+       1,
+       2
+      ],
+      "killerId": 3,
+      "position": {
+       "x": 6035,
+       "y": 5648
+      },
+      "timestamp": 1949597,
+      "type": "CHAMPION_KILL",
+      "victimId": 8
+     },
+     {
+      "assistingParticipantIds": [
+       10
+      ],
+      "killerId": 7,
+      "position": {
+       "x": 6220,
+       "y": 5708
+      },
+      "timestamp": 1950539,
+      "type": "CHAMPION_KILL",
+      "victimId": 3
+     },
+     {
+      "assistingParticipantIds": [
+       7,
+       8,
+       10
+      ],
+      "killerId": 6,
+      "position": {
+       "x": 4741,
+       "y": 5102
+      },
+      "timestamp": 1953563,
+      "type": "CHAMPION_KILL",
+      "victimId": 2
+     },
+     {
+      "assistingParticipantIds": [
+       6,
+       10
+      ],
+      "buildingType": "TOWER_BUILDING",
+      "killerId": 7,
+      "position": {
+       "x": 5048,
+       "y": 4812
+      },
+      "teamId": 100,
+      "timestamp": 1959376,
+      "towerType": "INNER_TURRET",
+      "type": "BUILDING_KILL"
+     },
+     {
+      "assistingParticipantIds": [
+       7,
+       10
+      ],
+      "buildingType": "TOWER_BUILDING",
+      "killerId": 6,
+      "position": {
+       "x": 3651,
+       "y": 3696
+      },
+      "teamId": 100,
+      "timestamp": 1971289,
+      "towerType": "BASE_TURRET",
+      "type": "BUILDING_KILL"
+     },
+     {
+      "assistingParticipantIds": [
+       6,
+       10
+      ],
+      "buildingType": "INHIBITOR_BUILDING",
+      "killerId": 7,
+      "position": {
+       "x": 3191,
+       "y": 3233
+      },
+      "teamId": 100,
+      "timestamp": 1977469,
+      "type": "BUILDING_KILL"
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "assistingParticipantIds": [
+       4,
+       5
+      ],
+      "killerId": 1,
+      "position": {
+       "x": 1024,
+       "y": 7856
+      },
+      "timestamp": 2020684,
+      "type": "CHAMPION_KILL",
+      "victimId": 6
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "killerId": 2,
+      "position": {
+       "x": 13471,
+       "y": 8191
+      },
+      "timestamp": 2055713,
+      "type": "CHAMPION_KILL",
+      "victimId": 8
+     },
+     {
+      "assistingParticipantIds": [
+       10
+      ],
+      "killerId": 7,
+      "position": {
+       "x": 11138,
+       "y": 6744
+      },
+      "timestamp": 2073228,
+      "type": "CHAMPION_KILL",
+      "victimId": 2
+     },
+     {
+      "assistingParticipantIds": [
+       1,
+       2,
+       3,
+       5
+      ],
+      "killerId": 4,
+      "position": {
+       "x": 12440,
+       "y": 4398
+      },
+      "timestamp": 2084352,
+      "type": "CHAMPION_KILL",
+      "victimId": 7
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "assistingParticipantIds": [
+       1,
+       4,
+       5
+      ],
+      "killerId": 3,
+      "killerTeamId": 100,
+      "monsterSubType": "AIR_DRAGON",
+      "monsterType": "DRAGON",
+      "position": {
+       "x": 9968,
+       "y": 4606
+      },
+      "timestamp": 2103316,
+      "type": "ELITE_MONSTER_KILL"
+     },
+     {
+      "assistingParticipantIds": [
+       1,
+       3,
+       5
+      ],
+      "killerId": 2,
+      "position": {
+       "x": 7347,
+       "y": 8033
+      },
+      "timestamp": 2152199,
+      "type": "CHAMPION_KILL",
+      "victimId": 10
+     },
+     {
+      "assistingParticipantIds": [
+       1,
+       3,
+       4,
+       5
+      ],
+      "killerId": 2,
+      "position": {
+       "x": 8373,
+       "y": 8359
+      },
+      "timestamp": 2158483,
+      "type": "CHAMPION_KILL",
+      "victimId": 8
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "assistingParticipantIds": [
+       4
+      ],
+      "buildingType": "TOWER_BUILDING",
+      "killerId": 5,
+      "position": {
+       "x": 11134,
+       "y": 11207
+      },
+      "teamId": 200,
+      "timestamp": 2173834,
+      "towerType": "BASE_TURRET",
+      "type": "BUILDING_KILL"
+     },
+     {
+      "assistingParticipantIds": [
+       3,
+       4
+      ],
+      "buildingType": "INHIBITOR_BUILDING",
+      "killerId": 5,
+      "position": {
+       "x": 11593,
+       "y": 11669
+      },
+      "teamId": 200,
+      "timestamp": 2179513,
+      "type": "BUILDING_KILL"
+     },
+     {
+      "assistingParticipantIds": [
+       6
+      ],
+      "killerId": 7,
+      "position": {
+       "x": 9476,
+       "y": 9564
+      },
+      "timestamp": 2195203,
+      "type": "CHAMPION_KILL",
+      "victimId": 4
+     },
+     {
+      "assistingParticipantIds": [
+       7
+      ],
+      "killerId": 6,
+      "position": {
+       "x": 5836,
+       "y": 6907
+      },
+      "timestamp": 2209660,
+      "type": "CHAMPION_KILL",
+      "victimId": 1
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "killerId": 6,
+      "position": {
+       "x": 3586,
+       "y": 6611
+      },
+      "timestamp": 2221904,
+      "type": "CHAMPION_KILL",
+      "victimId": 3
+     },
+     {
+      "killerId": 2,
+      "position": {
+       "x": 8436,
+       "y": 7850
+      },
+      "timestamp": 2240189,
+      "type": "CHAMPION_KILL",
+      "victimId": 10
+     },
+     {
+      "assistingParticipantIds": [
+       2,
+       5
+      ],
+      "killerId": 7,
+      "killerTeamId": 200,
+      "monsterType": "BARON_NASHOR",
+      "position": {
+       "x": 5007,
+       "y": 10471
+      },
+      "timestamp": 2263790,
+      "type": "ELITE_MONSTER_KILL"
+     },
+     {
+      "assistingParticipantIds": [
+       6,
+       8
+      ],
+      "killerId": 7,
+      "position": {
+       "x": 4950,
+       "y": 10126
+      },
+      "timestamp": 2267333,
+      "type": "CHAMPION_KILL",
+      "victimId": 2
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "killerId": 7,
+      "position": {
+       "x": 8518,
+       "y": 7079
+      },
+      "timestamp": 2300715,
+      "type": "CHAMPION_KILL",
+      "victimId": 5
+     },
+     {
+      "killerId": 7,
+      "position": {
+       "x": 7396,
+       "y": 6817
+      },
+      "timestamp": 2303788,
+      "type": "CHAMPION_KILL",
+      "victimId": 4
+     },
+     {
+      "assistingParticipantIds": [
+       8
+      ],
+      "buildingType": "INHIBITOR_BUILDING",
+      "killerId": 6,
+      "position": {
+       "x": 3191,
+       "y": 3233
+      },
+      "teamId": 100,
+      "timestamp": 2328322,
+      "type": "BUILDING_KILL"
+     }
+    ]
+   },
+   {
+    "events": []
+   },
+   {
+    "events": [
+     {
+      "assistingParticipantIds": [
+       7,
+       10
+      ],
+      "killerId": 6,
+      "position": {
+       "x": 8756,
+       "y": 9987
+      },
+      "timestamp": 2406994,
+      "type": "CHAMPION_KILL",
+      "victimId": 4
+     },
+     {
+      "assistingParticipantIds": [
+       6,
+       10
+      ],
+      "killerId": 8,
+      "position": {
+       "x": 8969,
+       "y": 9485
+      },
+      "timestamp": 2410726,
+      "type": "CHAMPION_KILL",
+      "victimId": 1
+     },
+     {
+      "assistingParticipantIds": [
+       8,
+       10
+      ],
+      "killerId": 7,
+      "position": {
+       "x": 10136,
+       "y": 11043
+      },
+      "timestamp": 2411538,
+      "type": "CHAMPION_KILL",
+      "victimId": 3
+     },
+     {
+      "buildingType": "TOWER_BUILDING",
+      "killerId": 2,
+      "position": {
+       "x": 7943,
+       "y": 13411
+      },
+      "teamId": 200,
+      "timestamp": 2413045,
+      "towerType": "INNER_TURRET",
+      "type": "BUILDING_KILL"
+     },
+     {
+      "assistingParticipantIds": [
+       6,
+       10
+      ],
+      "killerId": 8,
+      "position": {
+       "x": 8156,
+       "y": 8344
+      },
+      "timestamp": 2414047,
+      "type": "CHAMPION_KILL",
+      "victimId": 5
+     },
+     {
+      "killerId": 2,
+      "position": {
+       "x": 11443,
+       "y": 13295
+      },
+      "timestamp": 2426357,
+      "type": "CHAMPION_KILL",
+      "victimId": 10
+     },
+     {
+      "killerId": 2,
+      "position": {
+       "x": 10682,
+       "y": 13495
+      },
+      "timestamp": 2431536,
+      "type": "CHAMPION_KILL",
+      "victimId": 8
+     },
+     {
+      "assistingParticipantIds": [
+       8,
+       10
+      ],
+      "killerId": 6,
+      "position": {
+       "x": 10812,
+       "y": 13548
+      },
+      "timestamp": 2431636,
+      "type": "CHAMPION_KILL",
+      "victimId": 2
+     },
+     {
+      "killerId": 7,
+      "killerTeamId": 200,
+      "monsterSubType": "AIR_DRAGON",
+      "monsterType": "DRAGON",
+      "position": {
+       "x": 9837,
+       "y": 4397
+      },
+      "timestamp": 2438531,
+      "type": "ELITE_MONSTER_KILL"
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "buildingType": "TOWER_BUILDING",
+      "killerId": 7,
+      "position": {
+       "x": 6919,
+       "y": 1483
+      },
+      "teamId": 100,
+      "timestamp": 2465011,
+      "towerType": "INNER_TURRET",
+      "type": "BUILDING_KILL"
+     },
+     {
+      "assistingParticipantIds": [
+       5
+      ],
+      "killerId": 1,
+      "position": {
+       "x": 3824,
+       "y": 8426
+      },
+      "timestamp": 2492959,
+      "type": "CHAMPION_KILL",
+      "victimId": 6
+     },
+     {
+      "killerId": 7,
+      "position": {
+       "x": 6190,
+       "y": 2054
+      },
+      "timestamp": 2509073,
+      "type": "CHAMPION_KILL",
+      "victimId": 2
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "killerId": 8,
+      "position": {
+       "x": 13641,
+       "y": 5474
+      },
+      "timestamp": 2573845,
+      "type": "CHAMPION_KILL",
+      "victimId": 4
+     },
+     {
+      "assistingParticipantIds": [
+       7
+      ],
+      "killerId": 8,
+      "position": {
+       "x": 13667,
+       "y": 5486
+      },
+      "timestamp": 2574894,
+      "type": "CHAMPION_KILL",
+      "victimId": 3
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "assistingParticipantIds": [
+       8,
+       10
+      ],
+      "killerId": 7,
+      "position": {
+       "x": 6099,
+       "y": 4890
+      },
+      "timestamp": 2629107,
+      "type": "CHAMPION_KILL",
+      "victimId": 5
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "killerId": 2,
+      "killerTeamId": 100,
+      "monsterType": "BARON_NASHOR",
+      "position": {
+       "x": 5007,
+       "y": 10471
+      },
+      "timestamp": 2648212,
+      "type": "ELITE_MONSTER_KILL"
+     },
+     {
+      "buildingType": "INHIBITOR_BUILDING",
+      "killerId": 6,
+      "position": {
+       "x": 3191,
+       "y": 3233
+      },
+      "teamId": 100,
+      "timestamp": 2663229,
+      "type": "BUILDING_KILL"
+     },
+     {
+      "assistingParticipantIds": [
+       1
+      ],
+      "killerId": 2,
+      "position": {
+       "x": 3616,
+       "y": 2982
+      },
+      "timestamp": 2665936,
+      "type": "CHAMPION_KILL",
+      "victimId": 6
+     },
+     {
+      "killerId": 3,
+      "position": {
+       "x": 8754,
+       "y": 5077
+      },
+      "timestamp": 2689905,
+      "type": "CHAMPION_KILL",
+      "victimId": 10
+     }
+    ]
+   },
+   {
+    "events": [
+     {
+      "buildingType": "INHIBITOR_BUILDING",
+      "killerId": 4,
+      "position": {
+       "x": 11593,
+       "y": 11669
+      },
+      "teamId": 200,
+      "timestamp": 2708298,
+      "type": "BUILDING_KILL"
+     },
+     {
+      "killerId": 7,
+      "position": {
+       "x": 9912,
+       "y": 9572
+      },
+      "timestamp": 2711639,
+      "type": "CHAMPION_KILL",
+      "victimId": 2
+     },
+     {
+      "assistingParticipantIds": [
+       1,
+       2,
+       3,
+       5
+      ],
+      "killerId": 4,
+      "position": {
+       "x": 11328,
+       "y": 10117
+      },
+      "timestamp": 2716984,
+      "type": "CHAMPION_KILL",
+      "victimId": 7
+     },
+     {
+      "assistingParticipantIds": [
+       3
+      ],
+      "buildingType": "TOWER_BUILDING",
+      "killerId": 4,
+      "position": {
+       "x": 13052,
+       "y": 12612
+      },
+      "teamId": 200,
+      "timestamp": 2731059,
+      "towerType": "NEXUS_TURRET",
+      "type": "BUILDING_KILL"
+     },
+     {
+      "assistingParticipantIds": [
+       4,
+       5
+      ],
+      "buildingType": "TOWER_BUILDING",
+      "killerId": 3,
+      "position": {
+       "x": 12611,
+       "y": 13084
+      },
+      "teamId": 200,
+      "timestamp": 2735969,
+      "towerType": "NEXUS_TURRET",
+      "type": "BUILDING_KILL"
+     },
+     {
+      "assistingParticipantIds": [
+       1,
+       3,
+       5
+      ],
+      "killerId": 4,
+      "position": {
+       "x": 13136,
+       "y": 12799
+      },
+      "timestamp": 2740236,
+      "type": "CHAMPION_KILL",
+      "victimId": 8
+     },
+     {
+      "assistingParticipantIds": [
+       1,
+       3,
+       4
+      ],
+      "killerId": 5,
+      "position": {
+       "x": 13566,
+       "y": 12507
+      },
+      "timestamp": 2742975,
+      "type": "CHAMPION_KILL",
+      "victimId": 6
+     }
+    ]
+   }
+  ]
+ }
+}
