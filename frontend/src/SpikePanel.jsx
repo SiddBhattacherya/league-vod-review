@@ -4,7 +4,7 @@ import { List, Paper, Text, Title } from '@mantine/core'
 function SpikePanel({ spike: s }) {
   if (!s) return null
   return (
-    <Paper p="md">
+    <Paper p="md" className="moment" style={{ '--accent': 'var(--mantine-color-yellow-6)' }}>
       <Title order={4}>{s.from}–{s.to}: {s.champion} gold spike</Title>
       <Text size="sm" my="xs">
         +{s.gold} gold (lobby median +{Math.round(s.lobby_median_gold)}) and +{s.xp} XP

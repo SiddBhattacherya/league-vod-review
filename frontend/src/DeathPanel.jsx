@@ -6,7 +6,7 @@ function DeathPanel({ death }) {
   const you = death.situation.you
   const opp = death.lane_opponent
   return (
-    <Paper p="md">
+    <Paper p="md" className="moment" style={{ '--accent': 'var(--mantine-color-red-7)' }}>
       <Title order={4}>{death.game_time}: killed by {death.killer ?? 'minion/tower'}</Title>
       <Group gap="xs" my="xs">
         {death.assists.length

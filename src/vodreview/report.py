@@ -3,6 +3,7 @@ from pathlib import Path
 
 from vodreview.death_context import death_context, hp_before
 from vodreview.economy import gold_spikes
+from vodreview.objective_context import objective_context
 from vodreview.riot import get_match, get_timeline
 from vodreview.situation import mmss, situation, team_gold
 from vodreview.sync import measure
@@ -52,6 +53,12 @@ def analyze(video, match_id, riot_id):
             context = tower_context(match, timeline, ev, me, e, spikes)
             context["video_s"] = round(sync.to_video(e.time_s), 1)
             report["towers_lost"].append(context)
+    report["objective_moments"] = []
+    for e in ev:
+        if e.kind not in ("kill", "tower", "inhibitor"):  # dragon, baron, herald, grubs (and any new monster)
+            context = objective_context(match, timeline, ev, me, e)
+            context["video_s"] = round(sync.to_video(e.time_s), 1)
+            report["objective_moments"].append(context)
     minutes = [f["timestamp"] / 1000 for f in timeline["info"]["frames"]]
     report["gold_lead"] = []
     for t in minutes:

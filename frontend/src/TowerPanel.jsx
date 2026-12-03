@@ -5,7 +5,7 @@ function TowerPanel({ tower: t }) {
   if (!t) return null
   const spike = t.enemy_gold_spike
   return (
-    <Paper p="md">
+    <Paper p="md" className="moment" style={{ '--accent': 'var(--mantine-color-orange-7)' }}>
       <Title order={4}>{t.game_time}: lost {t.structure}</Title>
       <Group gap="xs" mt="xs">
         <Badge color="red" variant="light">{t.taken_by}{t.helpers.length ? '' : ' (alone)'}</Badge>

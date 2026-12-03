@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { prettify } from './names.js'
 
 // Riot's dragon types -> icon file names (icons come from scripts/download_icons.py)
 const DRAGONS = {
@@ -21,10 +22,6 @@ function ObjectiveIcon({ objective }) {
   return <img src={url} alt={objective.kind} />
 }
 
-// "HEXTECH_DRAGON" -> "Hextech Dragon", with a few names Riot spells differently
-const NAMES = { HORDE: 'Void Grubs', RIFTHERALD: 'Rift Herald' }
-const prettify = (what) =>
-  NAMES[what] ?? what.toLowerCase().split('_').map((w) => w[0].toUpperCase() + w.slice(1)).join(' ')
 
 // the lines of text in a marker's hover popup
 function deathText(d) {

@@ -10,6 +10,8 @@ main { padding: 16px; }
   .review > .center { grid-column: 1; }
 }
 .side { display: flex; flex-direction: column; gap: 12px; } /* the right column: death card, spike card, ... */
+/* moment cards: a coloured stripe on the left edge per kind (set with --accent on the card) */
+.moment { border-left: 4px solid var(--accent); }
 video { width: 100%; background: #000; }
 
 /* fullscreen: the video fills the screen except a strip at the bottom for the timeline */
