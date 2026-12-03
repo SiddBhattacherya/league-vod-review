@@ -29,6 +29,11 @@ class Sync:
         _, offset = min(self.samples, key=lambda s: abs(s[0] + s[1] - game_s))
         return game_s - offset
 
+    def to_game(self, video_s):
+        """The game clock at video second video_s (the reverse of to_video)."""
+        _, offset = min(self.samples, key=lambda s: abs(s[0] - video_s))
+        return video_s + offset
+
 
 def _agrees(raw, i):
     neighbours = raw[max(0, i - 2):i] + raw[i + 1:i + 3]

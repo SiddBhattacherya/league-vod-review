@@ -1,12 +1,17 @@
-import { Badge, Group, List, Paper, Table, Text, Title } from '@mantine/core'
+import { Badge, Group, List, Paper, Table, Title } from '@mantine/core'
+import { CoachNote } from './Coaching.jsx'
 
-// One death: who killed you, how the game stood, your HP before, and what happened nearby.
-function DeathPanel({ death }) {
+// one ability slot as read from the HUD: seconds left, or a state
+const SLOT_STATES = { ready: '✓ ready', cc: '⛔ CC', unavailable: '–' }
+const slotText = (v) => (typeof v === 'number' ? `${v}s` : SLOT_STATES[v] ?? v)
+
+// One death: who killed you, you vs your lane opponent, your HP before. The rest is in <Situation>.
+function DeathPanel({ death, coach }) {
   if (!death) return null
-  const { you, lane_opponent: opp } = death
-  const lead = death.team_gold_lead
+  const you = death.situation.you
+  const opp = death.lane_opponent
   return (
-    <Paper p="md">
+    <Paper p="md" className="moment" style={{ '--accent': 'var(--mantine-color-red-7)' }}>
       <Title order={4}>{death.game_time}: killed by {death.killer ?? 'minion/tower'}</Title>
       <Group gap="xs" my="xs">
         {death.assists.length
@@ -22,14 +27,32 @@ function DeathPanel({ death }) {
           <Table.Tr><Table.Td>{opp.champion}</Table.Td><Table.Td>{opp.level}</Table.Td><Table.Td>{opp.total_gold}</Table.Td></Table.Tr>
         </Table.Tbody>
       </Table>
-      <Text size="sm" mt="xs">
-        Unspent gold: {you.unspent_gold} · Team gold lead:{' '}
-        <Text span c={lead >= 0 ? 'blue' : 'red'}>{lead > 0 ? '+' : ''}{lead}</Text>
-      </Text>
+      {death.cooldowns_before && (
+        <>
+          <Title order={6} mt="md" c="dimmed">Abilities before death</Title>
+          <Table>
+            <Table.Thead>
+              <Table.Tr>
+                <Table.Th />
+                {Object.keys(death.cooldowns_before).map((when) => <Table.Th key={when}>{when}</Table.Th>)}
+              </Table.Tr>
+            </Table.Thead>
+            <Table.Tbody>
+              {Object.keys(Object.values(death.cooldowns_before)[0]).map((slot) => (
+                <Table.Tr key={slot}>
+                  <Table.Td>{slot}</Table.Td>
+                  {Object.entries(death.cooldowns_before).map(([when, slots]) => (
+                    <Table.Td key={when}>{slotText(slots[slot])}</Table.Td>
+                  ))}
+                </Table.Tr>
+              ))}
+            </Table.Tbody>
+          </Table>
+        </>
+      )}
       <Title order={6} mt="md" c="dimmed">Your HP before</Title>
       <List size="sm">{death.your_hp_before.map((h, i) => <List.Item key={i}>{h}</List.Item>)}</List>
-      <Title order={6} mt="md" c="dimmed">Nearby events</Title>
-      <List size="sm">{death.nearby_events.map((e, i) => <List.Item key={i}>{e}</List.Item>)}</List>
+      <CoachNote text={coach} />
     </Paper>
   )
 }

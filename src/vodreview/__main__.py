@@ -1,4 +1,4 @@
-"""Command line: python -m vodreview analyze <video> <match_id> | serve"""
+"""Command line: python -m vodreview analyze <video> <match_id> | coach <match_id> | serve"""
 import argparse
 import json
 import os
@@ -15,8 +15,22 @@ def main():
     a = commands.add_parser("analyze", help="find your deaths in a recording and collect the context around each")
     a.add_argument("video", type=Path)
     a.add_argument("match_id")
+    c = commands.add_parser("coach", help="ask the LLM in .env for coaching on an analysed game")
+    c.add_argument("match_id")
     commands.add_parser("serve", help="start the review UI at http://localhost:8000")
     args = parser.parse_args()
+
+    if args.command == "coach":
+        from vodreview.coach import coach
+        path = REPORT_DIR / f"{args.match_id}.json"
+        if not path.exists():
+            parser.error(f"no report for {args.match_id}: run `analyze` first")
+        report = json.loads(path.read_text())
+        report["coaching"] = coach(report)
+        path.write_text(json.dumps(report, indent=1))
+        n = len(report["coaching"].get("moments", []))
+        print(f"coaching for {n} moments -> {path}" if n else f"model answer wasn't JSON, saved as raw text -> {path}")
+        return
 
     if args.command == "serve":
         import uvicorn
