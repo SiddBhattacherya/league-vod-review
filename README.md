@@ -8,7 +8,7 @@ A local web app for reviewing your own League of Legends games. You give it a re
 the match ID. It marks your deaths, lost towers, objectives and enemy gold spikes on the video, shows what
 the game looked like at each of those moments, and asks an LLM for coaching on them.
 
-**[Live demo] (https://vodreview-demo.s3.us-east-2.amazonaws.com/index.html)
+**[Live demo](https://vodreview-demo.s3.us-east-2.amazonaws.com/index.html)**
 
 https://github.com/user-attachments/assets/936395a4-377d-4bb2-81a4-a170dcdd0207
 
