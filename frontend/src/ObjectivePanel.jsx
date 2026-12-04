@@ -1,9 +1,8 @@
 import { Badge, Paper, Table, Text, Title } from '@mantine/core'
-import { CoachNote } from './Coaching.jsx'
 import { prettify } from './names.js'
 
 // One dragon/baron/herald/grubs: who took it, the dragon count, and for the enemy's, how far your team was.
-function ObjectivePanel({ objective: o, coach }) {
+function ObjectivePanel({ objective: o }) {
   if (!o) return null
   const d = o.dragons
   return (
@@ -38,7 +37,6 @@ function ObjectivePanel({ objective: o, coach }) {
           <Text size="xs" c="dimmed">From the minimap; * = not on it then (dead or hidden), so Riot's nearest minute</Text>
         </>
       )}
-      <CoachNote text={coach} />
     </Paper>
   )
 }

@@ -1,19 +1,8 @@
 import { List, Paper, Text, Title } from '@mantine/core'
 
-// the "Coach" section at the bottom of a moment card (nothing when there's no note for it)
-export function CoachNote({ text }) {
-  if (!text) return null
-  return (
-    <>
-      <Title order={6} mt="md" c="dimmed">Coach</Title>
-      <Text size="sm">{text}</Text>
-    </>
-  )
-}
-
-// shown when no moment is active: the game-wide patterns, or the raw answer if the model didn't give JSON
-export function PatternsCard({ coaching }) {
-  if (!coaching) return null
+// Left column: the coach's game-wide patterns (the per-moment tips are in the window over the video),
+// or its raw answer if the model didn't reply in JSON.
+function PatternsCard({ coaching }) {
   return (
     <Paper p="md">
       <Title order={5}>Game patterns</Title>
@@ -23,3 +12,5 @@ export function PatternsCard({ coaching }) {
     </Paper>
   )
 }
+
+export default PatternsCard

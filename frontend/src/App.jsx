@@ -1,7 +1,7 @@
-import { Button, Group, Paper, Select, Text } from '@mantine/core'
+import { Group, Paper, Select, Text } from '@mantine/core'
 import { useEffect, useRef, useState } from 'react'
-import { coachingFor } from './coachLookup.js'
-import { PatternsCard } from './Coaching.jsx'
+import CoachWindow from './CoachWindow.jsx'
+import PatternsCard from './Coaching.jsx'
 import DeathPanel from './DeathPanel.jsx'
 import GoldChart from './GoldChart.jsx'
 import ObjectivePanel from './ObjectivePanel.jsx'
@@ -64,8 +64,10 @@ function App() {
   // the spike under the mouse, else the one the video is playing through
   const activeSpike = hoveredSpike ?? spikes.find((s) => time >= s.video_s && time <= s.video_end_s)
   const activeMonster = report && activeMarker(report.objective_moments ?? [], time)
-  // one situation block for the most specific active moment: a death, a tower, an objective, else a spike
+  // the most specific active moment (a death, a tower, an objective, else a spike): its situation block
+  // goes on the right, its coach tip in the window over the video
   const moment = active ?? activeTower ?? activeMonster ?? activeSpike
+  const momentKind = active ? 'death' : activeTower ? 'tower' : activeMonster ? 'objective' : 'spike'
   const coaching = report?.coaching // from `python -m vodreview coach`, if it's been run
 
   if (matchIds === null) return null
@@ -73,6 +75,11 @@ function App() {
   return (
     <main>
       <div className="review">
+        <div className="coach-col">
+          {coaching
+            ? <PatternsCard coaching={coaching} />
+            : <Paper p="md" c="dimmed">No coaching yet: run <code>python -m vodreview coach {matchId}</code></Paper>}
+        </div>
         <div className="center">
           <Group mb="sm">
             <Select
@@ -85,18 +92,19 @@ function App() {
               }}
             />
             {report && <Text>{report.player.champion} {report.player.role.toLowerCase()}, {report.player.result}</Text>}
-            <Button variant="default" onClick={toggleFullscreen}>Fullscreen</Button>
           </Group>
           <div className="player" ref={player}>
             <video
               ref={video}
               src={`/api/reports/${matchId}/video`}
               controls
-              controlsList="nofullscreen" // the browser's fullscreen would hide the timeline
+              controlsList="nofullscreen" // its fullscreen would hide the timeline: the ⛶ button below instead
               onDoubleClick={toggleFullscreen}
               onLoadedMetadata={(e) => setDuration(e.target.duration)}
               onTimeUpdate={(e) => setTime(e.target.currentTime)}
             />
+            <CoachWindow coaching={coaching} moment={moment && { kind: momentKind, time: moment.game_time ?? moment.from }} />
+            <button className="fullscreen-btn" onClick={toggleFullscreen} title="Fullscreen (or double-click the video)">⛶</button>
             {report && (
               <Timeline
                 deaths={report.deaths}
@@ -124,15 +132,13 @@ function App() {
           )}
         </div>
         <div className="side">
-          <DeathPanel death={active} coach={coachingFor(coaching, 'death', active?.game_time)} />
-          <TowerPanel tower={activeTower} coach={coachingFor(coaching, 'tower', activeTower?.game_time)} />
-          <ObjectivePanel objective={activeMonster} coach={coachingFor(coaching, 'objective', activeMonster?.game_time)} />
-          <SpikePanel spike={activeSpike} coach={coachingFor(coaching, 'spike', activeSpike?.from)} />
-          {moment && <Situation situation={moment.situation} me={report?.player.champion} />}
-          {!moment && coaching && <PatternsCard coaching={coaching} />}
-          {!moment && !coaching && (
-            <Paper p="md" c="dimmed">Click a 💀 or a tower on the timeline, or a red band on the gold chart.</Paper>
-          )}
+          <DeathPanel death={active} />
+          <TowerPanel tower={activeTower} />
+          <ObjectivePanel objective={activeMonster} />
+          <SpikePanel spike={activeSpike} />
+          {moment
+            ? <Situation situation={moment.situation} me={report?.player.champion} />
+            : <Paper p="md" c="dimmed">Click a 💀 or a tower on the timeline, or a red band on the gold chart.</Paper>}
         </div>
       </div>
     </main>

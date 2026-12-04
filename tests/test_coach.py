@@ -1,12 +1,18 @@
 """The coach without calling an LLM: what gets sent, and how answers are read."""
+import json
+from pathlib import Path
+
 import vodreview.coach as coach_module
-from vodreview.coach import coach, coach_input
+from vodreview.coach import coach, coach_input, slot_story
+from vodreview.ddragon import parse_abilities
 
 REPORT = {
     "player": {"champion": "Garen", "role": "TOP"},
     "video": "C:/leagueVods/game.mp4",
     "deaths": [{"game_time": "11:51", "killer": "Camille", "video_s": 698.6,
-            "cooldowns_before": {"-1s": {"W": 12.0, "R": "ready", "Flash": "cc"}}}],
+            # the 11:51 death: R used in the last 5 s, W at the fight's start (-8 s), Flash never, Ignite earlier
+            "cooldowns_before": {"-5s": {"W": 16.0, "R": "ready", "Ignite": 179.0, "Flash": "ready"},
+                                 "-1s": {"W": 12.0, "R": 92.0, "Ignite": 175.0, "Flash": "ready"}}}],
     "towers_lost": [{"game_time": "26:15", "structure": "bot inner tower", "video_s": 1562.0}],
     "objective_moments": [{"game_time": "44:08", "kind": "baron", "video_s": 2634.7}],
     "enemy_gold_spikes": [{"from": "25:00", "to": "27:00", "start_s": 1500.0, "end_s": 1620.0, "video_s": 1487.0}],
@@ -33,9 +39,27 @@ def test_coach_keeps_non_json_answers(monkeypatch):
     assert coach(REPORT) == {"raw": "You should ward more."}
 
 
-def test_cooldowns_in_words():
-    """A bare 12.0 was read as 'W available' by a model; words leave no room for that."""
-    slots = coach_input(REPORT)["moments"][0]["cooldowns_before"]["-1s"]
-    assert slots == {"W": "on cooldown, 12s left (already used)", "R": "ready (not used)",
-                     "Flash": "crowd-controlled, can't cast"}
+def test_abilities_in_fight():
+    """What happened to each slot, so the model doesn't have to compare two readings (it got that wrong)."""
+    death = coach_input(REPORT)["moments"][0]
+    assert "cooldowns_before" not in death
+    story = death["abilities_in_fight"]
+    assert story["R"].startswith("used in the fight")
+    assert story["W"].startswith("used 5+ s before death")  # at the start of the fight: HP was dropping from -8 s
+    assert story["Ignite"].startswith("used 5+ s before death")
+    assert story["Flash"] == "ready and NOT used"
     assert REPORT["deaths"][0]["cooldowns_before"]["-1s"]["W"] == 12.0  # the report itself is unchanged
+
+
+def test_slot_story_cc_and_used_in_fight():
+    assert slot_story("ready", 12.0).startswith("used in the fight")
+    assert slot_story("cc", "cc") == "crowd-controlled at the end, couldn't cast"
+    assert slot_story(5.0, "ready") == "ready and NOT used"   # came off cooldown in time, still unused
+
+
+def test_abilities_from_data_dragon():
+    garen = json.loads((Path(__file__).parent / "fixtures" / "ddragon" / "Garen.json").read_text())
+    known = parse_abilities(garen, "Garen")
+    assert known["E"].startswith("Judgment: Garen rapidly spins") and "<" not in known["E"]  # HTML stripped
+    assert "shield" in known["W"] and known["passive"].startswith("Perseverance")
+    assert coach_input(REPORT, known)["player"]["abilities"] == known

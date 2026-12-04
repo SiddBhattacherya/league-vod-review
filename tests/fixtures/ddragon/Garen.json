@@ -1,0 +1,28 @@
+{
+ "data": {
+  "Garen": {
+   "passive": {
+    "name": "Perseverance",
+    "description": "If Garen has not recently been struck by damage or enemy abilities, he regenerates a percentage of his total health each second."
+   },
+   "spells": [
+    {
+     "name": "Decisive Strike",
+     "description": "Garen gains a burst of Move Speed, breaking free of all slows affecting him. His next attack strikes a vital area of his foe, dealing bonus damage and silencing them."
+    },
+    {
+     "name": "Courage",
+     "description": "Garen passively increases his Armor and Magic Resist by killing enemies. He may also activate this ability to give him a shield and tenacity for a brief moment followed by a lesser amount of damage reduction for a longer duration."
+    },
+    {
+     "name": "Judgment",
+     "description": "Garen rapidly spins his sword around his body, dealing physical damage to nearby enemies. <br>Deals more damage to the <font color=\"#FF0000\">nearest</font> enemy."
+    },
+    {
+     "name": "Demacian Justice",
+     "description": "Garen calls upon the might of Demacia to attempt to execute an enemy champion."
+    }
+   ]
+  }
+ }
+}

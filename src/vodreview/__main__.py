@@ -26,6 +26,7 @@ def main():
         if not path.exists():
             parser.error(f"no report for {args.match_id}: run `analyze` first")
         report = json.loads(path.read_text())
+        print("asking the model, this usually takes 1-2 minutes...", flush=True)
         report["coaching"] = coach(report)
         path.write_text(json.dumps(report, indent=1))
         n = len(report["coaching"].get("moments", []))

@@ -1,8 +1,7 @@
 import { List, Paper, Text, Title } from '@mantine/core'
-import { CoachNote } from './Coaching.jsx'
 
 // One enemy gold spike: how far they out-earned the lobby, and where the gold came from.
-function SpikePanel({ spike: s, coach }) {
+function SpikePanel({ spike: s }) {
   if (!s) return null
   return (
     <Paper p="md" className="moment" style={{ '--accent': 'var(--mantine-color-yellow-6)' }}>
@@ -19,7 +18,6 @@ function SpikePanel({ spike: s, coach }) {
         {s.monsters.map((m, i) => <List.Item key={`m${i}`}>{m.toLowerCase().replaceAll('_', ' ')}</List.Item>)}
         <List.Item>{s.cs} CS</List.Item>
       </List>
-      <CoachNote text={coach} />
     </Paper>
   )
 }

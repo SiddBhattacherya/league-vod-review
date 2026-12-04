@@ -3,14 +3,23 @@
 import json
 import re
 
+import requests
+
+from vodreview import ddragon
 from vodreview.llm import complete
 
 SYSTEM = """You are a League of Legends coach reviewing one of your student's games from facts only (no video).
-You get the student's champion, role, side, result and summoner spells, and these moments:
-- death: the student died. killer, assists, lane_opponent (level, gold), cooldowns_before (the student's
-  Q/W/E/R and summoners 5 s and 1 s before dying, each "ready (not used)", "on cooldown, Ns left (already
-  used)", "crowd-controlled, can't cast" or "greyed out"), your_hp_before (HP every 2 s over the 20 s before).
-  Only "ready" means the student still had it; something on cooldown was already used.
+You get the student's champion, role, side, result, summoner spells and what each of their abilities does
+(player.abilities, from Riot), and these moments:
+- death: the student died. killer, assists, lane_opponent (level, gold), abilities_in_fight (what happened to
+  each of the student's abilities and summoners in the seconds before dying: "used in the fight" = in the last
+  5 s, "used 5+ s before death", "ready and NOT used", "crowd-controlled at the end, couldn't cast"),
+  your_hp_before (HP every 2 s over the 20 s before).
+  Anything used was used: never criticise it as missing or say the student fought without it. "Used 5+ s
+  before death" counts as part of the fight if your_hp_before was already dropping by then.
+  Only criticise what was "ready and NOT used", or something used well before the fight that would have mattered.
+  Judge each ability by its description in player.abilities; don't call an ability defensive unless its
+  description says it protects the student.
 - tower: the student's team lost a tower or inhibitor. taken_by, helpers, enemy_gold_spike (if an enemy was
   out-earning the lobby at the time).
 - objective: a dragon/baron/herald/grubs either team took. ours, taken_by, dragons (count per team; 4 = soul),
@@ -24,13 +33,14 @@ the student's minimap; None = not seen yet), died_last_60s, in_base_5_min (likel
 CS/gold, team_gold, and nearby_events (60 s before to 15 s after).
 Clocks can be 1-2 s off between the video and the game, so treat "1 s before" as "just before".
 
-For each moment, write 1-3 sentences: what most likely went wrong (or right) for the student and what to do
-differently next time. Focus on the student's own decisions. Use only what the facts support, and say so when
+For each moment, write a tip: what the student should do in that situation, as an instruction, 15 words max
+(e.g. "Flash or Q away when Camille commits; you had both."). Then 1-3 sentences of coaching: what most likely
+went wrong (or right) for the student and why. Focus on the student's own decisions. Use only what the facts support, and say so when
 they aren't enough. Skip moments with nothing useful to say.
 Then give the 2-4 patterns across the game that matter most for the student to improve.
 
 Answer with JSON only, no other text:
-{"moments": [{"kind": "death|tower|objective|spike", "game_time": "<as given>", "coaching": "..."}],
+{"moments": [{"kind": "death|tower|objective|spike", "game_time": "<as given>", "tip": "...", "coaching": "..."}],
  "patterns": ["...", "..."]}"""
 
 MOMENTS = {"deaths": "death", "towers_lost": "tower", "objective_moments": "objective", "enemy_gold_spikes": "spike"}
@@ -47,23 +57,50 @@ def slot_words(value):
     return SLOT_WORDS.get(value, value)
 
 
-def coach_input(report):
-    """The facts to send: who the student is and every moment, without video bookkeeping."""
+def slot_story(before, after):
+    """What happened to one ability/summoner slot between the reading 5 s before death and 1 s before, in words.
+    (Given the two raw readings, a model read 'on cooldown at -1 s' as 'fought without it'.)"""
+    used_now = isinstance(after, (int, float))
+    if before == "ready" and used_now:
+        return f"used in the fight (ready 5 s before death, on cooldown {after:g}s at 1 s before)"
+    if isinstance(before, (int, float)) and used_now:
+        # it went on cooldown 5+ s before death: at the start of the fight, or before it (the HP trace tells which)
+        return f"used 5+ s before death (still on cooldown, {after:g}s left)"
+    if after == "ready":
+        return "ready and NOT used"
+    if after == "cc":
+        return "crowd-controlled at the end, couldn't cast"
+    return slot_words(after)
+
+
+def abilities_in_fight(cooldowns_before):
+    """{'W': 'used in the fight (...)', 'Flash': 'ready and NOT used', ...} from the -5s / -1s readings."""
+    before, after = cooldowns_before.get("-5s", {}), cooldowns_before.get("-1s", {})
+    return {slot: slot_story(before.get(slot), value) for slot, value in after.items()}
+
+
+def coach_input(report, abilities=None):
+    """The facts to send: who the student is (with what their abilities do, if given) and every moment,
+    without video bookkeeping."""
     moments = []
     for key, kind in MOMENTS.items():
         for m in report.get(key, []):
             facts = {k: v for k, v in m.items() if k not in VIDEO_ONLY}
-            if "cooldowns_before" in facts:  # numbers were misread as "available" in the first run
-                facts["cooldowns_before"] = {when: {slot: slot_words(v) for slot, v in slots.items()}
-                                             for when, slots in facts["cooldowns_before"].items()}
+            if "cooldowns_before" in facts:
+                facts["abilities_in_fight"] = abilities_in_fight(facts.pop("cooldowns_before"))
             # the moment type wins over an objective's own "kind" (baron, dragon, ...), which is also in "what"
             moments.append({**facts, "kind": kind, "game_time": m.get("game_time", m.get("from"))})
-    return {"player": report["player"], "moments": moments}
+    player = {**report["player"], "abilities": abilities} if abilities else report["player"]
+    return {"player": player, "moments": moments}
 
 
 def coach(report):
     """{'moments': [...], 'patterns': [...]} from the LLM, or {'raw': text} if the answer wasn't valid JSON."""
-    text = complete(SYSTEM, json.dumps(coach_input(report)))
+    try:
+        known = ddragon.abilities(report["player"]["champion"])
+    except requests.RequestException:
+        known = None  # offline: coach without the ability descriptions rather than not at all
+    text = complete(SYSTEM, json.dumps(coach_input(report, known)))
     found = re.search(r"\{.*\}", text, re.S)  # models sometimes wrap the JSON in ``` fences or add a sentence
     try:
         return json.loads(found.group(0))

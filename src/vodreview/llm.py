@@ -10,6 +10,8 @@ import os
 from dotenv import load_dotenv
 
 DEFAULT_ANTHROPIC_MODEL = "claude-opus-5-5"
+TIMEOUT_S = 180  # give up on a request after 3 minutes instead of waiting forever (free models can be slow)
+TIMED_OUT = "the model didn't answer within 3 minutes: try again later, or pick a faster model in .env"
 
 
 def complete(system, user):
@@ -27,17 +29,25 @@ def complete(system, user):
 
 def _anthropic(system, user, model):
     import anthropic
-    response = anthropic.Anthropic().messages.create(
-        model=model, max_tokens=16000, system=system,
-        messages=[{"role": "user", "content": user}])
+    try:
+        response = anthropic.Anthropic(timeout=TIMEOUT_S, max_retries=0).messages.create(
+            model=model, max_tokens=16000, system=system,
+            messages=[{"role": "user", "content": user}])
+    except anthropic.APITimeoutError:
+        raise RuntimeError(TIMED_OUT) from None
     if response.stop_reason == "refusal":
         raise RuntimeError("the model declined to answer")
     return "".join(b.text for b in response.content if b.type == "text")
 
 
 def _openai(system, user, model):
-    from openai import OpenAI
-    client = OpenAI(api_key=os.environ.get("LLM_API_KEY"), base_url=os.environ.get("LLM_BASE_URL"))
-    response = client.chat.completions.create(
-        model=model, messages=[{"role": "system", "content": system}, {"role": "user", "content": user}])
+    from openai import APITimeoutError, OpenAI
+    # max_retries=0: the SDK would otherwise retry a timed-out request twice, tripling the wait
+    client = OpenAI(api_key=os.environ.get("LLM_API_KEY"), base_url=os.environ.get("LLM_BASE_URL"),
+                    timeout=TIMEOUT_S, max_retries=0)
+    try:
+        response = client.chat.completions.create(
+            model=model, messages=[{"role": "system", "content": system}, {"role": "user", "content": user}])
+    except APITimeoutError:
+        raise RuntimeError(TIMED_OUT) from None
     return response.choices[0].message.content

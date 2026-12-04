@@ -1,12 +1,11 @@
 import { Badge, Group, List, Paper, Table, Title } from '@mantine/core'
-import { CoachNote } from './Coaching.jsx'
 
 // one ability slot as read from the HUD: seconds left, or a state
 const SLOT_STATES = { ready: '✓ ready', cc: '⛔ CC', unavailable: '–' }
 const slotText = (v) => (typeof v === 'number' ? `${v}s` : SLOT_STATES[v] ?? v)
 
 // One death: who killed you, you vs your lane opponent, your HP before. The rest is in <Situation>.
-function DeathPanel({ death, coach }) {
+function DeathPanel({ death }) {
   if (!death) return null
   const you = death.situation.you
   const opp = death.lane_opponent
@@ -52,7 +51,6 @@ function DeathPanel({ death, coach }) {
       )}
       <Title order={6} mt="md" c="dimmed">Your HP before</Title>
       <List size="sm">{death.your_hp_before.map((h, i) => <List.Item key={i}>{h}</List.Item>)}</List>
-      <CoachNote text={coach} />
     </Paper>
   )
 }

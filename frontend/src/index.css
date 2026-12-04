@@ -1,18 +1,38 @@
 /* colours, fonts and panels come from Mantine's dark theme (main.jsx); this file is layout + the timeline */
 
-/* page layout: three columns, empty | video (up to 1400px) | death panel, so the video sits in the middle */
+/* page layout: three columns, coach | video (up to 1400px) | moment cards, so the video sits in the middle */
 main { padding: 16px; }
 .review { display: grid; grid-template-columns: minmax(260px, 1fr) minmax(0, 1400px) minmax(260px, 1fr); gap: 16px; align-items: start; }
-.review > .center { grid-column: 2; }
-/* smaller screens: no empty left column, the video takes the space instead */
+.review > .coach-col { grid-column: 1; grid-row: 1; position: sticky; top: 16px; } /* stays in view while scrolling */
+.review > .center { grid-column: 2; grid-row: 1; }
+.review > .side { grid-column: 3; grid-row: 1; }
+/* smaller screens: video | cards, with the coach under the video */
 @media (max-width: 1500px) {
   .review { grid-template-columns: minmax(0, 1fr) 300px; }
-  .review > .center { grid-column: 1; }
+  .review > .center { grid-column: 1; grid-row: 1; }
+  .review > .side { grid-column: 2; grid-row: 1 / span 2; }
+  .review > .coach-col { grid-column: 1; grid-row: 2; position: static; }
 }
 .side { display: flex; flex-direction: column; gap: 12px; } /* the right column: death card, spike card, ... */
 /* moment cards: a coloured stripe on the left edge per kind (set with --accent on the card) */
 .moment { border-left: 4px solid var(--accent); }
 video { width: 100%; background: #000; }
+
+/* over the video: the coach window (top left) and the fullscreen button (top right) */
+.player { position: relative; }
+.fullscreen-btn { position: absolute; top: 10px; right: 10px; z-index: 3; width: 32px; height: 32px; padding: 0;
+                  font-size: 18px; line-height: 30px; color: #fff; background: rgba(0, 0, 0, 0.55);
+                  border: 1px solid #555; border-radius: 4px; cursor: pointer; }
+.coach-window { position: absolute; top: 10px; left: 10px; z-index: 3; max-width: 340px; padding: 8px 12px;
+                background: rgba(20, 21, 23, 0.88); border: 1px solid #555; border-left: 4px solid #e8b14a;
+                border-radius: 6px; font-size: 14px; color: #eee; }
+.coach-window.tab { padding: 4px 10px; cursor: pointer; }
+.coach-head { display: flex; justify-content: space-between; align-items: center; font-weight: 600; color: #e8b14a; }
+.coach-head button, .coach-link { padding: 0; border: none; background: none; color: #aaa; cursor: pointer; font-size: 13px; }
+.coach-head button { font-size: 18px; line-height: 1; }
+.coach-tip { margin-top: 4px; font-size: 15px; }
+.coach-why { margin-top: 6px; color: #ccc; font-size: 13px; }
+.coach-link { margin-top: 4px; }
 
 /* fullscreen: the video fills the screen except a strip at the bottom for the timeline */
 .player:fullscreen { display: flex; flex-direction: column; justify-content: center; padding: 0 16px 16px; background: #000; }
