@@ -10,7 +10,16 @@ import SpikePanel from './SpikePanel.jsx'
 import TowerPanel from './TowerPanel.jsx'
 import Timeline from './Timeline.jsx'
 
-const LEAD_S = 15 // jump this far before a death, to watch the lead-up
+// `npm run build:demo` makes a page with no Python server behind it: the report and video are plain
+// files next to it (uploaded to /demo/). The normal build talks to `python -m vodreview serve`.
+const DEMO = import.meta.env.MODE === 'demo'
+const urls = {
+  reports: DEMO ? '/demo/reports.json' : '/api/reports',
+  report: (id) => (DEMO ? `/demo/${id}.json` : `/api/reports/${id}`),
+  video: (id) => (DEMO ? `/demo/${id}.mp4` : `/api/reports/${id}/video`),
+}
+
+const LEAD_S = 15// jump this far before a death, to watch the lead-up
 const WINDOW_BEFORE_S = 30, WINDOW_AFTER_S = 15 // a marker is "active" from 30 s before to 15 s after it
 
 // the marker being reviewed (or undefined): the playhead is inside its window,
@@ -34,7 +43,7 @@ function App() {
 
   // on page load: which games have been analysed?
   useEffect(() => {
-    fetch('/api/reports')
+    fetch(urls.reports)
       .then((r) => r.json())
       .then((ids) => {
         setMatchIds(ids)
@@ -45,7 +54,7 @@ function App() {
   // whenever the chosen game changes: load its report
   useEffect(() => {
     if (!matchId) return
-    fetch(`/api/reports/${matchId}`).then((r) => r.json()).then(setReport)
+    fetch(urls.report(matchId)).then((r) => r.json()).then(setReport)
   }, [matchId])
 
   const seek = (s) => {
@@ -96,7 +105,7 @@ function App() {
           <div className="player" ref={player}>
             <video
               ref={video}
-              src={`/api/reports/${matchId}/video`}
+              src={urls.video(matchId)}
               controls
               controlsList="nofullscreen" // its fullscreen would hide the timeline: the ⛶ button below instead
               onDoubleClick={toggleFullscreen}
