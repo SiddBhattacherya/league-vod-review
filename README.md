@@ -6,20 +6,20 @@ the game looked like at each of those moments, and asks an LLM for coaching on t
 
 ![Reviewing a game: coach tip over the video, timeline, gold chart, and the facts for the current moment](media/demo.gif)
 
-## What you get
+## Features
 
 - **A timeline under the video** with your deaths, your kills, objectives and towers. Click a marker to
   jump to 15 seconds before it.
-- **The facts for each key moment** next to the video:
+- **Key moment summaries** next to the video:
   - for a death: who killed you, your abilities and summoners 5 s and 1 s before (ready, on cooldown, or
     crowd-controlled, read from the HUD), and your HP over the 20 s before
   - for a lost tower or an objective: who took it, and how far your teammates were from it a minute or two
     before
   - for everything: where all 10 players were, how long each enemy had been missing from your minimap,
     who had just died, and the gold difference
-- **A gold chart** of your team's lead over the game, with red bands where an enemy earned far more than
+- **Gold chart** of your team's lead over the game, with red bands where an enemy earned far more than
   the rest of the lobby, and what that gold came from (kills, towers, plates, farm).
-- **A coach**: a short tip over the video at each key moment, and the patterns that cost you the most
+- **AI coach**: a short tip over the video at each key moment, and the patterns that cost you the most
   across the game. It works with any OpenAI-compatible API (including OpenRouter's free models) or
   Anthropic's.
 
