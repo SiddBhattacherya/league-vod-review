@@ -1,11 +1,14 @@
+
+
+
+
 # League VOD Review Assistant
 
 A local web app for reviewing your own League of Legends games. You give it a recording of the game and
 the match ID. It marks your deaths, lost towers, objectives and enemy gold spikes on the video, shows what
 the game looked like at each of those moments, and asks an LLM for coaching on them.
 
-<!-- demo video goes here: on github.com, edit this file and drag media/demo.mp4 onto this line.
-     GitHub uploads it and puts a link here that plays as a video. -->
+https://github.com/user-attachments/assets/936395a4-377d-4bb2-81a4-a170dcdd0207
 
 ![Reviewing a game: coach tip over the video, timeline, and the facts for the current moment](media/review.png)
 
