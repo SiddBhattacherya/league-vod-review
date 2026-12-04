@@ -4,7 +4,10 @@ A local web app for reviewing your own League of Legends games. You give it a re
 the match ID. It marks your deaths, lost towers, objectives and enemy gold spikes on the video, shows what
 the game looked like at each of those moments, and asks an LLM for coaching on them.
 
-![Reviewing a game: coach tip over the video, timeline, gold chart, and the facts for the current moment](media/demo.gif)
+<!-- demo video goes here: on github.com, edit this file and drag media/demo.mp4 onto this line.
+     GitHub uploads it and puts a link here that plays as a video. -->
+
+![Reviewing a game: coach tip over the video, timeline, and the facts for the current moment](media/review.png)
 
 ## Features
 
@@ -22,8 +25,6 @@ the game looked like at each of those moments, and asks an LLM for coaching on t
 - **AI Coach**: a short tip over the video at each key moment, and the patterns that cost you the most
   across the game. It works with any OpenAI-compatible API (including OpenRouter's free models) or
   Anthropic's.
-
-![A death: the coach's tip, and the abilities and HP readings it's based on](media/review.png)
 
 ![A split push: Master Yi takes a tower alone while both teams fight mid](media/split-push.png)
 
