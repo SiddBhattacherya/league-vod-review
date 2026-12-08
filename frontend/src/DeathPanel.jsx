@@ -1,56 +1,47 @@
-import { Badge, Group, List, Paper, Table, Title } from '@mantine/core'
+import { Paper, Stack, Text, Title } from '@mantine/core'
+import { itemIcon, portrait } from './ddragon.js'
+import { championName } from './names.js'
+import RiftMap from './RiftMap.jsx'
 
-// one ability slot as read from the HUD: seconds left, or a state
-const SLOT_STATES = { ready: '✓ ready', cc: '⛔ CC', unavailable: '–' }
-const slotText = (v) => (typeof v === 'number' ? `${v}s` : SLOT_STATES[v] ?? v)
+// one player: portrait (ringed in their team colour, name on hover), then level, items' worth and gold on one line
+// and their items under it (two lines, so up to 7 items fit the sidebar)
+export function Loadout({ loadout: l, version, color, label }) {
+  return (
+    <div className="loadout">
+      <img className="portrait" src={portrait(version, l.champion)} title={label} alt={label} style={{ borderColor: color }} />
+      <div>
+        <Text size="sm">
+          {label} · lvl {l.level} · {l.items_worth.toLocaleString()} in items · {l.total_gold.toLocaleString()} gold
+        </Text>
+        <div className="items">
+          {l.items.map((id, j) => <img key={j} src={itemIcon(version, id)} alt="" />)}
+        </div>
+      </div>
+    </div>
+  )
+}
 
-// One death: who killed you, you vs your lane opponent, your HP before. The rest is in <Situation>.
-function DeathPanel({ death }) {
+// One death: who was in on it (killer + assists, from Riot) and everyone's items, level and gold then:
+// you first in blue, a gap, then the enemies in red; then where everyone was when you died.
+function DeathPanel({ death, me, ddragonVersion }) {
   if (!death) return null
-  const you = death.situation.you
-  const opp = death.lane_opponent
+  const enemies = [death.killer, ...death.assists].filter(Boolean)
+  const [you, ...them] = death.loadouts ?? []
   return (
     <Paper p="md" className="moment" style={{ '--accent': 'var(--mantine-color-red-7)' }}>
-      <Title order={4}>{death.game_time}: killed by {death.killer ?? 'minion/tower'}</Title>
-      <Group gap="xs" my="xs">
-        {death.assists.length
-          ? death.assists.map((a) => <Badge key={a} color="red" variant="light">{a}</Badge>)
-          : <Badge color="red" variant="light">solo kill</Badge>}
-      </Group>
-      <Table>
-        <Table.Thead>
-          <Table.Tr><Table.Th /><Table.Th>Level</Table.Th><Table.Th>Gold</Table.Th></Table.Tr>
-        </Table.Thead>
-        <Table.Tbody>
-          <Table.Tr><Table.Td>You</Table.Td><Table.Td>{you.level}</Table.Td><Table.Td>{you.total_gold}</Table.Td></Table.Tr>
-          <Table.Tr><Table.Td>{opp.champion}</Table.Td><Table.Td>{opp.level}</Table.Td><Table.Td>{opp.total_gold}</Table.Td></Table.Tr>
-        </Table.Tbody>
-      </Table>
-      {death.cooldowns_before && (
-        <>
-          <Title order={6} mt="md" c="dimmed">Abilities before death</Title>
-          <Table>
-            <Table.Thead>
-              <Table.Tr>
-                <Table.Th />
-                {Object.keys(death.cooldowns_before).map((when) => <Table.Th key={when}>{when}</Table.Th>)}
-              </Table.Tr>
-            </Table.Thead>
-            <Table.Tbody>
-              {Object.keys(Object.values(death.cooldowns_before)[0]).map((slot) => (
-                <Table.Tr key={slot}>
-                  <Table.Td>{slot}</Table.Td>
-                  {Object.entries(death.cooldowns_before).map(([when, slots]) => (
-                    <Table.Td key={when}>{slotText(slots[slot])}</Table.Td>
-                  ))}
-                </Table.Tr>
-              ))}
-            </Table.Tbody>
-          </Table>
-        </>
+      <Title order={4}>{death.game_time}: killed by {death.killer ? championName(death.killer) : 'minion/tower'}</Title>
+      {enemies.length > 0 && <Text fw={600} size="lg" mt={4}>1v{enemies.length}: {enemies.map(championName).join(', ')}</Text>}
+      {you && (
+        <Stack gap={6} mt="xs">
+          <Loadout loadout={you} version={ddragonVersion} color="var(--mantine-color-blue-5)" label="You" />
+          <div className="loadout-gap" />
+          {them.map((l) => (
+            <Loadout key={l.champion} loadout={l} version={ddragonVersion} color="var(--mantine-color-red-6)"
+                     label={championName(l.champion)} />
+          ))}
+        </Stack>
       )}
-      <Title order={6} mt="md" c="dimmed">Your HP before</Title>
-      <List size="sm">{death.your_hp_before.map((h, i) => <List.Item key={i}>{h}</List.Item>)}</List>
+      <RiftMap s={death.situation} me={me} version={ddragonVersion} />
     </Paper>
   )
 }
