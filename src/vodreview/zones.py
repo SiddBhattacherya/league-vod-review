@@ -17,11 +17,16 @@ def zone(x, y):
     return "jungle"      # everything else, river included
 
 
-def zones_at(match, timeline, game_s):
-    """{champion: zone} for all 10 players, from the per-minute snapshot nearest to game_s."""
+def positions_at(match, timeline, game_s):
+    """{champion: (x, y)} for all 10 players, from the per-minute snapshot nearest to game_s."""
     frame = min(timeline["info"]["frames"], key=lambda f: abs(f["timestamp"] / 1000 - game_s))
     out = {}
     for p in match["info"]["participants"]:
         pos = frame["participantFrames"][str(p["participantId"])]["position"]
-        out[p["championName"]] = zone(pos["x"], pos["y"])
+        out[p["championName"]] = (pos["x"], pos["y"])
     return out
+
+
+def zones_at(match, timeline, game_s):
+    """{champion: zone} for all 10 players, from the per-minute snapshot nearest to game_s."""
+    return {c: zone(*xy) for c, xy in positions_at(match, timeline, game_s).items()}

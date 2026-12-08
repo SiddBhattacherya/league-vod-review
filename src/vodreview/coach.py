@@ -7,6 +7,7 @@ import requests
 
 from vodreview import ddragon
 from vodreview.llm import complete
+from vodreview.summary import summary
 
 SYSTEM = """You are a League of Legends coach reviewing one of your student's games from facts only (no video).
 You get the student's champion, role, side, result, summoner spells and what each of their abilities does
@@ -37,11 +38,16 @@ For each moment, write a tip: what the student should do in that situation, as a
 (e.g. "Flash or Q away when Camille commits; you had both."). Then 1-3 sentences of coaching: what most likely
 went wrong (or right) for the student and why. Focus on the student's own decisions. Use only what the facts support, and say so when
 they aren't enough. Skip moments with nothing useful to say.
-Then give the 2-4 patterns across the game that matter most for the student to improve.
+You also get summary: counts computed from the game (deaths per phase, which summoners/R were ready at each
+death, team gold lead at 10/15/20 min, enemy objectives the student was near, the deaths that cost the most
+gold in the 90 s after). Trust its numbers; don't count moments yourself.
+Then give 1-2 things for the student to focus on next game: a habit to change that shows up in 2+ moments, as an
+instruction, 15 words max. Cite those moments as "<kind> <game_time>" (e.g. "death 11:51"). No generic advice
+that would fit any game.
 
 Answer with JSON only, no other text:
 {"moments": [{"kind": "death|tower|objective|spike", "game_time": "<as given>", "tip": "...", "coaching": "..."}],
- "patterns": ["...", "..."]}"""
+ "focus": [{"text": "...", "moments": ["death 11:51", "death 41:32"]}]}"""
 
 MOMENTS = {"deaths": "death", "towers_lost": "tower", "objective_moments": "objective", "enemy_gold_spikes": "spike"}
 VIDEO_ONLY = {"video_s", "video_end_s", "start_s", "end_s"}  # bookkeeping for the player, not facts for the coach
@@ -88,21 +94,35 @@ def coach_input(report, abilities=None):
             facts = {k: v for k, v in m.items() if k not in VIDEO_ONLY}
             if "cooldowns_before" in facts:
                 facts["abilities_in_fight"] = abilities_in_fight(facts.pop("cooldowns_before"))
+            for key in ("situation", "before"):  # map coordinates are for drawing the map; the coach gets zones
+                if key in facts:
+                    facts[key] = {k: v for k, v in facts[key].items() if k != "map_positions"}
             # the moment type wins over an objective's own "kind" (baron, dragon, ...), which is also in "what"
             moments.append({**facts, "kind": kind, "game_time": m.get("game_time", m.get("from"))})
     player = {**report["player"], "abilities": abilities} if abilities else report["player"]
-    return {"player": player, "moments": moments}
+    return {"player": player, "summary": summary(report), "moments": moments}
+
+
+def checked_focus(focus, moments):
+    """Focus items with only the moments that exist (a model can make up a time); items left citing none are dropped."""
+    real = {f"{m['kind']} {m['game_time']}" for m in moments}
+    kept = [{**f, "moments": [c for c in f.get("moments", []) if c in real]} for f in focus]
+    return [f for f in kept if f["moments"]]
 
 
 def coach(report):
-    """{'moments': [...], 'patterns': [...]} from the LLM, or {'raw': text} if the answer wasn't valid JSON."""
+    """{'moments': [...], 'focus': [...]} from the LLM, or {'raw': text} if the answer wasn't valid JSON."""
     try:
         known = ddragon.abilities(report["player"]["champion"])
     except requests.RequestException:
         known = None  # offline: coach without the ability descriptions rather than not at all
-    text = complete(SYSTEM, json.dumps(coach_input(report, known)))
+    sent = coach_input(report, known)
+    text = complete(SYSTEM, json.dumps(sent))
     found = re.search(r"\{.*\}", text, re.S)  # models sometimes wrap the JSON in ``` fences or add a sentence
     try:
-        return json.loads(found.group(0))
+        answer = json.loads(found.group(0))
     except (AttributeError, json.JSONDecodeError):
         return {"raw": text}
+    if "focus" in answer:
+        answer["focus"] = checked_focus(answer["focus"], sent["moments"])
+    return answer

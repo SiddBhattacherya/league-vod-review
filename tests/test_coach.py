@@ -14,9 +14,10 @@ REPORT = {
             "cooldowns_before": {"-5s": {"W": 16.0, "R": "ready", "Ignite": 179.0, "Flash": "ready"},
                                  "-1s": {"W": 12.0, "R": 92.0, "Ignite": 175.0, "Flash": "ready"}}}],
     "towers_lost": [{"game_time": "26:15", "structure": "bot inner tower", "video_s": 1562.0}],
-    "objective_moments": [{"game_time": "44:08", "kind": "baron", "video_s": 2634.7}],
+    "objective_moments": [{"game_time": "44:08", "kind": "baron", "ours": False, "video_s": 2634.7}],
     "enemy_gold_spikes": [{"from": "25:00", "to": "27:00", "start_s": 1500.0, "end_s": 1620.0, "video_s": 1487.0}],
     "minimap": {"MasterYi": [[1575.0, 13500, 5900]]},
+    "objectives": [], "kills": [], "gold_lead": [{"game_s": 0, "lead": 0}],  # enough for a summary
 }
 
 
@@ -25,13 +26,21 @@ def test_coach_input():
     assert [m["kind"] for m in sent["moments"]] == ["death", "tower", "objective", "spike"]
     assert sent["moments"][3]["game_time"] == "25:00"  # spikes use their start as the time
     assert all("video_s" not in m and "start_s" not in m for m in sent["moments"])
-    assert set(sent) == {"player", "moments"}  # no video path, no minimap track
+    assert set(sent) == {"player", "summary", "moments"}  # no video path, no minimap track
 
 
 def test_coach_reads_fenced_json(monkeypatch):
     answer = 'Here you go:\n```json\n{"moments": [{"kind": "death", "game_time": "11:51", "coaching": "x"}], "patterns": ["y"]}\n```'
     monkeypatch.setattr(coach_module, "complete", lambda system, user: answer)
     assert coach(REPORT) == {"moments": [{"kind": "death", "game_time": "11:51", "coaching": "x"}], "patterns": ["y"]}
+
+
+def test_coach_drops_made_up_moments(monkeypatch):
+    answer = json.dumps({"moments": [], "focus": [
+        {"text": "Flash when focused", "moments": ["death 11:51", "death 12:00"]},  # no death at 12:00
+        {"text": "Ward more", "moments": ["death 50:00"]}]})  # cites nothing real: dropped
+    monkeypatch.setattr(coach_module, "complete", lambda system, user: answer)
+    assert coach(REPORT)["focus"] == [{"text": "Flash when focused", "moments": ["death 11:51"]}]
 
 
 def test_coach_keeps_non_json_answers(monkeypatch):

@@ -4,7 +4,7 @@ the minimap track (minimap.track) where a champion was seen close to the moment.
 from bisect import bisect_right
 
 from vodreview.timeline import Event
-from vodreview.zones import zone, zones_at
+from vodreview.zones import positions_at, zone
 
 BEFORE_S, AFTER_S = 60, 15  # events this long before / after a moment count as nearby
 BASE_MIN = 5  # in base at each of the last 5 per-minute snapshots: likely AFK (deaths + shopping rarely last that long)
@@ -75,13 +75,14 @@ def situation(match, timeline, events, me, game_s, skip=None, seen=None):
     players = match["info"]["participants"]
     mine = {p["championName"] for p in players if p["teamId"] == me["teamId"]}
     seen = seen or {}
-    zones = zones_at(match, timeline, game_s)  # Riot's nearest minute...
+    positions = positions_at(match, timeline, game_s)  # Riot's nearest minute...
     on_minimap = []
-    for champ in zones:
+    for champ in positions:
         pos = seen_near(seen, champ, game_s)
         if pos:  # ...replaced by the minimap where the champion was seen within a few seconds
-            zones[champ] = zone(*pos)
+            positions[champ] = pos
             on_minimap.append(champ)
+    zones = {c: zone(*xy) for c, xy in positions.items()}
     you = snapshot(timeline, me["participantId"], game_s)
     ours, theirs = team_gold(match, timeline, me, game_s)
     nearby = [e for e in events if e is not skip and -BEFORE_S <= e.time_s - game_s <= AFTER_S]
@@ -90,6 +91,7 @@ def situation(match, timeline, events, me, game_s, skip=None, seen=None):
         "your_team_positions": {c: z for c, z in zones.items() if c in mine},
         "enemy_positions": {c: z for c, z in zones.items() if c not in mine},
         "positions_from_minimap": on_minimap,  # the rest are from Riot's nearest minute
+        "map_positions": {c: [round(x), round(y)] for c, (x, y) in positions.items()},  # for the map in the UI
         # seconds since each enemy was last on your minimap (0 = visible now, None = not seen yet); only with a track
         "enemy_last_seen_s": {c: last_seen(seen, c, game_s) for c in zones if c not in mine} if seen else {},
         "in_base_5_min": stayed_in_base(match, timeline, game_s),

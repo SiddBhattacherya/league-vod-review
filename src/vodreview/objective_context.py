@@ -7,6 +7,7 @@ from vodreview.timeline import Event
 
 MOVE_SPEED = 380  # units per second, a typical champion with boots: for a rough travel time
 LOOKBACK_MIN = (2, 1)  # how many minutes before the objective to check positions
+BEFORE_S = 30  # where everyone was this long before the take: when you'd decide whether to contest
 
 
 def dragon_count(events, me, game_s):
@@ -53,4 +54,5 @@ def objective_context(match, timeline, events, me, obj: Event, seen=None):
     }
     if not ours:  # could your team have been there?
         context["your_team_distance"] = distance_before(match, timeline, me, obj.position, obj.time_s, seen)
+        context["before"] = situation(match, timeline, events, me, obj.time_s - BEFORE_S, seen=seen)
     return context

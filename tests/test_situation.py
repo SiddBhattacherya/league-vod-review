@@ -29,6 +29,7 @@ def test_situation_uses_the_minimap(game2):
     seen = {"MasterYi": [(1575.0, 1000, 13500)]}  # pretend the minimap showed Yi top, not where Riot's minute says
     s = situation(match, timeline, events(match, timeline), me, 26 * 60 + 15, seen=seen)
     assert s["enemy_positions"]["MasterYi"] == "top" and s["positions_from_minimap"] == ["MasterYi"]
+    assert s["map_positions"]["MasterYi"] == [1000, 13500]  # the minimap's coordinates, for the map in the UI
     assert s["enemy_last_seen_s"]["MasterYi"] == 0 and s["enemy_last_seen_s"]["Camille"] is None
     without = situation(match, timeline, events(match, timeline), me, 26 * 60 + 15)
     assert without["enemy_positions"]["MasterYi"] == "bot" and without["enemy_last_seen_s"] == {}

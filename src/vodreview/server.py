@@ -6,9 +6,14 @@ from fastapi import FastAPI, HTTPException
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 
+from vodreview.items import ddragon_version, item_prices, loadout
 from vodreview.report import REPORT_DIR
+from vodreview.riot import get_match, get_timeline
+from vodreview.summary import seconds, summary
 
 FRONTEND_DIST = Path(__file__).resolve().parents[2] / "frontend" / "dist"  # made by `npm run build`
+
+LOST_KINDS = ("dragon", "baron", "herald")  # enemy objectives that get a "Lost ..." card
 
 app = FastAPI()
 
@@ -27,7 +32,25 @@ def list_reports():
 
 @app.get("/api/reports/{match_id}")
 def get_report(match_id: str):
-    return load_report(match_id)
+    report = load_report(match_id)
+    report["summary"] = summary(report)  # worked out on every load, so it follows the code without re-analysing
+    # items, level and gold at each death, for you and everyone credited with the kill (from the cached Riot files)
+    match, timeline = get_match(match_id), get_timeline(match_id)
+    report["ddragon_version"] = version = ddragon_version(match)
+    prices = item_prices(version)
+    for d in report["deaths"]:
+        t = seconds(d["game_time"])
+        fighters = [report["player"]["champion"], *[c for c in [d["killer"], *d["assists"]] if c]]
+        d["loadouts"] = [loadout(match, timeline, c, t, prices) for c in fighters]
+    # and for all 10 players at each objective the enemy took, your team first: should you have fought for it?
+    players = match["info"]["participants"]
+    my_team = next(p["teamId"] for p in players if p["championName"] == report["player"]["champion"])
+    for o in report.get("objective_moments", []):
+        if not o["ours"] and o["kind"] in LOST_KINDS:
+            t = seconds(o["game_time"])
+            o["loadouts"] = [{**loadout(match, timeline, p["championName"], t, prices), "ours": p["teamId"] == my_team}
+                             for p in sorted(players, key=lambda p: p["teamId"] != my_team)]
+    return report
 
 
 @app.get("/api/reports/{match_id}/video")
