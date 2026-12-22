@@ -2,11 +2,10 @@
 is a damage spin and his W the defensive one) and item prices. Each file is downloaded once, cached in data/ddragon/."""
 import json
 import re
-from pathlib import Path
-
 import requests
 
-CACHE_DIR = Path(__file__).resolve().parents[3] / "data" / "ddragon"
+from vodreview.settings import settings
+
 BASE = "https://ddragon.leagueoflegends.com"
 MAX_CHARS = 300  # per ability: enough to say what it does
 
@@ -29,11 +28,12 @@ def parse_abilities(champion_json, champion):
 
 def cached(name, url):
     """A Data Dragon JSON file, downloaded from url() the first time and read from data/ddragon/ after that."""
-    path = CACHE_DIR / name
+    cache = settings().data_dir / "ddragon"
+    path = cache / name
     if not path.exists():
         r = requests.get(url(), timeout=20)
         r.raise_for_status()
-        CACHE_DIR.mkdir(parents=True, exist_ok=True)
+        cache.mkdir(parents=True, exist_ok=True)
         path.write_text(r.text, encoding="utf-8")
     return json.loads(path.read_text(encoding="utf-8"))
 

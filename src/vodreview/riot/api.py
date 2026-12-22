@@ -1,19 +1,16 @@
 """Fetch a match and its timeline from the Riot API (Match-V5), cached as JSON in data/riot/."""
 import json
-import os
 import time
-from pathlib import Path
 
 import requests
-from dotenv import load_dotenv
 
-CACHE_DIR = Path(__file__).resolve().parents[3] / "data" / "riot"
+from vodreview.settings import settings
+
 ROUTING = {"NA1": "americas"}  # platform (match ID prefix) -> regional API host
 
 
 def _get(url):
-    load_dotenv()
-    key = os.environ.get("RIOT_API_KEY")
+    key = settings().riot_api_key
     if not key:
         raise RuntimeError("RIOT_API_KEY missing: add it to .env")
     headers = {"X-Riot-Token": key, "User-Agent": "vodreview"}
@@ -30,11 +27,12 @@ def _get(url):
 
 
 def _cached(match_id, kind, url):
-    path = CACHE_DIR / f"{match_id}_{kind}.json"
+    cache = settings().data_dir / "riot"
+    path = cache / f"{match_id}_{kind}.json"
     if path.exists():
         return json.loads(path.read_text())
     data = _get(url)
-    CACHE_DIR.mkdir(parents=True, exist_ok=True)
+    cache.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(data))
     return data
 

@@ -1,12 +1,10 @@
 """Command line: python -m vodreview analyze <video> <match_id> | coach <match_id> | serve"""
 import argparse
-import json
-import os
 from pathlib import Path
 
-from dotenv import load_dotenv
-
-from vodreview.report.build import REPORT_DIR, analyze
+from vodreview import storage
+from vodreview.report.build import analyze
+from vodreview.settings import settings
 
 
 def main():
@@ -22,34 +20,29 @@ def main():
 
     if args.command == "coach":
         from vodreview.coach.coach import coach
-        path = REPORT_DIR / f"{args.match_id}.json"
-        if not path.exists():
+        if not storage.has_report(args.match_id):
             parser.error(f"no report for {args.match_id}: run `analyze` first")
-        report = json.loads(path.read_text())
+        report = storage.load_report(args.match_id)
         print("asking the model, this usually takes 1-2 minutes...", flush=True)
         report["coaching"] = coach(report)
-        path.write_text(json.dumps(report, indent=1))
+        path = storage.save_report(args.match_id, report)
         n = len(report["coaching"].get("moments", []))
         print(f"coaching for {n} moments -> {path}" if n else f"model answer wasn't JSON, saved as raw text -> {path}")
         return
 
     if args.command == "serve":
         import uvicorn
-        from vodreview.api.app import FRONTEND_DIST
-        if not FRONTEND_DIST.exists():
+        if not settings().frontend_dist.exists():
             print("frontend not built yet: run `npm run build` in frontend/ (API only for now)")
         print("review UI: http://localhost:8000")
         uvicorn.run("vodreview.api.app:app", host="127.0.0.1", port=8000)
         return
 
-    load_dotenv()
-    riot_id = os.environ.get("RIOT_ID")
+    riot_id = settings().riot_id
     if not riot_id:
         parser.error("RIOT_ID missing: add RIOT_ID=Name#TAG to .env")
     report = analyze(args.video, args.match_id, riot_id)
 
-    REPORT_DIR.mkdir(parents=True, exist_ok=True)
-    out = REPORT_DIR / f"{args.match_id}.json"
-    out.write_text(json.dumps(report, indent=1))
+    out = storage.save_report(args.match_id, report)
     print(f"{len(report['deaths'])} deaths -> {out}")
 

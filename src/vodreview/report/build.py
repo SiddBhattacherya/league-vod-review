@@ -1,6 +1,4 @@
 """Your deaths in a recording, each with its context and video time: built by `analyze`, read by the UI."""
-from pathlib import Path
-
 from vodreview.context.deaths import cooldowns_before, death_context, hp_before
 from vodreview.context.economy import gold_spikes
 from vodreview.context.objectives import objective_context
@@ -11,7 +9,6 @@ from vodreview.riot.timeline import deaths, events, find_player
 from vodreview.video.minimap import track
 from vodreview.video.sync import measure
 
-REPORT_DIR = Path(__file__).resolve().parents[3] / "data" / "reports"
 # Riot's summoner spell ids (match participants' summoner1Id = the D key, summoner2Id = F)
 SUMMONER_SPELLS = {1: "Cleanse", 3: "Exhaust", 4: "Flash", 6: "Ghost", 7: "Heal", 11: "Smite",
                    12: "Teleport", 14: "Ignite", 21: "Barrier", 32: "Mark"}

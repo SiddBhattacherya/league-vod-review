@@ -10,7 +10,7 @@ dependencies = [
     "opencv-python",
     "numpy",
     "requests",
-    "python-dotenv",
+    "pydantic-settings",
     "anthropic",
     "openai",
     "fastapi",
