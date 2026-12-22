@@ -9,7 +9,6 @@ requires-python = ">=3.12"
 dependencies = [
     "opencv-python",
     "numpy",
-    "matplotlib",
     "requests",
     "python-dotenv",
     "anthropic",
@@ -25,7 +24,7 @@ dev = ["pytest"]
 where = ["src"]
 
 [tool.setuptools.package-data]
-vodreview = ["templates/*/*.png"]
+vodreview = ["video/templates/*/*.png"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

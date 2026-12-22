@@ -65,7 +65,7 @@ Python 3.12+ and Node.js.
 ```
 pip install -e ".[dev]"
 cd frontend && npm install && npm run build && cd ..
-python scripts/download_icons.py   # objective icons for the timeline (Riot art, not committed)
+python tools/download_icons.py   # objective icons for the timeline (Riot art, not committed)
 ```
 
 Create a `.env` file in the repo root (it's gitignored):

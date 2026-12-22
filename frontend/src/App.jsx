@@ -1,24 +1,16 @@
 import { AppShell, Button, Chip, Group, Paper, ScrollArea, Select, Stack, Text, Title } from '@mantine/core'
 import { useHotkeys } from '@mantine/hooks'
 import { useEffect, useRef, useState } from 'react'
-import CoachWindow from './CoachWindow.jsx'
-import FocusCard from './Coaching.jsx'
-import DeathPanel from './DeathPanel.jsx'
-import GoldChart from './GoldChart.jsx'
-import LostObjectivePanel from './LostObjectivePanel.jsx'
-import Summary from './Summary.jsx'
-import { isLost } from './moments.js'
-import { championName } from './names.js'
-import Timeline from './Timeline.jsx'
-
-// `npm run build:demo` makes a page with no Python server behind it: the report and video are plain
-// files next to it (uploaded to /demo/). The normal build talks to `python -m vodreview serve`.
-const DEMO = import.meta.env.MODE === 'demo'
-const urls = {
-  reports: DEMO ? '/demo/reports.json' : '/api/reports',
-  report: (id) => (DEMO ? `/demo/${id}.json` : `/api/reports/${id}`),
-  video: (id) => (DEMO ? `/demo/${id}.mp4` : `/api/reports/${id}/video`),
-}
+import { urls } from './api.js'
+import DeathPanel from './components/cards/DeathPanel.jsx'
+import LostObjectivePanel from './components/cards/LostObjectivePanel.jsx'
+import GoldChart from './components/charts/GoldChart.jsx'
+import CoachWindow from './components/coach/CoachWindow.jsx'
+import FocusCard from './components/coach/Coaching.jsx'
+import Summary from './components/summary/Summary.jsx'
+import Timeline from './components/timeline/Timeline.jsx'
+import { isLost } from './lib/moments.js'
+import { championName } from './lib/names.js'
 
 // where each kind of moment lives in the report (the names the summary and coach use)
 const LISTS = { death: 'deaths', kill: 'kills', tower: 'towers_lost', objective: 'objective_moments', spike: 'enemy_gold_spikes' }
